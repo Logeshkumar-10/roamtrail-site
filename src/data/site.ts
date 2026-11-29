@@ -4,6 +4,7 @@ export const site = {
   url: 'https://roamtrail.in',
   author: 'Logeshkumar Sivakumar',
   email: 'elogu2001@outlook.com',
+  portfolio: 'https://logeshkumar-10.github.io/',
   releases: 'https://github.com/Logeshkumar-10/roamtrail-releases/releases',
 };
 
