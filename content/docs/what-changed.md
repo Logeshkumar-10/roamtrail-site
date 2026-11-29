@@ -17,7 +17,8 @@ These pages describe version 0.1.5. Full notes are on the [releases page](https:
 - The current stretch shows in the Timeline while you travel.
 - Better handling of bus, metro and midnight journeys.
 - Faster city downloads, and stopping a city also stops its download.
-- Map credit shown on the map; the location button opens phone settings when Location is off.
+- Map credit shown on the map, trip maps and replay; the location button opens phone settings when Location is off.
+- Fixes to the Home map picture, boundary editor, status bar icons and some wording.
 - Travel mode sends a less exact position; the unused "sex" profile field is removed.
 
 ## 0.1.4 (26 November 2026)
