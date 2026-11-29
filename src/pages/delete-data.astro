@@ -1,0 +1,18 @@
+---
+import Base from '../layouts/Base.astro';
+import Head from '../components/Head.astro';
+import Next from '../components/Next.astro';
+import { legal } from '../lib/legal';
+import { site } from '../data/site';
+
+const html = await legal('DELETE-DATA');
+---
+
+<Base title="How to delete your data | RoamTrail" description="Remove your RoamTrail data from your phone and your drive." crumbs={[['/delete-data/', 'How to delete your data']]}>
+  <Head title="How to delete your data" byline={false} />
+  <article class="wrap reading sheet">
+    <p class="byline">RoamTrail is made by {site.author}.</p>
+    <Fragment set:html={html} />
+  </article>
+  <Next related={[['/privacy/', 'Privacy Policy'], ['/contact/', 'Contact']]} />
+</Base>

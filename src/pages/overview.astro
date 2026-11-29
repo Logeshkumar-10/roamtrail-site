@@ -1,0 +1,89 @@
+---
+import Base from '../layouts/Base.astro';
+import Head from '../components/Head.astro';
+import Faq from '../components/Faq.astro';
+import Next from '../components/Next.astro';
+import Shot from '../components/Shot.astro';
+import Icon from '../components/Icon.astro';
+
+const get = [
+  ['map-2', 'Fog map', 'Your map clears along the path you travel.'],
+  ['building-community', 'City coverage', 'The share of a city you have covered.'],
+  ['timeline', 'Timeline and trips', 'Your journeys by day, with replay.'],
+  ['gas-station', 'Fuel log', 'Fills, mileage and cost per kilometre.'],
+  ['cloud-up', 'Your own backup', 'Optional, to your OneDrive or Google Drive.'],
+  ['language', 'Three languages', 'English, Tamil and Hindi, light or dark.'],
+];
+const flow = [
+  ['Set up', 'Four short screens, then allow location.'],
+  ['Start tracking', 'Nothing is recorded until you do.'],
+  ['Travel', 'Walk, drive or ride as usual.'],
+  ['Look back', 'See the cleared map and your timeline.'],
+];
+---
+
+<Base title="RoamTrail overview" description="A personal travel tracker for people who like exploring roads." crumbs={[['/overview/', 'Overview']]}>
+  <Head title="Overview" lead="RoamTrail is a free Android travel tracker for people who like exploring roads. It shows where you have been on your own map and keeps that history under your control." />
+
+  <section class="wrap section intro">
+    <div>
+      <h2>Who it is for</h2>
+      <p>Anyone aged 18 or older with an Android phone who wants a picture of the places they have travelled. It works with a car, a two wheeler, a bicycle, on foot or as a passenger.</p>
+      <dl class="facts">
+        <div><dt>Price</dt><dd>Free</dd></div>
+        <div><dt>Phone</dt><dd>Android 7.0 or newer</dd></div>
+        <div><dt>Ages</dt><dd>18 and over</dd></div>
+        <div><dt>Store</dt><dd>Not on Google Play</dd></div>
+      </dl>
+    </div>
+    <Shot name="home" alt="Home screen with city coverage, tracking card and totals." eager />
+  </section>
+
+  <section class="wrap section center">
+    <h2>What you get</h2>
+    <ul class="tiles">
+      {get.map(([icon, name, text]) => (<li><Icon name={icon} /><h3>{name}</h3><p>{text}</p></li>))}
+    </ul>
+    <p><a class="more" href="/features/">See the features</a></p>
+  </section>
+
+  <section class="wrap section center">
+    <div>
+      <h2>Fuel stats for each vehicle</h2>
+      <p class="lead">Log your fills and RoamTrail works out what your travel costs, for this month or all time.</p>
+    </div>
+    <ul class="tiles">
+      <li><Icon name="gas-station" /><h3>Fuel and spend</h3><p>Litres filled and money spent, by month or all time.</p></li>
+      <li><Icon name="route" /><h3>Consumption and cost</h3><p>Kilometres per litre and cost per kilometre between fills. The app says if the distance comes from the odometer or GPS.</p></li>
+      <li><Icon name="car" /><h3>By vehicle</h3><p>Each vehicle has its own fills, distance, time and speeds.</p></li>
+    </ul>
+    <div class="screens" style="margin-top: 2rem">
+      <Shot name="fuel" alt="Fuel log with litres filled, spend, distance, kilometres per litre and cost per kilometre." />
+      <Shot name="vehicle-stats" alt="Stats for one vehicle with distance, time, speed, fuel consumption and cost per kilometre." />
+      <Shot name="fuel-list" alt="Fills for one vehicle, each with litres, spend, distance and consumption." />
+    </div>
+    <p><a class="more" href="/docs/fuel-log/">How the fuel log works</a></p>
+  </section>
+
+  <section class="wrap section center">
+    <h2>How it fits your day</h2>
+    <ol class="stepgrid four">{flow.map(([name, text]) => (<li><h3>{name}</h3><p>{text}</p></li>))}</ol>
+    <p><a class="more" href="/how-it-works/">How it works, step by step</a></p>
+  </section>
+
+  <section class="band">
+    <div class="wrap section split">
+      <h2>What it is not</h2>
+      <div>
+        <p>It is not a navigation, safety or emergency app. It has no turn by turn directions and no satellite or 3D view. It has no shared or team maps, so each phone keeps its own map.</p>
+        <p class="links"><a href="/docs/known-limitations/">Known limitations</a><a href="/privacy-and-data/">Privacy and data</a></p>
+      </div>
+    </div>
+  </section>
+
+  <Faq items={[
+    ['Do I need an account?', 'No. An account is needed only if you turn on backup, with Microsoft or Google.'],
+    ['Does it work without a car?', 'Yes. You can skip the vehicle step during setup, or choose Passenger or Walking.'],
+  ]} />
+  <Next next={['/features/', 'See the features']} related={[['/download/', 'Download RoamTrail'], ['/docs/getting-started/', 'Getting started guide']]} />
+</Base>

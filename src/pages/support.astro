@@ -1,0 +1,26 @@
+---
+import Base from '../layouts/Base.astro';
+import Head from '../components/Head.astro';
+import Faq from '../components/Faq.astro';
+import Next from '../components/Next.astro';
+import Icon from '../components/Icon.astro';
+
+const help = [
+  ['/docs/troubleshooting/', 'Troubleshooting', 'Recording stops, missing journeys, map, download and backup problems.'],
+  ['/docs/faq/', 'Questions and answers', 'Short answers, with a search box.'],
+  ['/docs/permissions-and-battery/', 'Permissions and battery', 'Keep your phone from ending the recording.'],
+  ['/contact/', 'Contact', 'Write to us. We reply within 2 days.'],
+];
+---
+
+<Base title="RoamTrail support" description="Guides, answers and how to reach us." crumbs={[['/support/', 'Support']]}>
+  <Head title="Support" lead="Start with the guides below. If they do not solve it, email us and we reply within 2 days." />
+  <section class="wrap">
+    <ul class="cards">{help.map(([href, name, text], i) => (<li><Icon name={['tool', 'help-circle', 'device-mobile', 'mail'][i]} /><h2><a href={href}>{name}</a></h2><p>{text}</p></li>))}</ul>
+  </section>
+  <Faq items={[
+    ['Why did recording stop?', 'Usually location is not set to Allow all the time, or the phone closed the app to save battery.'],
+    ['Where do I ask?', 'By email, from the contact page. Please do not send your location history or registration number.'],
+  ]} />
+  <Next next={['/contact/', 'Contact us']} related={[['/docs/', 'Documentation'], ['/feedback/', 'Send feedback']]} />
+</Base>

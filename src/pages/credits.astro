@@ -1,0 +1,23 @@
+---
+import Base from '../layouts/Base.astro';
+import Head from '../components/Head.astro';
+import Next from '../components/Next.astro';
+---
+
+<Base title="Credits | RoamTrail" description="Map data, fonts, icons and services RoamTrail uses." crumbs={[['/credits/', 'Credits']]}>
+  <Head title="Credits and licences" lead="RoamTrail builds on the work of others. Third party parts keep their own licences." byline={false} />
+  <section class="wrap box" style="margin-bottom: 3rem">
+    <ul>
+      <li>Map data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a> (ODbL).</li>
+      <li>Map tiles by <a href="https://openfreemap.org">OpenFreeMap</a> © <a href="https://www.openmaptiles.org/">OpenMapTiles</a>.</li>
+      <li>Place search and road downloads: OpenStreetMap Nominatim and Overpass.</li>
+      <li>Map engine: MapLibre. Receipt reading: Google ML Kit.</li>
+      <li>Sign in and backup storage: Microsoft OneDrive and Google Drive.</li>
+      <li>Fonts: Inter and Plus Jakarta Sans (SIL Open Font License 1.1).</li>
+      <li>App icons: Tabler Icons (MIT) and Material Design Icons (Apache 2.0).</li>
+      <li>All library licences are listed in the app under Settings, About and licences.</li>
+    </ul>
+    <p>RoamTrail is made by Logeshkumar Sivakumar. All rights reserved.</p>
+  </section>
+  <Next related={[['/about/', 'About the project'], ['/docs/glossary-and-credits/', 'Glossary and credits']]} />
+</Base>

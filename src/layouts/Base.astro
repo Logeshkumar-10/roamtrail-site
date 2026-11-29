@@ -1,0 +1,183 @@
+---
+import '@fontsource/inter/latin-400.css';
+import '@fontsource/inter/latin-500.css';
+import '@fontsource/plus-jakarta-sans/latin-600.css';
+import '@fontsource/plus-jakarta-sans/latin-700.css';
+import '../styles/site.css';
+// The fonts above the fold are fetched early, so headings do not change shape after the page shows.
+import interRegular from '@fontsource/inter/files/inter-latin-400-normal.woff2?url';
+import interMedium from '@fontsource/inter/files/inter-latin-500-normal.woff2?url';
+import jakartaBold from '@fontsource/plus-jakarta-sans/files/plus-jakarta-sans-latin-700-normal.woff2?url';
+import { has } from '../lib/has';
+import Icon from '../components/Icon.astro';
+import { site, productNav, resourcesNav, footerGroups } from '../data/site';
+
+interface Props {
+  title: string;
+  description: string;
+  crumbs?: [string, string][];
+  schema?: object;
+  noindex?: boolean;
+}
+const { title, description, crumbs = [], schema, noindex } = Astro.props;
+// Videos and Blog join Resources once there is something to show.
+const resources = [
+  ...resourcesNav,
+  ...(has('videos') ? [['/videos/', 'Videos', 'video']] : []),
+  ...(has('blog') ? [['/blog/', 'Blog', 'news']] : []),
+];
+const canonical = new URL(Astro.url.pathname, site.url).href;
+const path = Astro.url.pathname;
+const area = /^\/(docs|resources|blog|videos)\//.test(path) ? 'learn' : /^\/(download|support|contact|feedback)\//.test(path) ? 'act' : /^\/(privacy|terms|delete-data|credits)\//.test(path) ? 'legal' : 'product';
+const image = new URL('/assets/images/social/roamtrail-home.jpg', site.url).href;
+const trail = crumbs.length ? ([['/', 'Home'], ...crumbs] as [string, string][]) : [];
+const breadcrumbSchema = trail.length > 0 && {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: trail.map(([href, name], i) => ({
+    '@type': 'ListItem',
+    position: i + 1,
+    name,
+    item: new URL(href, site.url).href,
+  })),
+};
+const groups = [
+  ['Product', productNav],
+  ['Resources', resources],
+];
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <script is:inline>
+      // The theme button takes its space from the first paint, so the menu never shifts.
+      document.documentElement.classList.add('js');
+      // Apply the visitor's saved choice before the page paints.
+      try {
+        const saved = localStorage.getItem('theme');
+        if (saved === 'light' || saved === 'dark') document.documentElement.dataset.theme = saved;
+      } catch {}
+    </script>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    {[jakartaBold, interRegular, interMedium].map((href) => <link rel="preload" as="font" type="font/woff2" href={href} crossorigin />)}
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <meta name="author" content={site.author} />
+    <link rel="canonical" href={canonical} />
+    {noindex && <meta name="robots" content="noindex" />}
+    <link rel="icon" href="/assets/icons/roamtrail-logo.svg" type="image/svg+xml" />
+    <meta name="theme-color" content="#F4F1EA" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:image" content={image} />
+    <meta name="twitter:card" content="summary_large_image" />
+    {schema && <script is:inline type="application/ld+json" set:html={JSON.stringify(schema)} />}
+    {breadcrumbSchema && <script is:inline type="application/ld+json" set:html={JSON.stringify(breadcrumbSchema)} />}
+  </head>
+  <body data-area={area}>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="top">
+      <div class="wrap bar">
+        <a class="brand" href="/">
+          <img src="/assets/icons/roamtrail-logo.svg" alt="" width="30" height="30" />
+          {site.name}
+        </a>
+        <nav class="desk" aria-label="Main">
+          {groups.map(([label, links]) => (
+            <details name="menu">
+              <summary>{label}</summary>
+              <ul>{links.map(([href, text, icon]) => <li><a href={href} aria-current={Astro.url.pathname === href ? 'page' : undefined}><Icon name={icon} size={20} />{text}</a></li>)}</ul>
+            </details>
+          ))}
+          <a class="plain" href="/support/">Support</a>
+        </nav>
+        <button type="button" class="theme" aria-label="Dark theme" aria-pressed="false" title="Switch light or dark theme">
+          <span class="sunny"><Icon name="sun" size={22} /></span>
+          <span class="moon"><Icon name="moon" size={22} /></span>
+        </button>
+        <a class="btn small" href="/download/">Download</a>
+        <details class="phone">
+          <summary>Menu</summary>
+          <nav aria-label="Main">
+            {groups.map(([label, links]) => (
+              <div>
+                <p>{label}</p>
+                <ul>{links.map(([href, text, icon]) => <li><a href={href}><Icon name={icon} size={20} />{text}</a></li>)}</ul>
+              </div>
+            ))}
+            <a href="/support/">Support</a>
+          </nav>
+        </details>
+      </div>
+    </header>
+
+    <main id="main">
+      {trail.length > 0 && (
+        <nav class="wrap crumbs" aria-label="Breadcrumb">
+          <ol>{trail.map(([href, name], i) => <li><a href={href} aria-current={i === trail.length - 1 ? 'page' : undefined}>{name}</a></li>)}</ol>
+        </nav>
+      )}
+      <slot />
+    </main>
+
+    <footer class="foot">
+      <div class="wrap">
+        <div class="foot-top">
+          <div>
+            <a class="brand" href="/"><img src="/assets/icons/roamtrail-logo.svg" alt="" width="30" height="30" />{site.name}</a>
+            <p>A free travel tracker for Android that clears a fog map where you go.</p>
+          </div>
+          <nav aria-label="Footer">
+            {footerGroups.map(([name, links]) => (
+              <div>
+                <p class="foot-name">{name}</p>
+                <ul>{links.map(([href, text]) => <li><a href={href}>{text}</a></li>)}</ul>
+              </div>
+            ))}
+          </nav>
+        </div>
+        <div class="foot-end">
+          <p>© 2026 {site.author}. All rights reserved.</p>
+          <p>Map data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a> (ODbL). Map tiles by <a href="https://openfreemap.org">OpenFreeMap</a> © <a href="https://www.openmaptiles.org/">OpenMapTiles</a>.</p>
+        </div>
+      </div>
+    </footer>
+    <script is:inline>
+      // Before lazy pictures load, point them at the saved choice, so they download once.
+      if (document.documentElement.dataset.theme === 'dark')
+        document.querySelectorAll('source[data-dark]').forEach((s) => (s.media = 'all'));
+    </script>
+    <script>
+      // Light is the default. The switch turns on dark, and the choice stays in this browser only.
+      const root = document.documentElement;
+      const toggle = document.querySelector<HTMLButtonElement>('.theme')!;
+      const pictures = [...document.querySelectorAll<HTMLSourceElement>('source[data-dark]')];
+      const apply = () => {
+        const dark = root.dataset.theme === 'dark';
+        toggle.setAttribute('aria-pressed', String(dark));
+        pictures.forEach((s) => (s.media = dark ? 'all' : 'not all'));
+      };
+      toggle.addEventListener('click', () => {
+        root.dataset.theme = root.dataset.theme === 'dark' ? 'light' : 'dark';
+        try { localStorage.setItem('theme', root.dataset.theme); } catch {}
+        apply();
+      });
+      apply();
+    </script>
+    <script>
+      // Close open header menus on Escape or a click elsewhere.
+      const menus = () => document.querySelectorAll<HTMLDetailsElement>('header details[open]');
+      const closeOthers = (e: Event) => menus().forEach((d) => d.contains(e.target as Node) || (d.open = false));
+      document.addEventListener('click', closeOthers);
+      document.addEventListener('focusin', closeOthers);
+      document.addEventListener('keydown', (e) => {
+        if (e.key !== 'Escape') return;
+        menus().forEach((d) => { d.open = false; d.querySelector('summary')?.focus(); });
+      });
+    </script>
+  </body>
+</html>

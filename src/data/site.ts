@@ -1,0 +1,33 @@
+// One place for the names and facts used across pages, so they stay identical.
+export const site = {
+  name: 'RoamTrail',
+  url: 'https://roamtrail.in',
+  author: 'Logeshkumar Sivakumar',
+  email: 'elogu2001@outlook.com',
+  releases: 'https://github.com/Logeshkumar-10/roamtrail-releases/releases',
+};
+
+// Address, name, icon.
+export const productNav = [
+  ['/overview/', 'Overview', 'info-circle'],
+  ['/features/', 'Features', 'layout-grid'],
+  ['/how-it-works/', 'How it works', 'route'],
+  ['/use-cases/', 'Use cases', 'bulb'],
+  ['/privacy-and-data/', 'Privacy and data', 'shield-lock'],
+];
+
+// Videos and Blog are added here when the first video or post exists.
+export const resourcesNav = [
+  ['/resources/', 'All resources', 'apps'],
+  ['/docs/', 'Documentation', 'book'],
+];
+
+export const footerGroups = [
+  ['Product', [['/overview/', 'Overview'], ['/features/', 'Features'], ['/how-it-works/', 'How it works'], ['/use-cases/', 'Use cases'], ['/download/', 'Download']]],
+  ['Resources', [['/docs/', 'Documentation'], ['/docs/faq/', 'Questions and answers'], ['/docs/what-changed/', 'What changed'], ['/credits/', 'Credits']]],
+  ['Support', [['/support/', 'Support'], ['/contact/', 'Contact'], ['/feedback/', 'Feedback'], ['/about/', 'About']]],
+  ['Legal', [['/privacy/', 'Privacy Policy'], ['/terms/', 'Terms of Use'], ['/delete-data/', 'Delete your data']]],
+] as const;
+
+// Shown on our own pages. Change it when their text changes.
+export const updated = '29 November 2026';

@@ -1,0 +1,19 @@
+---
+import Base from '../layouts/Base.astro';
+import Head from '../components/Head.astro';
+import Next from '../components/Next.astro';
+import { site } from '../data/site';
+---
+
+<Base title="About | RoamTrail" description="Who makes RoamTrail and why it exists." crumbs={[['/about/', 'About']]}>
+  <Head title="About the project" byline={false} />
+  <section class="wrap box about" style="margin-bottom: 3rem">
+    <img src="/assets/images/logeshkumar-sivakumar.webp" alt="Logeshkumar Sivakumar, creator of RoamTrail." width="400" height="400" />
+    <div>
+      <h2>{site.author}</h2>
+      <p>RoamTrail is a free Android app that records your travel and shows it on your own map. It is designed, built and maintained by {site.author}. It exists so a person can see the places they have travelled and keep that history under their own control.</p>
+      <p><a class="more" href={`mailto:${site.email}`}>{site.email}</a></p>
+    </div>
+  </section>
+  <Next next={['/overview/', 'Read the overview']} related={[['/contact/', 'Contact'], ['/credits/', 'Credits']]} />
+</Base>

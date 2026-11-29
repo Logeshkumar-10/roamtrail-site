@@ -1,0 +1,18 @@
+---
+import Base from '../layouts/Base.astro';
+import Head from '../components/Head.astro';
+import Next from '../components/Next.astro';
+import { legal } from '../lib/legal';
+import { site } from '../data/site';
+
+const html = await legal('TERMS');
+---
+
+<Base title="Terms of Use | RoamTrail" description="The terms for using RoamTrail." crumbs={[['/terms/', 'Terms of Use']]}>
+  <Head title="Terms of Use" byline={false} />
+  <article class="wrap reading sheet">
+    <p class="byline">RoamTrail is made by {site.author}.</p>
+    <Fragment set:html={html} />
+  </article>
+  <Next related={[['/privacy/', 'Privacy Policy'], ['/download/', 'Download RoamTrail']]} />
+</Base>

@@ -1,0 +1,45 @@
+---
+// Product page content. Three or more screens sit side by side; text only parts become cards.
+import Shot from './Shot.astro';
+interface Block { title: string; text: string[]; link?: [string, string]; shot?: [string, string] }
+interface Props { blocks: Block[] }
+const { blocks } = Astro.props;
+const shown = blocks.filter((b) => b.shot);
+const plain = blocks.filter((b) => !b.shot);
+const grid = shown.length >= 3;
+---
+
+{grid ? (
+  <section class="wrap features" style={`--n: ${shown.length}`}>
+    {shown.map((b) => (
+      <div class="feature">
+        <h2>{b.title}</h2>
+        <div>{b.text.map((t) => <p>{t}</p>)}</div>
+        {b.link ? <a href={b.link[0]}>{b.link[1]}</a> : <span />}
+        <Shot name={b.shot![0]} alt={b.shot![1]} />
+      </div>
+    ))}
+  </section>
+) : shown.map((b) => (
+  <section class="wrap row">
+    <div>
+      <h2>{b.title}</h2>
+      {b.text.map((t) => <p>{t}</p>)}
+      {b.link && <p><a class="more" href={b.link[0]}>{b.link[1]}</a></p>}
+    </div>
+    <Shot name={b.shot![0]} alt={b.shot![1]} />
+  </section>
+))}
+{plain.length > 0 && (
+  <section class="wrap">
+    <ul class="cards wide">
+      {plain.map((b) => (
+        <li>
+          <h2>{b.title}</h2>
+          {b.text.map((t) => <p>{t}</p>)}
+          {b.link && <a href={b.link[0]}>{b.link[1]}</a>}
+        </li>
+      ))}
+    </ul>
+  </section>
+)}

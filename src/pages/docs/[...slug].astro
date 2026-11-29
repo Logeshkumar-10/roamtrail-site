@@ -1,0 +1,91 @@
+---
+import { getCollection, getEntry, render } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import Next from '../../components/Next.astro';
+
+export async function getStaticPaths() {
+  const docs = await getCollection('docs');
+  // Reading order is the order of the links on the documentation index.
+  const index = docs.find((d) => d.id === 'index')!;
+  const order = [...new Set([...index.body!.matchAll(/\]\(\/docs\/([a-z-]+)\/\)/g)].map((m) => m[1]))];
+  const missing = docs.filter((d) => d.id !== 'index' && !order.includes(d.id)).map((d) => d.id);
+  if (missing.length) throw new Error(`Guides not listed on the index: ${missing}`);
+  // The index's own sections become the groups of the side list.
+  const groups = index.body!.split(/^## /m).slice(1).map((part) => ({
+    name: part.split('\n')[0].trim(),
+    items: [...part.matchAll(/\]\(\/docs\/([a-z-]+)\/\)/g)].map((m) => ({ id: m[1], title: docs.find((d) => d.id === m[1])!.data.title })),
+  })).filter((g) => g.items.length);
+  const list = order.map((id) => ({ id, title: docs.find((d) => d.id === id)!.data.title }));
+  return docs.map((d) => ({ params: { slug: d.id === 'index' ? undefined : d.id }, props: { id: d.id, list, groups } }));
+}
+
+const { id, list, groups } = Astro.props;
+const doc = (await getEntry('docs', id))!;
+const { Content } = await render(doc);
+const home = id === 'index';
+const at = list.findIndex((d) => d.id === id);
+const prev = at > 0 ? list[at - 1] : undefined;
+const next = home ? list[0] : list[at + 1];
+const crumbs: [string, string][] = [['/resources/', 'Resources'], ['/docs/', 'Documentation']];
+if (!home) crumbs.push([`/docs/${id}/`, doc.data.title]);
+const title = `${doc.data.title}${doc.data.title.includes('RoamTrail') ? '' : ' | RoamTrail'}`;
+---
+
+<Base title={title} description={doc.data.description} {crumbs}>
+  <div class="wrap doc">
+    <nav aria-label="Guides">
+      <details class="guides">
+        <summary>All guides</summary>
+        <ul>
+          <li><a href="/docs/" aria-current={home ? 'page' : undefined}>Documentation home</a></li>
+        </ul>
+        {groups.map((g) => (
+          <details class="group" open={home || g.items.some((d) => d.id === id)}>
+            <summary>{g.name.replace(', in app order', '')}</summary>
+            <ul>{g.items.map((d) => <li><a href={`/docs/${d.id}/`} aria-current={d.id === id ? 'page' : undefined}>{d.title}</a></li>)}</ul>
+          </details>
+        ))}
+      </details>
+    </nav>
+    <article class="reading sheet">
+      {id === 'faq' && (
+        <label class="search">Search the questions<input type="search" id="faq-search" autocomplete="off" /></label>
+      )}
+      {id === 'faq' && <p id="faq-none" role="status" hidden>No question matches. Try another word.</p>}
+      <div id="body"><Content /></div>
+      <p class="byline">By <a href="/about/">{doc.data.author}</a>. Last updated {doc.data.updated}.</p>
+      <div class="pager">
+        {prev ? <a href={`/docs/${prev.id}/`}>Previous: {prev.title}</a> : <span />}
+        {next && <a href={`/docs/${next.id}/`}>Next: {next.title}</a>}
+      </div>
+    </article>
+  </div>
+  <Next related={[['/download/', 'Download RoamTrail'], ['/support/', 'Support']]} />
+  <script>
+    // The guide list stays open on wide screens and folds away on phones.
+    const guides = document.querySelector<HTMLDetailsElement>('.guides');
+    if (guides && matchMedia('(min-width: 821px)').matches) guides.open = true;
+
+    const input = document.querySelector<HTMLInputElement>('#faq-search');
+    if (input) {
+      // Sit the box under the page's heading and answer, which come from the guide itself.
+      document.querySelector('#body h1 + p')?.after(input.closest('label')!);
+      const heads = [...document.querySelectorAll<HTMLElement>('#body h2')];
+      const groups = heads.map((h) => {
+        const parts: HTMLElement[] = [h];
+        for (let el = h.nextElementSibling; el && !['H2', 'HR'].includes(el.tagName); el = el.nextElementSibling) parts.push(el as HTMLElement);
+        return parts;
+      });
+      input.addEventListener('input', () => {
+        const q = input.value.trim().toLowerCase();
+        let shown = 0;
+        for (const parts of groups) {
+          const hit = !q || parts.some((p) => p.textContent!.toLowerCase().includes(q));
+          parts.forEach((p) => (p.hidden = !hit));
+          if (hit) shown++;
+        }
+        document.querySelector<HTMLElement>('#faq-none')!.hidden = shown > 0;
+      });
+    }
+  </script>
+</Base>

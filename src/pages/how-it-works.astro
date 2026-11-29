@@ -1,0 +1,38 @@
+---
+import Base from '../layouts/Base.astro';
+import Head from '../components/Head.astro';
+import Faq from '../components/Faq.astro';
+import Next from '../components/Next.astro';
+import Shot from '../components/Shot.astro';
+
+const steps = [
+  ['Install the app', 'Download it from the releases page and allow the install on your phone.'],
+  ['Set up in four screens', 'Choose new or restore, name your vehicle or skip it, and allow location.'],
+  ['Allow location all the time', 'This records while the phone is locked. A small notification shows.'],
+  ['Tap Start tracking', 'Nothing is recorded before you do.'],
+  ['Travel', 'Walk, drive or ride. You can stop recording at any time.'],
+  ['Look back', 'Open the Map for the cleared fog and the Timeline for your journeys.'],
+];
+---
+
+<Base title="How RoamTrail works" description="Start tracking, travel, and watch your map clear." crumbs={[['/overview/', 'Overview'], ['/how-it-works/', 'How it works']]}>
+  <Head title="How it works" lead="You set it up once, tap Start tracking, and travel as usual. Your map clears behind you." />
+  <section class="wrap center">
+    <h2>Six steps to your first map</h2>
+    <ol class="stepgrid" style="margin-top: 2.5rem">{steps.map(([name, text]) => (<li><h3>{name}</h3><p>{text}</p></li>))}</ol>
+  </section>
+  <section class="wrap section center">
+    <h2>What you will see</h2>
+    <p class="lead">Start from Home, watch the fog clear on the Map, and read each day in the Timeline.</p>
+    <div class="screens" style="margin-top: 2.5rem">
+      <Shot name="home" alt="Home screen with the tracking card." />
+      <Shot name="map-mint-breeze" alt="Map with cleared paths through the fog." />
+      <Shot name="timeline-day" alt="One day in the Timeline with its route and journeys." />
+    </div>
+  </section>
+  <Faq items={[
+    ['Does it record with the screen locked?', 'Yes, with location set to Allow all the time. Some phone brands stop background apps, so check the battery settings guide.'],
+    ['Can I fix a wrong journey?', 'Yes. In the Timeline you can change the vehicle or way of travel for one journey or a whole day.'],
+  ]} />
+  <Next next={['/use-cases/', 'Ideas for using it']} related={[['/docs/getting-started/', 'Getting started guide'], ['/docs/permissions-and-battery/', 'Permissions and battery']]} />
+</Base>

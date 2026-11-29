@@ -1,0 +1,165 @@
+---
+import Base from '../layouts/Base.astro';
+import Shot from '../components/Shot.astro';
+import Icon from '../components/Icon.astro';
+import { site } from '../data/site';
+
+const features = [
+  { title: 'City coverage', a: 'Add a city, town or village by name. RoamTrail shows the share of its roads and railway lines you have travelled. The figure is an estimate and depends on how complete OpenStreetMap is.', shot: 'city', alt: 'City page with a coverage ring, distance covered and most travelled roads.', link: ['/docs/coverage/', 'How coverage works'] },
+  { title: 'Timeline and trips', a: 'The Timeline shows journeys by day, month, year or all time, with the route on a map, replay and saved trips. RoamTrail guesses driving, walking or train, and you can correct it.', shot: 'timeline-day', alt: 'Timeline for one day with its route, a note and journeys.', link: ['/docs/timeline-and-trips/', 'How the Timeline works'] },
+  { title: 'Fuel log', a: 'Record fills for each vehicle and see mileage and cost per kilometre. You can read a receipt with the camera on your phone and check the values before saving. The photo is not kept.', shot: 'fuel', alt: 'Fuel log with recent fills, litres, spend and mileage.', link: ['/docs/fuel-log/', 'How the fuel log works'] },
+];
+const mapDetails = [
+  ['Clears anywhere you go', 'The fog lifts along your path on roads, grounds and trails.'],
+  ['Heat layer', 'Colours roads by how often you drove them, counted by journeys, days or passes. Walking and train rides add no heat.'],
+  ['City share on the map', 'When a tracked place is in view, its label shows how much you have covered.'],
+  ['Turns your way', 'Keep north at the top, turn the map to your heading, or turn it freely.'],
+];
+const uses = [
+  ['Explore your own city', 'Add your city and pick a road you have not taken yet.'],
+  ['See your usual routes', 'Turn on the heat layer to spot the roads you drive most.'],
+  ['Look back on a trip', 'Save a trip, then replay its route from the Timeline.'],
+  ['Remember your walks', 'Walking clears fog too, even away from roads.'],
+  ['Streets you have visited', 'Check your map to see whether you have already been down a street.'],
+  ['Your fuel costs', 'Log fills for your own vehicle and see the cost per kilometre.'],
+];
+const replayDetails = [
+  ['Distance so far', 'The bar counts up the distance covered, out of the whole route.'],
+  ['Time and speed', 'Each moment shows the time and the speed recorded then. On trips of several days the bar shows the date and time, and full screen shows the speed.'],
+  ['Move and pace', 'Drag the bar to any moment, or change how fast the replay runs. Marks show where each journey starts.'],
+  ['Full screen', 'Puts the date, time and vehicle on a card over the map, ready to capture with your phone screen recorder.'],
+];
+const faq = [
+  ['Is RoamTrail free?', 'Yes, it is free of charge. It is for people aged 18 or older.'],
+  ['Is it on Google Play?', 'No. You download the app file from the releases page and install it on an Android phone.'],
+  ['Where is my travel history kept?', 'On your phone. If you turn on backup, a copy goes to your own OneDrive or Google Drive.'],
+];
+const schema = {
+  '@context': 'https://schema.org',
+  '@type': 'SoftwareApplication',
+  name: site.name,
+  url: site.url,
+  operatingSystem: 'Android',
+  applicationCategory: 'TravelApplication',
+  offers: { '@type': 'Offer', price: '0', priceCurrency: 'INR' },
+  author: { '@type': 'Person', name: site.author },
+};
+---
+
+<Base title="RoamTrail: fog map travel tracker for Android" description="See where you have been on a fog map and how much of your city you have covered. Free, for Android." {schema}>
+  <section class="panel hero">
+    <h1>See everywhere you have been.</h1>
+    <p class="lead">RoamTrail is a free Android travel tracker. Your map starts under fog, clears along the path you travel, and shows how much of your city you have covered.</p>
+    <div class="actions">
+      <a class="btn sun" href="/download/">Download for Android</a>
+      <a class="btn ghost" href="/overview/">What is RoamTrail?</a>
+    </div>
+    <p class="fine">Free, not on Google Play. <a href="/privacy/">Privacy Policy</a></p>
+    <div class="fan">
+      <Shot name="city" alt="City page with a coverage ring, distance covered and most travelled roads." />
+      <Shot name="map-mint-breeze" alt="Map with cleared roads and paths through a mint coloured fog." eager />
+      <Shot name="replay-full" alt="Full screen replay of a saved trip with a car marker on the route." />
+      <Shot name="fuel" alt="Fuel stats with litres, spend, distance, kilometres per litre and cost per kilometre." />
+    </div>
+  </section>
+
+  <section class="wrap section">
+    <div class="center">
+      <h2>Your travel, in one place</h2>
+      <p class="lead">It records your trips in the background, even with the phone locked, and turns them into a map, a timeline and a log you own.</p>
+    </div>
+    <div class="bento">
+      <article class="tile wide lead-card">
+        <div>
+          <h3>The fog map</h3>
+          <p>Your map starts covered. Each journey clears a path, so you can see where you have been and what is still left to explore. The map is flat, with no satellite or 3D view.</p>
+          <dl class="details">
+            {mapDetails.map(([name, text]) => (<div><dt>{name}</dt><dd>{text}</dd></div>))}
+          </dl>
+          <a class="more" href="/docs/map/">How the map works</a>
+        </div>
+        <Shot name="heat" alt="Map with roads coloured by how often they were driven, with a colour legend." />
+      </article>
+      {features.map((f) => (
+        <article class="tile">
+          <h3>{f.title}</h3>
+          <p>{f.a}</p>
+          <a href={f.link[0]}>{f.link[1]}</a>
+          <Shot name={f.shot} alt={f.alt} />
+        </article>
+      ))}
+    </div>
+  </section>
+
+  <section class="panel replay">
+    <div>
+      <h2>Saved trips and replay</h2>
+      <p class="lead">Group journeys into a saved trip, such as a holiday, then replay it. A marker moves along your recorded route. It plays back your history, it is not live tracking.</p>
+      <dl class="details">
+        {replayDetails.map(([name, text]) => (<div><dt>{name}</dt><dd>{text}</dd></div>))}
+      </dl>
+      <p><a class="more" href="/docs/timeline-and-trips/">How trips and replay work</a></p>
+    </div>
+    <Shot name="replay-full" alt="A card with date, time and vehicle over the map, and a bar showing 4.3 of 7.2 kilometres at 32 kilometres per hour." />
+  </section>
+
+  <section class="wrap section center">
+    <h2>Map styles</h2>
+    <p class="lead">Pick one of 11 map styles, or set your own colours. Shown here: Apricot Glow, Mint Breeze, Lilac Mist and Night Racer.</p>
+    <div class="styles-row">
+      <Shot name="map-apricot-glow" alt="Map in the Apricot Glow style." />
+      <Shot name="map-mint-breeze" alt="Map in the Mint Breeze style." />
+      <Shot name="map-lilac-mist" alt="Map in the Lilac Mist style." />
+      <Shot name="map-night-racer" alt="Map in the Night Racer style, with a dark fog and bright roads." />
+    </div>
+  </section>
+
+  <section class="wrap section">
+    <h2>Ideas for using RoamTrail</h2>
+    <ul class="uses">
+      {uses.map(([name, text], i) => (<li><Icon name={['building-community', 'route', 'player-play', 'walk', 'search', 'gas-station'][i]} /><strong>{name}</strong><span>{text}</span></li>))}
+    </ul>
+  </section>
+
+  <section class="band">
+    <div class="wrap section split">
+      <h2>Your data stays yours</h2>
+      <div>
+        <p>There is no RoamTrail server. Your history stays on your phone. The app adds no analytics or advertising; Google ML Kit, used to read receipts, sends diagnostics to Google.</p>
+        <p>Backup is optional and goes to your own drive. With a Google account, RoamTrail asks only for its own hidden app folder in your Google Drive, so it cannot see your other files. Google Drive backup currently works only for accounts the developer has added.</p>
+        <div class="links">
+          <a href="/privacy-and-data/">Privacy and your data</a>
+          <a href="/privacy/">Privacy Policy</a>
+          <a href="/delete-data/">How to delete your data</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap section split">
+    <h2>Common questions</h2>
+    <div class="faq">
+      {faq.map(([q, a]) => (<><h3>{q}</h3><p>{a}</p></>))}
+      <p><a class="more" href="/docs/faq/">More questions and answers</a></p>
+    </div>
+  </section>
+
+  <section class="panel closing" data-related>
+    <div>
+      <h2>Ready to look around?</h2>
+      <p class="lead">Read how it works, or go straight to the download.</p>
+      <div class="actions">
+        <a class="btn sun" href="/download/">Download RoamTrail</a>
+        <a class="btn ghost" href="/docs/">Read the guides</a>
+      </div>
+    </div>
+    <div class="creator">
+      <img src="/assets/images/logeshkumar-sivakumar.webp" alt="Logeshkumar Sivakumar, creator of RoamTrail." width="400" height="400" loading="lazy" />
+      <div>
+        <h2>Created by {site.author}</h2>
+        <p>RoamTrail is designed, built and maintained by one person.</p>
+        <p><a class="more" href="/about/">About the project</a></p>
+      </div>
+    </div>
+  </section>
+</Base>

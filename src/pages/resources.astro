@@ -1,0 +1,21 @@
+---
+import Base from '../layouts/Base.astro';
+import Head from '../components/Head.astro';
+import Next from '../components/Next.astro';
+import Icon from '../components/Icon.astro';
+import { has } from '../lib/has';
+
+const items = [
+  ['/docs/', 'Documentation', 'Guides for installing and using the app.'],
+  ...(has('videos') ? [['/videos/', 'Videos', 'Short walkthroughs of the app.']] : []),
+  ...(has('blog') ? [['/blog/', 'Blog', 'How RoamTrail was built and how to use it.']] : []),
+];
+---
+
+<Base title="RoamTrail resources" description="Guides for installing and using RoamTrail." crumbs={[['/resources/', 'Resources']]}>
+  <Head title="Resources" lead="Everything that helps you learn RoamTrail." />
+  <section class="wrap">
+    <ul class="cards">{items.map(([href, name, text]) => (<li><Icon name={href === '/docs/' ? 'book' : href === '/videos/' ? 'video' : 'news'} /><h2><a href={href}>{name}</a></h2><p>{text}</p></li>))}</ul>
+  </section>
+  <Next next={['/docs/', 'Open the documentation']} related={[['/support/', 'Support'], ['/download/', 'Download RoamTrail']]} />
+</Base>

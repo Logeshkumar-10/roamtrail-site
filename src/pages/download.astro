@@ -1,0 +1,73 @@
+---
+import Base from '../layouts/Base.astro';
+import Head from '../components/Head.astro';
+import Faq from '../components/Faq.astro';
+import Next from '../components/Next.astro';
+import { site } from '../data/site';
+import { releases } from '../lib/releases';
+
+const all = await releases();
+const latest = all[0];
+const size = (bytes: number) => `${Math.round(bytes / 1_000_000)} MB`;
+---
+
+<Base title="Download RoamTrail for Android" description="Latest APK, size, checksum and install steps." crumbs={[['/download/', 'Download']]}>
+  <Head title="Download" lead="Download the RoamTrail app file (APK) from its public releases page and install it on your Android phone. It is free and not on Google Play." />
+  <div class="wrap stack">
+    <section class="box">
+    <h2>Version {latest.version}</h2>
+    <p>Published {latest.date}. {size(latest.bytes)}. Android 7.0 or newer, for ages 18 and over.</p>
+    <div class="actions">
+      <a class="btn" href={latest.url}>Download {latest.file}</a>
+      <a href={site.releases}>All releases and notes</a>
+    </div>
+    <p>SHA-256 checksum of this file:</p>
+    <pre><code>{latest.sha256}</code></pre>
+
+    </section>
+    <section class="box">
+    <h2>Install it</h2>
+    <ol class="steps">
+      <li>On your phone, download the file. Use Wi-Fi if your mobile data is limited.</li>
+      <li>Open the downloaded file.</li>
+      <li>If Android asks, allow your browser or file manager to install unknown apps.</li>
+      <li>If Google Play Protect offers to scan the app, choose Scan app and follow the result.</li>
+      <li>Afterwards, turn the install permission off again.</li>
+    </ol>
+
+    </section>
+    <section class="box">
+    <h2>Permissions the app asks for</h2>
+    <div class="tablewrap" role="region" aria-label="Table" tabindex="0">
+      <table>
+        <thead><tr><th>Permission</th><th>Why</th><th>When</th></tr></thead>
+        <tbody>
+          <tr><td>Location, then all the time</td><td>To record trips with the phone locked</td><td>On the last setup screen</td></tr>
+          <tr><td>Notifications</td><td>The recording notification and reminders you switch on</td><td>When you start tracking</td></tr>
+          <tr><td>Camera</td><td>To scan a fuel receipt</td><td>Only when you scan</td></tr>
+          <tr><td>Microphone</td><td>To speak a note</td><td>Only when you tap Speak</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    </section>
+    <section class="box">
+    <h2>Version history</h2>
+    <div class="tablewrap" role="region" aria-label="Table" tabindex="0">
+      <table>
+        <thead><tr><th>Version</th><th>Published</th><th>Size</th><th>SHA-256</th></tr></thead>
+        <tbody>
+          {all.map((r) => (<tr><td><a href={r.url}>{r.version}</a></td><td>{r.date}</td><td>{size(r.bytes)}</td><td><code>{r.sha256}</code></td></tr>))}
+        </tbody>
+      </table>
+    </div>
+    <p><a class="more" href="/docs/what-changed/">What changed in each version</a></p>
+    <p>By downloading you accept the <a href="/terms/">Terms of Use</a>.</p>
+    </section>
+  </div>
+  <Faq items={[
+    ['Why does Play Protect warn me?', 'The app did not come from the Play Store. Only install a file from the releases page.'],
+    ['How do I update?', 'Download the newer file and install it over the old one. Do not uninstall first, or the data on the phone is removed.'],
+  ]} />
+  <Next next={['/docs/getting-started/', 'Set it up']} related={[['/docs/install-and-update/', 'Install and update guide'], ['/docs/faq/', 'Questions and answers'], ['/support/', 'Support']]} />
+</Base>

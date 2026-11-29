@@ -1,0 +1,64 @@
+---
+import Base from '../layouts/Base.astro';
+import Head from '../components/Head.astro';
+import Faq from '../components/Faq.astro';
+import Next from '../components/Next.astro';
+import Icon from '../components/Icon.astro';
+
+const stays = [
+  ['route', 'Location history and journeys'],
+  ['map-2', 'Your cleared map'],
+  ['car', 'Vehicles'],
+  ['gas-station', 'Fuel fills'],
+  ['timeline', 'Trips and notes'],
+  ['shield-lock', 'Zones and settings'],
+];
+---
+
+<Base title="RoamTrail privacy and your data" description="What stays on your phone, what is sent, and your choices." crumbs={[['/overview/', 'Overview'], ['/privacy-and-data/', 'Privacy and data']]}>
+  <Head title="Privacy and data" lead="Your history stays on your phone and, only if you sign in, in your own cloud drive. There is no RoamTrail server." />
+  <div class="wrap stack">
+    <section class="box">
+      <h2>What stays on your phone</h2>
+      <ul class="icons-list">{stays.map(([icon, text]) => (<li><Icon name={icon} size={20} />{text}</li>))}</ul>
+      <p>Receipt photos and voice recordings are not saved by the app.</p>
+    </section>
+    <section class="box">
+      <h2>What leaves your phone, and when</h2>
+      <div class="tablewrap" role="region" aria-label="Table" tabindex="0">
+        <table>
+          <thead><tr><th>When</th><th>What goes out</th><th>To</th></tr></thead>
+          <tbody>
+            <tr><td>The map is open</td><td>The part of the map you view, and your IP address</td><td><a href="https://openfreemap.org">OpenFreeMap</a></td></tr>
+            <tr><td>You search for a place or track a city</td><td>The name you typed, or the city's area</td><td><a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> services</td></tr>
+            <tr><td>Travel mode is on (off at the start)</td><td>Your approximate position, now and then, outside tracked places</td><td>OpenStreetMap services</td></tr>
+            <tr><td>You turn on backup</td><td>Your backup</td><td>Your own OneDrive or Google Drive</td></tr>
+            <tr><td>You scan a receipt</td><td>Technical details about the phone and the scan, not listed as including the photo or its text</td><td>Google (ML Kit)</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+    <div class="pair" style="margin-bottom: 0">
+      <section class="box">
+        <h2>What Google data it uses</h2>
+        <p>If you back up with a Google account, RoamTrail asks only for <a href="https://developers.google.com/workspace/drive/api/guides/appdata">its own hidden app folder in your Google Drive</a>. It cannot see your other files.</p>
+        <p>Google Drive backup currently works only for accounts the developer has added.</p>
+      </section>
+      <section class="box">
+        <h2>Your choices</h2>
+        <ul>
+          <li>Refuse location, or use never record zones.</li>
+          <li>Leave backup and Travel mode off.</li>
+          <li>Export your data, or delete it.</li>
+        </ul>
+        <p>The <a href="/privacy/">Privacy Policy</a> is the official text.</p>
+      </section>
+    </div>
+  </div>
+  <Faq items={[
+    ['Is there a RoamTrail server?', 'No. We do not receive or see your data.'],
+    ['What Google data is used?', 'Only the hidden app folder for your backup, if you choose Google.'],
+    ['How do I delete it?', 'In the app, open Settings, Storage, then Delete my data. The delete page explains the rest.'],
+  ]} />
+  <Next next={['/download/', 'Download RoamTrail']} related={[['/privacy/', 'Privacy Policy'], ['/delete-data/', 'How to delete your data']]} />
+</Base>

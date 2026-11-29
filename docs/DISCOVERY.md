@@ -1,0 +1,11 @@
+# Search and answer engine notes
+
+Pages read on 29 November 2026. Nobody can promise rankings or AI citations.
+
+- Google no longer shows FAQ rich results (Search documentation changelog, May and June 2026), so the site has real FAQs but no FAQ markup. https://developers.google.com/search/updates
+- A software app rich result needs a rating or a review. There are none, so the markup only describes the app and no rich result is expected. https://developers.google.com/search/docs/appearance/structured-data/software-app
+- Breadcrumb markup is supported. https://developers.google.com/search/docs/appearance/structured-data/breadcrumb
+- AI features need no special files or markup. No llms.txt. https://developers.google.com/search/docs/appearance/ai-features
+- Crawlers: https://developers.openai.com/api/docs/bots , https://support.claude.com/en/articles/8896518 , https://docs.perplexity.ai/guides/bots . robots.txt blocks the training crawlers GPTBot, ClaudeBot and Google-Extended (owner's choice) and allows search crawlers.
+- Bing guidelines: TODO(verify) in a browser. The page did not load fully when read. https://www.bing.com/webmasters/help/webmaster-guidelines-30fba23a
+- BlogPosting and VideoObject markup exist only in templates with no content yet. TODO(verify) when the first post or video is added.

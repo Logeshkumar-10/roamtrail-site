@@ -1,0 +1,11 @@
+---
+// A phone screen from the demo data, in light or dark to match the page.
+interface Props { name: string; alt: string; eager?: boolean; class?: string }
+const { name, alt, eager = false, class: cls } = Astro.props;
+const base = `/assets/images/screens/${name}`;
+---
+
+<picture class:list={['shot', cls]}>
+  <source media="not all" data-dark srcset={`${base}-dark.webp`} />
+  <img src={`${base}-light.webp`} alt={alt} width="540" height="1170" loading={eager ? 'eager' : 'lazy'} fetchpriority={eager ? 'high' : undefined} />
+</picture>

@@ -1,0 +1,22 @@
+---
+import Base from '../layouts/Base.astro';
+import Head from '../components/Head.astro';
+import Next from '../components/Next.astro';
+import Email from '../components/Email.astro';
+---
+
+<Base title="Contact | RoamTrail" description="Email the maker of RoamTrail." crumbs={[['/contact/', 'Contact']]}>
+  <Head title="Contact" lead="Email is the way to reach us. We reply within 2 days." byline={false} />
+  <section class="wrap pair">
+    <div class="box">
+      <h2>Email us</h2>
+      <Email subject="RoamTrail" label="Email us" />
+    </div>
+    <div class="box">
+      <h2>What to include</h2>
+      <p>For a problem, include your phone model, Android version and app version.</p>
+      <p>Do not send your location history, registration number or other personal details.</p>
+    </div>
+  </section>
+  <Next related={[['/feedback/', 'Send feedback'], ['/support/', 'Support']]} />
+</Base>

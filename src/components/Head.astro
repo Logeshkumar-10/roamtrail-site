@@ -1,0 +1,12 @@
+---
+// The title block of a page: one H1, a direct answer, and who wrote it.
+import { site, updated } from '../data/site';
+interface Props { title: string; lead?: string; byline?: boolean }
+const { title, lead, byline = true } = Astro.props;
+---
+
+<header class="wrap pagehead">
+  <h1>{title}</h1>
+  {lead && <p class="lead">{lead}</p>}
+  {byline && <p class="byline">By <a href="/about/">{site.author}</a>. Last updated {updated}.</p>}
+</header>

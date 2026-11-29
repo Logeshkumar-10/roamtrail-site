@@ -1,0 +1,13 @@
+---
+// Where to go from here: one next step and related pages. No page is a dead end.
+interface Props { next?: [string, string]; related: [string, string][] }
+const { next, related } = Astro.props;
+---
+
+<aside class="wrap onward" data-related>
+  <h2>Keep exploring</h2>
+  <ul>
+    {next && <li><a class="btn" href={next[0]}>{next[1]}<span class="go" aria-hidden="true"></span></a></li>}
+    {related.map(([href, text]) => <li><a class="btn line" href={href}>{text}</a></li>)}
+  </ul>
+</aside>

@@ -1,0 +1,23 @@
+---
+import Base from '../layouts/Base.astro';
+import Head from '../components/Head.astro';
+import Next from '../components/Next.astro';
+import Email from '../components/Email.astro';
+---
+
+<Base title="Feedback | RoamTrail" description="Tell us what works and what does not." crumbs={[['/feedback/', 'Feedback']]}>
+  <Head title="Feedback" lead="Ideas and problems are welcome by email. We read them and reply within 2 days." byline={false} />
+  <section class="wrap pair">
+    <div class="box">
+      <h2>Share an idea</h2>
+      <p>Tell us what would make RoamTrail more useful to you.</p>
+      <Email subject="RoamTrail idea" label="Send an idea" />
+    </div>
+    <div class="box">
+      <h2>Report a problem</h2>
+      <p>Say what you tried, what you expected and what happened.</p>
+      <Email subject="RoamTrail problem" label="Report a problem" />
+    </div>
+  </section>
+  <Next related={[['/contact/', 'Contact'], ['/docs/', 'Documentation']]} />
+</Base>

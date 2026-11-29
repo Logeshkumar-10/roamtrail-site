@@ -1,0 +1,80 @@
+---
+// Builds nothing until content/videos holds a video.
+// TODO(verify) with the first video: the chosen host's embed options, what the embed sends,
+// and the current VideoObject and video sitemap requirements.
+import { getCollection, render } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import Head from '../../components/Head.astro';
+import Next from '../../components/Next.astro';
+
+export async function getStaticPaths() {
+  const videos = (await getCollection('videos')).sort((a, b) => a.data.date.localeCompare(b.data.date));
+  if (!videos.length) return [];
+  return [
+    { params: { slug: undefined }, props: { videos } },
+    ...videos.map((video, i) => ({ params: { slug: video.id }, props: { videos, video, prev: videos[i - 1], next: videos[i + 1] } })),
+  ];
+}
+const { videos, video, prev, next } = Astro.props;
+const v = video?.data;
+const Content = video ? (await render(video)).Content : null;
+const clock = (s: number) => `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`;
+const crumbs: [string, string][] = [['/resources/', 'Resources'], ['/videos/', 'Videos']];
+if (video) crumbs.push([`/videos/${video.id}/`, video.data.title]);
+const categories = [...new Set(videos.map((x) => x.data.category))];
+const groups = [['Videos', videos.filter((x) => !x.data.short)], ['Shorts', videos.filter((x) => x.data.short)]] as const;
+---
+
+<Base title={`${v ? v.title : 'Videos'} | RoamTrail`} description={v ? v.description : 'Videos about using RoamTrail.'} {crumbs}
+  schema={v && { '@context': 'https://schema.org', '@type': 'VideoObject', name: v.title, description: v.description, thumbnailUrl: new URL(v.thumbnail, 'https://roamtrail.in').href, uploadDate: v.date, duration: `PT${v.seconds}S`, embedUrl: v.embedUrl }}>
+  <Head title={v ? v.title : 'Videos'} lead={v ? v.description : 'Short walkthroughs of RoamTrail.'} byline={false} />
+  {video && v && Content ? (
+    <article class="wrap reading">
+      <iframe class="player" id="player" src={v.embedUrl} title={v.title} loading="lazy" allow="fullscreen; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+      <p>If the player does not load, <a href={v.embedUrl}>open the video</a> or read the <a href={v.transcript} download>transcript</a>.</p>
+      <h2>Chapters</h2>
+      <ol>{v.chapters.map((c) => <li><button type="button" data-at={c.at}>{clock(c.at)} {c.title}</button></li>)}</ol>
+      <h2>Key points</h2>
+      <ul>{v.takeaways.map((t) => <li>{t}</li>)}</ul>
+      <Content />
+      <p><a href={v.transcript} download>Download the transcript</a>. <a href={v.captions} download>Download captions (SRT)</a>.</p>
+      <div class="pager">
+        {prev ? <a href={`/videos/${prev.id}/`}>Previous: {prev.data.title}</a> : <span />}
+        {next && <a href={`/videos/${next.id}/`}>Next: {next.data.title}</a>}
+      </div>
+      <p><a href="/videos/">All videos</a></p>
+      <p><a class="btn" href="/download/">Download the app</a></p>
+    </article>
+  ) : (
+    <div class="wrap">
+      {videos.length > 6 && <p>{['All', ...categories].map((c) => <button type="button" class="btn small" data-filter={c}>{c}</button>)}</p>}
+      {groups.map(([name, list]) => list.length > 0 && (
+        <section>
+          <h2>{name}</h2>
+          <ul class="cards">{list.map((x) => (
+            <li data-category={x.data.category}>
+              <img src={x.data.thumbnail} alt="" loading="lazy" />
+              <h3><a href={`/videos/${x.id}/`}>{x.data.title}</a></h3>
+              <p>{x.data.description}</p>
+              <p>{x.data.category}, {clock(x.data.seconds)}</p>
+            </li>
+          ))}</ul>
+        </section>
+      ))}
+    </div>
+  )}
+  <Next related={[[v?.docs ?? '/docs/', 'Related guide'], [v?.blog ?? '/download/', v?.blog ? 'Related post' : 'Download RoamTrail']]} />
+  <script>
+    const player = document.querySelector<HTMLIFrameElement>('#player');
+    const base = player?.src;
+    document.querySelectorAll<HTMLButtonElement>('[data-at]').forEach((b) => b.addEventListener('click', () => {
+      const url = new URL(base!);
+      url.searchParams.set('start', b.dataset.at!);
+      url.searchParams.set('autoplay', '1'); // only after the visitor asks
+      player!.src = url.href;
+    }));
+    document.querySelectorAll<HTMLButtonElement>('[data-filter]').forEach((b) => b.addEventListener('click', () => {
+      document.querySelectorAll<HTMLElement>('[data-category]').forEach((c) => (c.hidden = b.dataset.filter !== 'All' && c.dataset.category !== b.dataset.filter));
+    }));
+  </script>
+</Base>

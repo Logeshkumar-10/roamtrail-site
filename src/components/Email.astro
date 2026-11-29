@@ -1,0 +1,30 @@
+---
+// A mail link does nothing on a computer without a mail app, so the address can also be copied.
+import { site } from '../data/site';
+import Icon from './Icon.astro';
+interface Props { subject: string; label: string }
+const { subject, label } = Astro.props;
+---
+
+<div class="email">
+  <div class="actions">
+    <a class="btn" href={`mailto:${site.email}?subject=${encodeURIComponent(subject)}`}><Icon name="mail" size={20} />{label}</a>
+    <button type="button" class="btn quiet" data-copy={site.email} hidden>Copy email address</button>
+  </div>
+  <p>Our address is <strong>{site.email}</strong>. If no mail app opens, copy it into your own mail.</p>
+  <p role="status" class="copied"></p>
+</div>
+<script>
+  document.querySelectorAll<HTMLButtonElement>('[data-copy]').forEach((button) => {
+    button.hidden = false;
+    button.addEventListener('click', async () => {
+      const status = button.closest('.email')!.querySelector('.copied')!;
+      try {
+        await navigator.clipboard.writeText(button.dataset.copy!);
+        status.textContent = 'Address copied.';
+      } catch {
+        status.textContent = 'Could not copy. Please select the address above.';
+      }
+    });
+  });
+</script>
