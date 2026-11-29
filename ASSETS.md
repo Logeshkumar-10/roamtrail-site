@@ -100,8 +100,8 @@ All files are RoamTrail's own, all rights reserved. Fonts: Inter and Plus Jakart
 | /assets/images/screens/map-mint-breeze-light.webp | /, /how-it-works/ | Map with cleared paths through the fog. | App screenshot with sample data | 54 |
 | /assets/images/screens/map-night-racer-dark.webp | / | Map in the Night Racer style, with a dark fog and bright roads. | App screenshot with sample data | 103 |
 | /assets/images/screens/map-night-racer-light.webp | / | Map in the Night Racer style, with a dark fog and bright roads. | App screenshot with sample data | 104 |
-| /assets/images/screens/replay-full-dark.webp | / | Full screen replay of a saved trip with a car marker on the route. | App screenshot with sample data | 79 |
-| /assets/images/screens/replay-full-light.webp | / | Full screen replay of a saved trip with a car marker on the route. | App screenshot with sample data | 71 |
+| /assets/images/screens/replay-full-dark.webp | / | Full screen replay of a saved trip with a car marker on the route. | App screenshot with sample data | 80 |
+| /assets/images/screens/replay-full-light.webp | / | Full screen replay of a saved trip with a car marker on the route. | App screenshot with sample data | 78 |
 | /assets/images/screens/timeline-day-dark.webp | /, /features/, /how-it-works/ | One day with its route, a note and journeys. | App screenshot with sample data | 30 |
 | /assets/images/screens/timeline-day-light.webp | /, /features/, /how-it-works/ | One day with its route, a note and journeys. | App screenshot with sample data | 31 |
 | /assets/images/screens/vehicle-stats-dark.webp | /overview/ | Stats for one vehicle with distance, time, speed, fuel consumption and cost per kilometre. | App screenshot with sample data | 29 |
