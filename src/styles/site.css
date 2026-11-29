@@ -415,7 +415,7 @@ h1, h2, h3 { overflow-wrap: break-word; }
 
 /* Only a card that leads somewhere reacts, and the whole card is its link. */
 .tile, .feature:has(> a), .cards li:has(a), .creator { position: relative; transition: transform 220ms var(--ease-out), box-shadow 220ms var(--ease-out), border-color 200ms ease; }
-.tile > a::before, .tile > div > a::before, .feature > a::before, .cards li a::before, .creator a::before { content: ''; position: absolute; inset: 0; z-index: 1; border-radius: var(--radius); }
+.tile > a::before, .tile > div > a::before, .feature > a::before, .cards li a::before, .creator a:not(.btn)::before { content: ''; position: absolute; inset: 0; z-index: 1; border-radius: var(--radius); }
 .tile:focus-within, .feature:has(> a):focus-within, .cards li:has(a):focus-within, .creator:focus-within { border-color: var(--link); }
 .shot img { transition: transform 400ms var(--ease-out); }
 @media (hover: hover) and (pointer: fine) {
@@ -426,3 +426,5 @@ h1, h2, h3 { overflow-wrap: break-word; }
   .tile, .feature:has(> a), .cards li:has(a), .creator, .shot img { transition: none !important; }
   .tile:hover, .feature:has(> a):hover, .cards li:has(a):hover, .creator:hover, .tile:hover .shot img, .feature:has(> a):hover .shot img, .cards li:has(a):hover .shot img, .creator:hover .shot img { transform: none !important; }
 }
+/* The portfolio button sits above the card-wide link. */
+.creator .btn { position: relative; z-index: 2; white-space: nowrap; margin-top: 0.5rem; }
