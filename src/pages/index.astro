@@ -97,20 +97,6 @@ const schema = {
     </div>
   </section>
 
-  <section class="wrap section backup">
-    <div class="center">
-      <h2>New phone, same history</h2>
-      <p class="lead">Turn on backup and your travel history can follow you when you change or reset your phone. Backup is optional, and it is not a live sync between two phones.</p>
-    </div>
-    <dl class="details">
-      {backupDetails.map(([name, text]) => (<div><dt>{name}</dt><dd>{text}</dd></div>))}
-    </dl>
-    <div class="center">
-      <p>Google Drive backup currently works only for accounts the developer has added.</p>
-      <p><a class="more" href="/docs/backup-and-restore/">How backup and restore work</a></p>
-    </div>
-  </section>
-
   <section class="panel replay">
     <div>
       <h2>Saved trips and replay</h2>
@@ -181,6 +167,20 @@ const schema = {
         <p><a class="more" href="/about/">About the project</a></p>
         <p><a class="more own" href={site.portfolio}>View my portfolio</a></p>
       </div>
+    </div>
+  </section>
+
+  <section class="wrap section backup">
+    <div class="center">
+      <h2>New phone, same history</h2>
+      <p class="lead">Turn on backup and your travel history can follow you when you change or reset your phone. Backup is optional, and it is not a live sync between two phones.</p>
+    </div>
+    <dl class="details">
+      {backupDetails.map(([name, text]) => (<div><dt>{name}</dt><dd>{text}</dd></div>))}
+    </dl>
+    <div class="center">
+      <p>Google Drive backup currently works only for accounts the developer has added.</p>
+      <p><a class="more" href="/docs/backup-and-restore/">How backup and restore work</a></p>
     </div>
   </section>
 </Base>
