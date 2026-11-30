@@ -69,16 +69,6 @@ const schema = {
     </div>
   </section>
 
-  <section class="wrap section center">
-    <h2>How it works</h2>
-    <ol class="stepgrid home-steps">
-      <li><h3>Set up</h3><p>Install the app, add your vehicle or skip it, and allow location.</p></li>
-      <li><h3>Start tracking</h3><p>Tap once. It keeps recording with the phone locked.</p></li>
-      <li><h3>See your map</h3><p>The fog clears along your path, and the Timeline keeps each day.</p></li>
-    </ol>
-    <p><a class="more" href="/how-it-works/">How it works, step by step</a></p>
-  </section>
-
   <section class="wrap section">
     <div class="center">
       <h2>Your travel, in one place</h2>
@@ -107,6 +97,17 @@ const schema = {
     </div>
   </section>
 
+  <section class="wrap section center">
+    <h2>Map styles</h2>
+    <p class="lead">Pick one of 11 map styles, or set your own colours. Shown here: Apricot Glow, Mint Breeze, Lilac Mist and Night Racer.</p>
+    <div class="styles-row">
+      <Shot name="map-apricot-glow" alt="Map in the Apricot Glow style." />
+      <Shot name="map-mint-breeze" alt="Map in the Mint Breeze style." />
+      <Shot name="map-lilac-mist" alt="Map in the Lilac Mist style." />
+      <Shot name="map-night-racer" alt="Map in the Night Racer style, with a dark fog and bright roads." />
+    </div>
+  </section>
+
   <section class="panel replay">
     <div>
       <h2>Saved trips and replay</h2>
@@ -119,22 +120,21 @@ const schema = {
     <Shot name="replay-full" alt="A card with date, time and vehicle over the map, and a bar showing 4.3 of 7.2 kilometres at 32 kilometres per hour." />
   </section>
 
-  <section class="wrap section center">
-    <h2>Map styles</h2>
-    <p class="lead">Pick one of 11 map styles, or set your own colours. Shown here: Apricot Glow, Mint Breeze, Lilac Mist and Night Racer.</p>
-    <div class="styles-row">
-      <Shot name="map-apricot-glow" alt="Map in the Apricot Glow style." />
-      <Shot name="map-mint-breeze" alt="Map in the Mint Breeze style." />
-      <Shot name="map-lilac-mist" alt="Map in the Lilac Mist style." />
-      <Shot name="map-night-racer" alt="Map in the Night Racer style, with a dark fog and bright roads." />
-    </div>
-  </section>
-
   <section class="wrap section">
     <h2>Ideas for using RoamTrail</h2>
     <ul class="uses">
       {uses.map(([name, text], i) => (<li><Icon name={['building-community', 'route', 'player-play', 'walk', 'search', 'gas-station'][i]} /><strong>{name}</strong><span>{text}</span></li>))}
     </ul>
+  </section>
+
+  <section class="wrap section center">
+    <h2>How it works</h2>
+    <ol class="stepgrid home-steps">
+      <li><h3>Set up</h3><p>Install the app, add your vehicle or skip it, and allow location.</p></li>
+      <li><h3>Start tracking</h3><p>Tap once. It keeps recording with the phone locked.</p></li>
+      <li><h3>See your map</h3><p>The fog clears along your path, and the Timeline keeps each day.</p></li>
+    </ol>
+    <p><a class="more" href="/how-it-works/">How it works, step by step</a></p>
   </section>
 
   <section class="wrap section backup">
@@ -177,7 +177,7 @@ const schema = {
   <section class="panel closing" data-related>
     <div>
       <h2>Ready to look around?</h2>
-      <p class="lead">Read how it works, or go straight to the download.</p>
+      <p class="lead">Read the guides, or go straight to the download.</p>
       <div class="actions">
         <a class="btn sun" href="/download/">Download RoamTrail</a>
         <a class="btn ghost" href="/docs/">Read the guides</a>
