@@ -365,14 +365,37 @@ main a.more::after, .tile > a::after, .feature > a::after, .cards li > a:not(.bt
 /* The guide list is a fixed column on wide screens; on phones it must look tappable. */
 @media (min-width: 821px) { .doc .guides > summary::after { content: none; } }
 @media (max-width: 820px) { .doc .guides { border: 1px solid var(--line); border-radius: var(--radius-s); background: var(--surface); padding-inline: 1rem; } }
-/* On this page, and the guide list on the documentation home */
+/* On this page */
 .sheet .toc { margin-top: 1.5rem; padding: 0.25rem 1rem; border: 1px solid var(--line); border-radius: var(--radius-s); }
 .sheet .toc ul { margin: 0; padding: 0 0 0.75rem 1.1rem; }
 .sheet .toc li { margin-block: 0.15rem; }
-.guidelist ul { list-style: none; padding: 0; }
-.guidelist li { margin-block: 0.9rem; }
-.guidelist li > a { font-weight: 500; }
-.guidelist span { display: block; font-size: 0.9375rem; line-height: 1.6; color: var(--text-2); }
+/* Documentation home: an index to scan, not an article to read */
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.dochome h1 { font-size: clamp(2rem, 3.6vw, 2.75rem); }
+.dochome header p { color: var(--text-2); }
+.dochome .search input { border-radius: 12px; background: var(--surface); border-color: color-mix(in srgb, var(--text) 45%, transparent); padding-left: 2.75rem; }
+.dochome .search { position: relative; max-width: 100%; margin-top: 1.5rem; }
+.dochome .search::before { content: ''; position: absolute; left: 1rem; top: 50%; width: 11px; height: 11px; margin-top: -8px; border: 1.75px solid var(--text-2); border-radius: 50%; }
+.dochome .search::after { content: ''; position: absolute; left: calc(1rem + 10px); top: 50%; width: 1.75px; height: 7px; margin-top: 2px; background: var(--text-2); transform: rotate(-45deg); }
+.guidelist { margin-top: 2.5rem; }
+.guidelist h2 { font-size: 1.25rem; letter-spacing: -0.02em; }
+.guidelist ul { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 2rem; list-style: none; padding: 0; margin: 0.9rem 0 0; }
+.doc .guidelist li { position: relative; margin: 0; padding: 0.9rem 0 1rem; border-top: 1px solid var(--line); }
+.guidelist li > a { font: 600 1rem/1.4 var(--head); text-decoration: none; }
+.guidelist li > a::before { content: ''; position: absolute; inset: 0; }
+.guidelist li:hover > a { text-decoration: underline; }
+.guidelist span { display: block; margin-top: 0.25rem; font-size: 0.9375rem; line-height: 1.55; color: var(--text-2); }
+/* The first group is the order a new user follows. */
+.guidelist.start ul { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; counter-reset: step; }
+.doc .guidelist.start li { counter-increment: step; padding: 1.25rem; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-s); box-shadow: var(--lift); }
+.guidelist.start li::before { content: counter(step); display: block; margin-bottom: 0.75rem; font: 700 0.9375rem var(--head); color: var(--text-2); }
+.guidelist.start li:hover { border-color: var(--link); }
+.stuck { margin-top: 2.5rem; padding: 1.25rem 1.5rem; border-radius: var(--radius-s); background: var(--sky); }
+.stuck:empty { display: none; }
+.stuck p { margin: 0; }
+.dochome .byline { margin-top: 1.5rem; }
+@media (max-width: 960px) { .guidelist.start ul { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 620px) { .guidelist ul { grid-template-columns: minmax(0, 1fr); } }
 .doc nav a { display: block; padding: 0.45rem 0.75rem; border-radius: 8px; font-size: 0.9375rem; line-height: 1.4; color: var(--text-2); text-decoration: none; }
 .doc nav a:hover { color: var(--text); background: var(--muted); }
 .doc nav a[aria-current] { color: var(--text); background: var(--sky); font-weight: 500; }
@@ -447,3 +470,4 @@ h1, h2, h3 { overflow-wrap: break-word; }
 .band > .wrap { width: min(1160px, 100% - 2 * clamp(1.5rem, 5vw, 4rem)); }
 /* The data panel heading sits level with the middle of its text, like the other dark panels. */
 .band > .split { align-items: center; padding-block: clamp(2rem, 4vw, 3rem); }
+@media (max-width: 820px) { .dochome { padding-top: 1rem; } }
