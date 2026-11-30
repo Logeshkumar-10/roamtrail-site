@@ -122,9 +122,8 @@ a { color: var(--link); text-underline-offset: 0.25em; text-decoration-thickness
 /* Bento */
 .bento { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 1.25rem; margin-top: 2.5rem; }
 .tile { grid-column: span 2; display: flex; flex-direction: column; padding: 2rem 2rem 0; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--lift); overflow: hidden; transition: transform 260ms var(--ease-out), box-shadow 260ms var(--ease-out); }
-.tile > a { align-self: flex-start; }
+.tile > a { align-self: flex-start; margin-bottom: 1.5rem; }
 .tile .shot { align-self: center; max-width: 250px; margin-top: auto; border-bottom: 0; border-radius: 36px 36px 0 0; height: 330px; }
-.tile > a + .shot, .tile > p + .shot { margin-top: 1.5rem; }
 .tile.wide { grid-column: span 6; display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); gap: 0 2.5rem; padding-right: 2.5rem; }
 .tile.wide .shot { height: 460px; max-width: 280px; align-self: end; margin-top: 0; }
 .tile.wide > div { padding-bottom: 2rem; }
