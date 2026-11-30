@@ -132,7 +132,7 @@ a { color: var(--link); text-underline-offset: 0.25em; text-decoration-thickness
 .details dd { margin: 0.3rem 0 0; color: var(--text-2); font-size: 0.9688rem; }
 
 /* Replay panel */
-.replay { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); gap: 2rem 3rem; align-items: center; padding: clamp(2.5rem, 5vw, 4.5rem) max(1.25rem, calc((100% - 1160px) / 2)); }
+.replay { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); gap: 2rem 3rem; align-items: center; padding: clamp(2.5rem, 5vw, 4.5rem) max(clamp(1.5rem, 5vw, 4rem), calc((100% - 1160px) / 2)); }
 .replay .shot { justify-self: center; }
 .replay .details dd { color: var(--on-ink-2); }
 .replay .details > div { border-top: 1px solid var(--veil-line); padding-top: 1rem; }
@@ -166,7 +166,7 @@ li:nth-child(3n) > .icon { background: var(--sky); }
 .faq h3:first-child { border-top: 0; padding-top: 0; }
 .faq p { padding-bottom: 1.25rem; color: var(--text-2); margin-top: 0.4rem; }
 
-.closing { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); gap: 3rem; align-items: center; padding: clamp(2.5rem, 5vw, 4rem) max(1.25rem, calc((100% - 1160px) / 2)); margin-bottom: 0.75rem; }
+.closing { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); gap: 3rem; align-items: center; padding: clamp(2.5rem, 5vw, 4rem) max(clamp(1.5rem, 5vw, 4rem), calc((100% - 1160px) / 2)); margin-bottom: 0.75rem; }
 .creator { display: flex; gap: 1.25rem; align-items: center; padding: 1.5rem; border-radius: var(--radius); background: var(--veil-1); box-shadow: inset 0 0 0 1px var(--veil-line); }
 .creator h2 { font-size: 1.25rem; }
 .creator p { margin-top: 0.35rem; font-size: 1rem; }
@@ -430,3 +430,5 @@ h1, h2, h3 { overflow-wrap: break-word; }
 /* Backup and restore on Home. */
 .backup .details { margin-block: 2.5rem 1.75rem; }
 .backup .details > div { border-top: 2px solid var(--link); padding-top: 1rem; }
+/* Text keeps the same inner space in every dark panel. */
+.band > .wrap { width: min(1160px, 100% - 2 * clamp(1.5rem, 5vw, 4rem)); }
