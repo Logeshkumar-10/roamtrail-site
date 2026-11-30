@@ -54,7 +54,7 @@ The app opens on the Map, and a small notification shows while it records. It ha
 
 - **Home:** start or stop tracking, your city coverage, and your totals.
 - **Map:** the cleared fog. See [Map and fog](/docs/map/).
-- **Timeline:** your journeys by day. See [Timeline and trips](/docs/timeline-and-trips/).
+- **Timeline:** your journeys by day. See [Timeline](/docs/timeline-and-trips/) and [Saved trips and replay](/docs/saved-trips-and-replay/).
 - **Fuel:** your fills. See [Fuel log](/docs/fuel-log/).
 - **Settings:** everything else.
 
