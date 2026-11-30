@@ -13,6 +13,12 @@ const steps = [
   ['Travel', 'Walk, drive or ride. You can stop recording at any time.'],
   ['Look back', 'Open the Map for the cleared fog and the Timeline for your journeys.'],
 ];
+const sources = [
+  ['Records as you move', 'After you tap Start tracking, your position, time and speed are saved as you travel, even with the screen locked.'],
+  ['Weak signal', 'Readings that are too inaccurate are left out. GPS accuracy varies, so a path can have gaps or wander.'],
+  ['Saved on your phone', 'RoamTrail has no server of its own. A copy goes to your own drive only if you turn on backup.'],
+  ['When the internet is used', 'The map background and city downloads need it, and so do backup and Travel mode if you use them.'],
+];
 ---
 
 <Base title="How RoamTrail works" description="Start tracking, travel, and watch your map clear." crumbs={[['/overview/', 'Overview'], ['/how-it-works/', 'How it works']]}>
@@ -20,6 +26,18 @@ const steps = [
   <section class="wrap center">
     <h2>Six steps to your first map</h2>
     <ol class="stepgrid" style="margin-top: 2.5rem">{steps.map(([name, text]) => (<li><h3>{name}</h3><p>{text}</p></li>))}</ol>
+  </section>
+  <section class="wrap section backup">
+    <div class="center">
+      <h2>Where your travel data comes from</h2>
+      <p class="lead">From your phone's location, which uses GPS. You need no extra device.</p>
+    </div>
+    <dl class="details">
+      {sources.map(([name, text]) => (<div><dt>{name}</dt><dd>{text}</dd></div>))}
+    </dl>
+    <div class="center">
+      <p><a class="more" href="/docs/privacy/">What leaves your phone</a></p>
+    </div>
   </section>
   <section class="wrap section center">
     <h2>What you will see</h2>
