@@ -20,6 +20,8 @@ for (const file of readdirSync(from).filter((f) => f.endsWith('.md') && !skip.ha
       images.add(name);
       return `${q}/assets/images/docs/${name}`;
     })
+    // On the site the contact is the Contact page, not the releases page.
+    .replace(/the contact on the \[releases page\]\([^)]*#contact\)/g, 'the email on the [Contact page](/contact/)')
     .replace(/https:\/\/github\.com\/Logeshkumar-10\/roamtrail-releases#contact/g, '/contact/')
     .replace(/https:\/\/roamtrail\.in\//g, '/')
     // Dark pictures show only when the visitor picks dark on the site.

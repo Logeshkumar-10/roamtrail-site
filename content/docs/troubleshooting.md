@@ -28,5 +28,5 @@ Most problems happen because location isn't set to **Allow all the time**, or be
 
 ## If none of this helps
 
-Write to the contact on the [releases page](/contact/). Include your phone model, Android version, and app version. Don't send your location history, registration number, or other personal details.
+Write to the email on the [Contact page](/contact/). Include your phone model, Android version, and app version. Don't send your location history, registration number, or other personal details.
 

@@ -9,16 +9,19 @@ author: 'Logeshkumar Sivakumar'
 
 RoamTrail is an Android travel tracker that clears a fog map where you go and shows how much of your city you've covered. These guides are for version 0.1.5. Button names are from the English app.
 
+Stuck? Read [Troubleshooting](/docs/troubleshooting/) or the [frequently asked questions](/docs/faq/).
+
 ## Set up
 
 - [Install and update RoamTrail](/docs/install-and-update/)
 - [Getting started with RoamTrail](/docs/getting-started/)
 - [Permissions and battery settings](/docs/permissions-and-battery/)
 
-## The five tabs
+## Using the app
 
 - [Home](/docs/home/)
 - [Map and fog](/docs/map/)
+- [How the coverage percentage works](/docs/coverage/)
 - [Timeline and trips](/docs/timeline-and-trips/)
 - [Notes](/docs/notes/)
 - [Fuel log and receipt scanning](/docs/fuel-log/)
@@ -31,7 +34,6 @@ RoamTrail is an Android travel tracker that clears a fog map where you go and sh
 - [Map styles and map settings](/docs/map-settings/)
 - [Tracking settings](/docs/tracking/)
 - [Tracked cities and Travel mode](/docs/cities-and-travel-mode/)
-- [How the coverage percentage works](/docs/coverage/)
 - [Home and privacy zones](/docs/home-and-privacy-zones/)
 - [Display, language and units](/docs/display-language-units/)
 - [Notifications](/docs/notifications/)

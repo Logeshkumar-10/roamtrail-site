@@ -37,5 +37,5 @@ Refuse location, use [never-record zones](/docs/home-and-privacy-zones/), leave 
 
 ## If something goes wrong
 
-For privacy questions, use the contact on the [releases page](/contact/).
+For privacy questions, use the email on the [Contact page](/contact/).
 

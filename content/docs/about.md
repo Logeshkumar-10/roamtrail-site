@@ -23,6 +23,7 @@ In the picture: (1) Map and data credits, (2) Open-source libraries, (3) Privacy
 Open **Settings** > **About and licences** for:
 
 - The app version and owner.
+- **Help guides** and **Website**: both open roamtrail.in in your browser. The guides are in English.
 - **How recording works**.
 - Map credits and **Open-source libraries**.
 - **Privacy policy** and **Terms of service**.
