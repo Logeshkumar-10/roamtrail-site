@@ -29,10 +29,16 @@ const replayDetails = [
   ['Move and pace', 'Drag the bar to any moment, or change how fast the replay runs. Marks show where each journey starts.'],
   ['Full screen', 'Puts the date, time and vehicle on a card over the map, ready to capture with your phone screen recorder.'],
 ];
+const backupDetails = [
+  ['Your own drive', 'Sign in to back up to your OneDrive or Google Drive. RoamTrail has no server of its own.'],
+  ['On your schedule', 'After each trip, daily, weekly, monthly or only when you ask.'],
+  ['Restore on a new phone', 'Install the app, choose Restore my backup and sign in with the same account. History comes back as of your last backup.'],
+  ['What comes back', 'Journeys, cleared fog, coverage, vehicles, fuel fills, notes, trips, zones, profile and settings. City roads are downloaded again.'],
+];
 const faq = [
   ['Is RoamTrail free?', 'Yes, it is free of charge. It is for people aged 18 or older.'],
   ['Is it on Google Play?', 'No. You download the app file from the releases page and install it on an Android phone.'],
-  ['Where is my travel history kept?', 'On your phone. If you turn on backup, a copy goes to your own OneDrive or Google Drive.'],
+  ['Where is my travel history kept?', 'On your phone. If you turn on backup, a copy goes to your own OneDrive or Google Drive, and you can restore it on a new phone.'],
 ];
 const schema = {
   '@context': 'https://schema.org',
@@ -49,7 +55,7 @@ const schema = {
 <Base title="RoamTrail: fog map travel tracker for Android" description="See where you have been on a fog map and how much of your city you have covered. Free, for Android." {schema}>
   <section class="panel hero">
     <h1>See everywhere you have been.</h1>
-    <p class="lead">RoamTrail is a free Android travel tracker. Your map starts under fog, clears along the path you travel, and shows how much of your city you have covered.</p>
+    <p class="lead">RoamTrail is a free Android travel tracker. Your map starts under fog, clears along the path you travel, and shows how much of your city you have covered. Back up to your own drive and bring your history back on a new phone.</p>
     <div class="actions">
       <a class="btn sun" href="/download/">Download for Android</a>
       <a class="btn ghost" href="/overview/">What is RoamTrail?</a>
@@ -91,6 +97,20 @@ const schema = {
     </div>
   </section>
 
+  <section class="wrap section backup">
+    <div class="center">
+      <h2>New phone, same history</h2>
+      <p class="lead">Turn on backup and your travel history can follow you when you change or reset your phone. Backup is optional, and it is not a live sync between two phones.</p>
+    </div>
+    <dl class="details">
+      {backupDetails.map(([name, text]) => (<div><dt>{name}</dt><dd>{text}</dd></div>))}
+    </dl>
+    <div class="center">
+      <p>Google Drive backup currently works only for accounts the developer has added.</p>
+      <p><a class="more" href="/docs/backup-and-restore/">How backup and restore work</a></p>
+    </div>
+  </section>
+
   <section class="panel replay">
     <div>
       <h2>Saved trips and replay</h2>
@@ -126,7 +146,7 @@ const schema = {
       <h2>Your data stays yours</h2>
       <div>
         <p>There is no RoamTrail server. Your history stays on your phone. The app adds no analytics or advertising; Google ML Kit, used to read receipts, sends diagnostics to Google.</p>
-        <p>Backup is optional and goes to your own drive. With a Google account, RoamTrail asks only for its own hidden app folder in your Google Drive, so it cannot see your other files. Google Drive backup currently works only for accounts the developer has added.</p>
+        <p>Backup is optional and goes to your own drive. With a Google account, RoamTrail asks only for its own hidden app folder in your Google Drive, so it cannot see your other files.</p>
         <div class="links">
           <a href="/privacy-and-data/">Privacy and your data</a>
           <a href="/privacy/">Privacy Policy</a>

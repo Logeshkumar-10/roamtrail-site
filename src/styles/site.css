@@ -428,3 +428,6 @@ h1, h2, h3 { overflow-wrap: break-word; }
 }
 /* The portfolio link sits above the card-wide link. */
 .creator .own { position: relative; z-index: 2; }
+/* Backup and restore on Home. */
+.backup .details { margin-block: 2.5rem 1.75rem; }
+.backup .details > div { border-top: 2px solid var(--link); padding-top: 1rem; }

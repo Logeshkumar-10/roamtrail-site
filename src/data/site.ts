@@ -31,4 +31,4 @@ export const footerGroups = [
 ] as const;
 
 // Shown on our own pages. Change it when their text changes.
-export const updated = '29 November 2026';
+export const updated = '30 November 2026';
