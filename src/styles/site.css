@@ -433,4 +433,4 @@ h1, h2, h3 { overflow-wrap: break-word; }
 /* Text keeps the same inner space in every dark panel. */
 .band > .wrap { width: min(1160px, 100% - 2 * clamp(1.5rem, 5vw, 4rem)); }
 /* The data panel heading sits level with the middle of its text, like the other dark panels. */
-.band > .split { align-items: center; }
+.band > .split { align-items: center; padding-block: clamp(2rem, 4vw, 3rem); }
