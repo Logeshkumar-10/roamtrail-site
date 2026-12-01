@@ -1,7 +1,7 @@
 ---
 title: 'Map and fog'
 description: 'How the fog clears, what the map buttons do, and how the heat layer works.'
-updated: '29 November 2026'
+updated: '1 December 2026'
 author: 'Logeshkumar Sivakumar'
 ---
 
@@ -17,6 +17,12 @@ The map starts covered in fog, and the fog clears along the path you travel, on 
 _The Map screen._
 
 In the picture: (1) Your vehicle, tap to change it, (2) Map settings, (3) Go to your location.
+
+## See yourself on the map
+
+While the map is open and Location is on, you're shown live as the marker of what you're travelling in, in the vehicle's icon and colour, or as a walker. As you move, the marker moves with you. In North-up or Free, a small pointer shows which way you're heading. A faded marker means the position is old or not exact. Tap **Follow my location** to keep the map on you.
+
+Seeing yourself on the map records nothing. Only **Start tracking** does.
 
 ## Map buttons
 
