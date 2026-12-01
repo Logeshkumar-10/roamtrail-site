@@ -1,41 +1,109 @@
 ---
-title: 'What changed in each version'
-description: 'RoamTrail version history from 0.1.1 to 0.1.5 in plain language.'
-updated: '29 November 2026'
+title: 'Release notes'
+description: 'What is in each RoamTrail release, from 0.1.1 to 0.1.5, with dates and download links.'
+updated: '1 December 2026'
 author: 'Logeshkumar Sivakumar'
 ---
 
-# What changed in each version
+# Release notes
 
-These pages describe version 0.1.5. Full notes are on the [releases page](https://github.com/Logeshkumar-10/roamtrail-releases/releases).
+What changed in each RoamTrail release, newest first. Each release has its APK file and checksum on the [releases page](https://github.com/Logeshkumar-10/roamtrail-releases/releases). To move to a newer version, see [Install and update](/docs/install-and-update/).
 
-## 0.1.5 (coming)
+<div class="tablewrap" role="region" aria-label="Table" tabindex="0">
 
+| Version | Released         | In short                                         |
+| ------- | ---------------- | ------------------------------------------------ |
+| 0.1.5   | 1 December 2026  | Flights, easier replay, live Timeline stretch    |
+| 0.1.4   | 26 November 2026 | Terms of service and an updated Privacy Policy   |
+| 0.1.3   | 26 November 2026 | Map, Timeline, typing and city download fixes    |
+| 0.1.2   | 25 November 2026 | Start without a vehicle, replay and backup fixes |
+| 0.1.1   | 24 November 2026 | First public download                            |
 
-- Flights are recognised and shown with a plane icon.
-- Easier route replay, trip start and end times, and a clearer date picker.
-- The current stretch shows in the Timeline while you travel.
-- Better handling of bus, metro and midnight journeys.
-- Faster city downloads, and stopping a city also stops its download.
-- Map credit shown on the map, trip maps and replay; the location button opens phone settings when Location is off.
-- Fixes to the Home map picture, boundary editor, status bar icons and some wording.
-- Travel mode sends a less exact position; the unused "sex" profile field is removed.
+</div>
+
+## 0.1.5 (1 December 2026)
+
+File: RoamTrail-0.1.5.apk. [Download and checksum](https://github.com/Logeshkumar-10/roamtrail-releases/releases/tag/v0.1.5).
+
+### New
+
+- Flights are recognised and shown with a plane icon in the Timeline and saved trips. A flight clears no fog and covers no road.
+- Drag the replay bar to any moment and see the distance covered so far out of the total.
+- **Create from dates** takes a start and end time. Trips may overlap, so a short outing can sit inside a longer trip.
+- While you're still travelling, the Timeline shows the stretch being recorded.
+- **Help guides** and **Website** buttons in Settings, About.
+- Terms of service and a page on how to delete your data.
+
+### Improved
+
+- The Timeline has one date bar with a clearer date picker, and routes are drawn closer to the road.
+- Passenger has its own icon.
+- City downloads make fewer requests and cope better with a busy map server. Stopping tracking a place also stops its download.
+- The map data credit shows on the map, trip maps and full screen replay.
+- Status bar icons stay readable over every map style.
+- "Driving or walking" is now "Way of travel".
+- With the phone's Location off, the map's location button opens the phone's Location settings.
+
+### Fixed
+
+- Starting a trip while on the move keeps the part after you tap.
+- A bus with regular stops is no longer guessed as a metro, and more underground rides are recognised when the city's railway lines are downloaded.
+- A journey crossing midnight is split between the two days.
+- The Home map picture and the boundary editor open on the right part of a place with far apart areas.
+
+### Privacy
+
+- Travel mode sends a less exact position.
+- The unused "sex" profile field is removed, with any saved value.
+- The Privacy Policy is corrected.
+
+### Known limits
+
+- A bus running beside a metro line can still be guessed as Train/Metro. You can correct it in the Timeline.
+- Flight recognition has not been tried on a real flight.
+- Only part of this version has been checked on a phone.
 
 ## 0.1.4 (26 November 2026)
 
-- Terms of service added, with an age of 18 or older. Privacy Policy updated.
+File: RoamTrail-0.1.4.apk. [Download and checksum](https://github.com/Logeshkumar-10/roamtrail-releases/releases/tag/v0.1.4).
+
+- Terms of service added, on the first screen and in Settings, About. Starting the app means you are 18 or older and agree to them.
+- The Privacy Policy now says that, by default, older journeys that are not in a saved trip are reduced.
+- This version was tested on a computer only, not on a phone.
 
 ## 0.1.3 (26 November 2026)
 
-- Fixes to map zoom, Timeline map framing, typing, and boundary downloads. Cost per km on Fuel.
+File: RoamTrail-0.1.3.apk. [Download and checksum](https://github.com/Logeshkumar-10/roamtrail-releases/releases/tag/v0.1.3).
+
+- Following your location from a world view zooms in to your street.
+- The half-hidden map logo is gone.
+- The journey map opens on your route.
+- Forms scroll so the field you're typing in stays above the keyboard.
+- If you refuse location, the app says why it is needed and can open app settings.
+- After drawing a city boundary, the download step appears at once. A slow road server is reported.
+- Fuel shows cost per km and the distance your mileage is based on.
+- These fixes were tested on a computer and partly on emulators, not on a phone.
 
 ## 0.1.2 (25 November 2026)
 
-- Start without a vehicle, Passenger as an active choice, and replay and backup fixes.
+File: RoamTrail-0.1.2.apk. [Download and checksum](https://github.com/Logeshkumar-10/roamtrail-releases/releases/tag/v0.1.2).
+
+- No vehicle? Skip that step when you start. Journeys are saved as Passenger.
+- Passenger can be picked as the active choice. It never counts towards fuel mileage or fuel reminders.
+- The full screen replay card shows the RoamTrail logo.
+- The **Create trip** button stays visible, and future days can't be chosen.
+- Fixed: an edit made during a backup could be left out of the next one.
+- Fixed: signing out of Microsoft forgets the old sign-in at once.
+- Fixed: a problem saving GPS points is now logged.
+- This version was tested on a computer only, not on a phone.
 
 ## 0.1.1 (24 November 2026)
 
-- First public download.
+File: RoamTrail-0.1.1.apk. [Download and checksum](https://github.com/Logeshkumar-10/roamtrail-releases/releases/tag/v0.1.1).
+
+- First public download, with RoamTrail's own app icon and start screen.
+- Fixed the earlier test file closing as soon as it opened, and a Microsoft sign-in problem.
+- Checked on a Pixel 7 Pro: the app opens, all five tabs load, and sign-in and restore work with Microsoft and Google.
 
 ## If something goes wrong
 

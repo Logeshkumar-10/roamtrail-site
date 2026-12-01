@@ -50,5 +50,5 @@ Stuck? Read [Troubleshooting](/docs/troubleshooting/) or the [frequently asked q
 - [Troubleshooting RoamTrail](/docs/troubleshooting/)
 - [Known limitations](/docs/known-limitations/)
 - [Glossary and credits](/docs/glossary-and-credits/)
-- [What changed in each version](/docs/what-changed/)
+- [Release notes](/docs/what-changed/)
 
