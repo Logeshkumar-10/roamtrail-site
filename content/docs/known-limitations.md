@@ -1,7 +1,7 @@
 ---
 title: 'Known limitations'
 description: 'What RoamTrail cannot do, and where its estimates can be wrong.'
-updated: '29 November 2026'
+updated: '1 December 2026'
 author: 'Logeshkumar Sivakumar'
 ---
 
@@ -28,7 +28,7 @@ RoamTrail records and shows your travel. It isn't a navigation, safety, or emerg
 ## Other things to know
 
 - Some phone makers stop background apps.
-- The download is large.
+- From 0.1.6, 32-bit phones aren't supported. 0.1.5 is the last version for them.
 - Google Drive backup is limited to added accounts for now.
 - Without a backup, losing or wiping the phone, or uninstalling, loses your data.
 

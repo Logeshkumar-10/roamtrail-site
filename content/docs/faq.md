@@ -1,7 +1,7 @@
 ---
 title: 'Frequently asked questions'
 description: 'Short answers about installing, permissions, privacy, coverage and backup in RoamTrail.'
-updated: '29 November 2026'
+updated: '1 December 2026'
 author: 'Logeshkumar Sivakumar'
 ---
 
@@ -19,7 +19,7 @@ Yes, it's free of charge.
 
 ## Who can use it?
 
-People aged 18 or older, on Android 7.0 or newer.
+People aged 18 or older, on Android 7.0 or newer with a 64-bit ARM processor, which most recent phones have.
 
 ## Which languages does it have?
 

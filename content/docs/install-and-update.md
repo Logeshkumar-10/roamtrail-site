@@ -1,13 +1,13 @@
 ---
 title: 'Install and update RoamTrail'
 description: 'Download the RoamTrail APK, allow the install on Android, and update without losing your trips.'
-updated: '29 November 2026'
+updated: '1 December 2026'
 author: 'Logeshkumar Sivakumar'
 ---
 
 # Install and update RoamTrail
 
-RoamTrail isn't on Google Play. Download one file (an APK) from the [releases page](https://github.com/Logeshkumar-10/roamtrail-releases/releases) and open it on your phone. You need Android 7.0 or newer, and the download is large (about 185 MB).
+RoamTrail isn't on Google Play. Download one file (an APK) from the [releases page](https://github.com/Logeshkumar-10/roamtrail-releases/releases) and open it on your phone. You need Android 7.0 or newer and a 64-bit ARM phone, which most recent phones are. The download is about 61 MB.
 
 ## Install the app
 
@@ -38,6 +38,7 @@ Get-FileHash .\RoamTrail-<version>.apk -Algorithm SHA256
 
 ## If something goes wrong
 
-- **"App not installed":** check you have free space and Android 7.0 or newer, then download the file again.
+- **"App not installed":** check you have free space, Android 7.0 or newer and a 64-bit ARM phone, then download the file again.
+- **"Package appears to be invalid":** the download may be damaged. Delete it and download it again. If it fails again, try another browser.
 - **Play Protect offers only to stop the install:** don't force it. Check that the file came from the releases page, and tell us using the contact on that page.
 

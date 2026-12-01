@@ -7,7 +7,7 @@ All files are RoamTrail's own, all rights reserved. Fonts: Inter and Plus Jakart
 
 | File | Used on | Alt text | Source | Size (KB) |
 | --- | --- | --- | --- | --- |
-| /assets/icons/roamtrail-logo.svg | /, /404.html, /about/, /contact/, /credits/, /delete-data/ and 39 more |  | RoamTrail logo | 1 |
+| /assets/icons/roamtrail-logo.svg | /, /404.html, /about/, /contact/, /credits/, /delete-data/ and 40 more |  | RoamTrail logo | 1 |
 | /assets/images/docs/about-dark.webp | /docs/about/ | Map and data credits with open-source licences. | Guide picture with sample data | 45 |
 | /assets/images/docs/about-light.webp | /docs/about/ | Map and data credits with open-source licences. | Guide picture with sample data | 52 |
 | /assets/images/docs/backup-dark.webp | /docs/backup-and-restore/ | Backup page with sign in choices. | Guide picture with sample data | 24 |
@@ -67,8 +67,8 @@ All files are RoamTrail's own, all rights reserved. Fonts: Inter and Plus Jakart
 | /assets/images/docs/timeline-year-light.webp | /docs/timeline-and-trips/ | Months of one year shaded by distance. | Guide picture with sample data | 28 |
 | /assets/images/docs/tracking-dark.webp | /docs/permissions-and-battery/, /docs/tracking/ | Tracking status, permissions and battery help. | Guide picture with sample data | 50 |
 | /assets/images/docs/tracking-light.webp | /docs/permissions-and-battery/, /docs/tracking/ | Tracking status, permissions and battery help. | Guide picture with sample data | 55 |
-| /assets/images/docs/trip-replay-dark.webp | /docs/timeline-and-trips/ | Trip route on a map with a replay bar. | Guide picture with sample data | 51 |
-| /assets/images/docs/trip-replay-light.webp | /docs/timeline-and-trips/ | Trip route on a map with a replay bar. | Guide picture with sample data | 56 |
+| /assets/images/docs/trip-replay-dark.webp | /docs/saved-trips-and-replay/ | Trip route on a map with a replay bar. | Guide picture with sample data | 51 |
+| /assets/images/docs/trip-replay-light.webp | /docs/saved-trips-and-replay/ | Trip route on a map with a replay bar. | Guide picture with sample data | 56 |
 | /assets/images/docs/vehicle-form-dark.webp | /docs/journeys-and-vehicles/ | Form with name, type, marker, colour and fuel. | Guide picture with sample data | 38 |
 | /assets/images/docs/vehicle-form-light.webp | /docs/journeys-and-vehicles/ | Form with name, type, marker, colour and fuel. | Guide picture with sample data | 44 |
 | /assets/images/docs/vehicle-stats-dark.webp | /docs/journeys-and-vehicles/ | Cards with distance and time for each vehicle. | Guide picture with sample data | 43 |
@@ -84,10 +84,10 @@ All files are RoamTrail's own, all rights reserved. Fonts: Inter and Plus Jakart
 | /assets/images/logeshkumar-sivakumar.webp | /, /about/ | Logeshkumar Sivakumar, creator of RoamTrail. | Owner's photograph, backdrop removed, used with permission | 29 |
 | /assets/images/screens/city-dark.webp | /, /features/ | City page with coverage ring and road figures. | App screenshot with sample data | 40 |
 | /assets/images/screens/city-light.webp | /, /features/ | City page with coverage ring and road figures. | App screenshot with sample data | 44 |
-| /assets/images/screens/fuel-dark.webp | /, /features/, /overview/ | Fuel log with fills, spend and mileage. | App screenshot with sample data | 27 |
-| /assets/images/screens/fuel-light.webp | /, /features/, /overview/ | Fuel log with fills, spend and mileage. | App screenshot with sample data | 31 |
-| /assets/images/screens/fuel-list-dark.webp | /overview/ | Fills for one vehicle, each with litres, spend, distance and consumption. | App screenshot with sample data | 25 |
-| /assets/images/screens/fuel-list-light.webp | /overview/ | Fills for one vehicle, each with litres, spend, distance and consumption. | App screenshot with sample data | 29 |
+| /assets/images/screens/fuel-dark.webp | /, /features/ | Fuel log with fills, spend and mileage. | App screenshot with sample data | 27 |
+| /assets/images/screens/fuel-light.webp | /, /features/ | Fuel log with fills, spend and mileage. | App screenshot with sample data | 31 |
+| /assets/images/screens/fuel-list-dark.webp | not used |  | App screenshot with sample data | 25 |
+| /assets/images/screens/fuel-list-light.webp | not used |  | App screenshot with sample data | 29 |
 | /assets/images/screens/heat-dark.webp | / | Map with roads coloured by how often they were driven, with a colour legend. | App screenshot with sample data | 43 |
 | /assets/images/screens/heat-light.webp | / | Map with roads coloured by how often they were driven, with a colour legend. | App screenshot with sample data | 43 |
 | /assets/images/screens/home-dark.webp | /how-it-works/, /overview/ | Home screen with the tracking card. | App screenshot with sample data | 24 |
@@ -104,9 +104,9 @@ All files are RoamTrail's own, all rights reserved. Fonts: Inter and Plus Jakart
 | /assets/images/screens/replay-full-light.webp | / | Full screen replay of a saved trip with a car marker on the route. | App screenshot with sample data | 78 |
 | /assets/images/screens/timeline-day-dark.webp | /, /features/, /how-it-works/ | One day with its route, a note and journeys. | App screenshot with sample data | 30 |
 | /assets/images/screens/timeline-day-light.webp | /, /features/, /how-it-works/ | One day with its route, a note and journeys. | App screenshot with sample data | 31 |
-| /assets/images/screens/vehicle-stats-dark.webp | /overview/ | Stats for one vehicle with distance, time, speed, fuel consumption and cost per kilometre. | App screenshot with sample data | 29 |
-| /assets/images/screens/vehicle-stats-light.webp | /overview/ | Stats for one vehicle with distance, time, speed, fuel consumption and cost per kilometre. | App screenshot with sample data | 36 |
-| /assets/images/social/roamtrail-home.jpg | /, /404.html, /about/, /contact/, /credits/, /delete-data/ and 39 more |  | Link preview made from a sample data screenshot | 56 |
+| /assets/images/screens/vehicle-stats-dark.webp | not used |  | App screenshot with sample data | 29 |
+| /assets/images/screens/vehicle-stats-light.webp | not used |  | App screenshot with sample data | 36 |
+| /assets/images/social/roamtrail-home.jpg | /, /404.html, /about/, /contact/, /credits/, /delete-data/ and 40 more |  | Link preview made from a sample data screenshot | 56 |
 
 ## Pages
 
@@ -120,7 +120,7 @@ The primary keyword and target question of each page are in docs/KEYWORDS.md.
 | /contact/ | Contact \| RoamTrail | Email the maker of RoamTrail. | Contact |  |
 | /credits/ | Credits \| RoamTrail | Map data, fonts, icons and services RoamTrail uses. | Credits and licences |  |
 | /delete-data/ | How to delete your data \| RoamTrail | Remove your RoamTrail data from your phone and your drive. | How to delete your data | What is on the phone, and what is in your drive? |
-| /docs/ | RoamTrail help | Guides for installing and using RoamTrail, the Android travel tracker. | RoamTrail help |  |
+| /docs/ | RoamTrail documentation | Guides for installing and using RoamTrail, the Android travel tracker. | RoamTrail documentation |  |
 | /docs/about/ | About and licences \| RoamTrail | App version, credits, licences, privacy policy, terms and recent problems. | About and licences |  |
 | /docs/backup-and-restore/ | Backup and restore \| RoamTrail | Back up RoamTrail to your own OneDrive or Google Drive, choose when, and restore on a new phone. | Backup and restore |  |
 | /docs/cities-and-travel-mode/ | Tracked cities and Travel mode \| RoamTrail | Add a city, download its roads when you agree, use Travel mode. | Tracked cities and Travel mode |  |
@@ -142,12 +142,13 @@ The primary keyword and target question of each page are in docs/KEYWORDS.md.
 | /docs/permissions-and-battery/ | Permissions and battery settings \| RoamTrail | Why RoamTrail asks for each permission, and how to stop your phone from ending the recording. | Permissions and battery settings |  |
 | /docs/privacy/ | Privacy and your data \| RoamTrail | Where your RoamTrail data is kept, what is sent over the internet, and your choices. | Privacy and your data |  |
 | /docs/profile/ | Your profile \| RoamTrail | Add your name and date of birth if you want to. Both are optional. | Your profile |  |
+| /docs/saved-trips-and-replay/ | Saved trips and replay \| RoamTrail | Group journeys into saved trips, replay a route and show the replay full screen. | Saved trips and replay |  |
 | /docs/settings/ | Settings \| RoamTrail | Every page of RoamTrail Settings, in the order the app lists them. | Settings |  |
 | /docs/storage-and-history/ | Storage and old journeys \| RoamTrail | What takes space, how older journeys are simplified, and how to export your data. | Storage and old journeys |  |
-| /docs/timeline-and-trips/ | Timeline and trips \| RoamTrail | Browse your journeys by day, month, year or all time, replay a route and save trips. | Timeline and trips |  |
+| /docs/timeline-and-trips/ | Timeline \| RoamTrail | Browse your journeys by day, month, year or all time, and filter them by vehicle or way of travel. | Timeline |  |
 | /docs/tracking/ | Tracking settings \| RoamTrail | Start or stop recording, get battery help, check past train rides and set your step length. | Tracking settings |  |
 | /docs/troubleshooting/ | Troubleshooting RoamTrail | Fix recording that stops, missing journeys, map loading, downloads and backup problems. | Troubleshooting RoamTrail |  |
-| /docs/what-changed/ | What changed in each version \| RoamTrail | RoamTrail version history from 0.1.1 to 0.1.5 in plain language. | What changed in each version |  |
+| /docs/what-changed/ | Release notes \| RoamTrail | What is in each RoamTrail release, from 0.1.1 to 0.1.6, with dates and download links. | Release notes |  |
 | /download/ | Download RoamTrail for Android | Latest APK, size, checksum and install steps. | Download | Why does Play Protect warn me? / How do I update? |
 | /features/ | RoamTrail features | Fog map, city coverage, timeline, fuel log and backup. | Features | Does it recognise train rides? / Does it give directions? |
 | /feedback/ | Feedback \| RoamTrail | Tell us what works and what does not. | Feedback |  |

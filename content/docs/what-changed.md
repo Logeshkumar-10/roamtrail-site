@@ -1,6 +1,6 @@
 ---
 title: 'Release notes'
-description: 'What is in each RoamTrail release, from 0.1.1 to 0.1.5, with dates and download links.'
+description: 'What is in each RoamTrail release, from 0.1.1 to 0.1.6, with dates and download links.'
 updated: '1 December 2026'
 author: 'Logeshkumar Sivakumar'
 ---
@@ -13,6 +13,7 @@ What changed in each RoamTrail release, newest first. Each release has its APK f
 
 | Version | Released         | In short                                         |
 | ------- | ---------------- | ------------------------------------------------ |
+| 0.1.6   | 1 December 2026  | A much smaller download, for 64-bit ARM phones   |
 | 0.1.5   | 1 December 2026  | Flights, easier replay, live Timeline stretch    |
 | 0.1.4   | 26 November 2026 | Terms of service and an updated Privacy Policy   |
 | 0.1.3   | 26 November 2026 | Map, Timeline, typing and city download fixes    |
@@ -20,6 +21,19 @@ What changed in each RoamTrail release, newest first. Each release has its APK f
 | 0.1.1   | 24 November 2026 | First public download                            |
 
 </div>
+
+## 0.1.6 (1 December 2026)
+
+File: RoamTrail-0.1.6.apk. [Download and checksum](https://github.com/Logeshkumar-10/roamtrail-releases/releases/tag/v0.1.6).
+
+### Changed
+
+- The download is about 61 MB instead of 194 MB. The app itself works the same as 0.1.5.
+- It installs on 64-bit ARM phones only. 32-bit phones can stay on 0.1.5.
+
+### Known limits
+
+- Only installing and opening this version has been checked on a phone.
 
 ## 0.1.5 (1 December 2026)
 
