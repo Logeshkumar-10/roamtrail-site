@@ -12,8 +12,8 @@ All files are RoamTrail's own, all rights reserved. Fonts: Inter and Plus Jakart
 | /assets/images/docs/about-light.webp | /docs/about/ | Map and data credits with open-source licences. | Guide picture with sample data | 52 |
 | /assets/images/docs/backup-dark.webp | /docs/backup-and-restore/ | Backup page with sign in choices. | Guide picture with sample data | 24 |
 | /assets/images/docs/backup-light.webp | /docs/backup-and-restore/ | Backup page with sign in choices. | Guide picture with sample data | 26 |
-| /assets/images/docs/boundary-dark.webp | /docs/cities-and-travel-mode/ | Map with a boundary that can be edited. | Guide picture with sample data | 71 |
-| /assets/images/docs/boundary-light.webp | /docs/cities-and-travel-mode/ | Map with a boundary that can be edited. | Guide picture with sample data | 73 |
+| /assets/images/docs/boundary-dark.webp | /docs/cities-and-travel-mode/ | Map with a many-cornered boundary being drawn. | Guide picture with sample data | 75 |
+| /assets/images/docs/boundary-light.webp | /docs/cities-and-travel-mode/ | Map with a many-cornered boundary being drawn. | Guide picture with sample data | 78 |
 | /assets/images/docs/choose-light.webp | /docs/getting-started/ | Two choices: start new or restore a backup. | Guide picture with sample data | 25 |
 | /assets/images/docs/cities-list-dark.webp | /docs/cities-and-travel-mode/ | Tracked places with travel mode and download settings. | Guide picture with sample data | 47 |
 | /assets/images/docs/cities-list-light.webp | /docs/cities-and-travel-mode/ | Tracked places with travel mode and download settings. | Guide picture with sample data | 52 |
@@ -30,13 +30,13 @@ All files are RoamTrail's own, all rights reserved. Fonts: Inter and Plus Jakart
 | /assets/images/docs/fuel-list-dark.webp | /docs/fuel-log/ | List of fuel fills. | Guide picture with sample data | 36 |
 | /assets/images/docs/fuel-list-light.webp | /docs/fuel-log/ | List of fuel fills. | Guide picture with sample data | 44 |
 | /assets/images/docs/heat-dark.webp | /docs/map/ | Map with roads coloured by how often they were driven. | Guide picture with sample data | 77 |
-| /assets/images/docs/heat-light.webp | /docs/map/ | Map with roads coloured by how often they were driven. | Guide picture with sample data | 77 |
+| /assets/images/docs/heat-light.webp | /docs/map/ | Map with roads coloured by how often they were driven. | Guide picture with sample data | 78 |
 | /assets/images/docs/home-dark.webp | /docs/home/ | Home screen with tracking card, city coverage and totals. | Guide picture with sample data | 36 |
 | /assets/images/docs/home-light.webp | /docs/home/ | Home screen with tracking card, city coverage and totals. | Guide picture with sample data | 40 |
 | /assets/images/docs/journey-edit-dark.webp | /docs/journeys-and-vehicles/ | Choices for vehicle and way of travel. | Guide picture with sample data | 34 |
 | /assets/images/docs/journey-edit-light.webp | /docs/journeys-and-vehicles/ | Choices for vehicle and way of travel. | Guide picture with sample data | 36 |
-| /assets/images/docs/map-mint-breeze-dark.webp | /docs/map/ | Map with cleared paths through a mint coloured fog. | Guide picture with sample data | 93 |
-| /assets/images/docs/map-mint-breeze-light.webp | /docs/map/ | Map with cleared paths through a mint coloured fog. | Guide picture with sample data | 96 |
+| /assets/images/docs/map-mint-breeze-dark.webp | /docs/map/ | Map with cleared paths through a mint coloured fog. | Guide picture with sample data | 96 |
+| /assets/images/docs/map-mint-breeze-light.webp | /docs/map/ | Map with cleared paths through a mint coloured fog. | Guide picture with sample data | 97 |
 | /assets/images/docs/map-settings-dark.webp | /docs/map-settings/ | Map settings with style, orientation and brush width. | Guide picture with sample data | 26 |
 | /assets/images/docs/map-settings-light.webp | /docs/map-settings/ | Map settings with style, orientation and brush width. | Guide picture with sample data | 28 |
 | /assets/images/docs/map-styles-dark.webp | /docs/map-settings/ | List of map styles to choose from. | Guide picture with sample data | 40 |
@@ -88,18 +88,18 @@ All files are RoamTrail's own, all rights reserved. Fonts: Inter and Plus Jakart
 | /assets/images/screens/fuel-light.webp | /, /features/ | Fuel log with fills, spend and mileage. | App screenshot with sample data | 31 |
 | /assets/images/screens/fuel-list-dark.webp | not used |  | App screenshot with sample data | 25 |
 | /assets/images/screens/fuel-list-light.webp | not used |  | App screenshot with sample data | 29 |
-| /assets/images/screens/heat-dark.webp | / | Map with roads coloured by how often they were driven, with a colour legend. | App screenshot with sample data | 43 |
+| /assets/images/screens/heat-dark.webp | / | Map with roads coloured by how often they were driven, with a colour legend. | App screenshot with sample data | 44 |
 | /assets/images/screens/heat-light.webp | / | Map with roads coloured by how often they were driven, with a colour legend. | App screenshot with sample data | 43 |
 | /assets/images/screens/home-dark.webp | /how-it-works/, /overview/ | Home screen with the tracking card. | App screenshot with sample data | 24 |
 | /assets/images/screens/home-light.webp | /how-it-works/, /overview/ | Home screen with the tracking card. | App screenshot with sample data | 27 |
 | /assets/images/screens/map-apricot-glow-dark.webp | / | Map in the Apricot Glow style. | App screenshot with sample data | 60 |
-| /assets/images/screens/map-apricot-glow-light.webp | / | Map in the Apricot Glow style. | App screenshot with sample data | 59 |
+| /assets/images/screens/map-apricot-glow-light.webp | / | Map in the Apricot Glow style. | App screenshot with sample data | 60 |
 | /assets/images/screens/map-lilac-mist-dark.webp | /, /features/ | Map with cleared paths in the Lilac Mist style. | App screenshot with sample data | 56 |
 | /assets/images/screens/map-lilac-mist-light.webp | /, /features/ | Map with cleared paths in the Lilac Mist style. | App screenshot with sample data | 56 |
 | /assets/images/screens/map-mint-breeze-dark.webp | /, /how-it-works/ | Map with cleared paths through the fog. | App screenshot with sample data | 54 |
 | /assets/images/screens/map-mint-breeze-light.webp | /, /how-it-works/ | Map with cleared paths through the fog. | App screenshot with sample data | 54 |
 | /assets/images/screens/map-night-racer-dark.webp | / | Map in the Night Racer style, with a dark fog and bright roads. | App screenshot with sample data | 103 |
-| /assets/images/screens/map-night-racer-light.webp | / | Map in the Night Racer style, with a dark fog and bright roads. | App screenshot with sample data | 104 |
+| /assets/images/screens/map-night-racer-light.webp | / | Map in the Night Racer style, with a dark fog and bright roads. | App screenshot with sample data | 105 |
 | /assets/images/screens/replay-full-dark.webp | / | Full screen replay of a saved trip with a car marker on the route. | App screenshot with sample data | 80 |
 | /assets/images/screens/replay-full-light.webp | / | Full screen replay of a saved trip with a car marker on the route. | App screenshot with sample data | 78 |
 | /assets/images/screens/timeline-day-dark.webp | /, /features/, /how-it-works/ | One day with its route, a note and journeys. | App screenshot with sample data | 30 |

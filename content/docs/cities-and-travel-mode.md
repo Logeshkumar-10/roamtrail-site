@@ -1,7 +1,7 @@
 ---
 title: 'Tracked cities and Travel mode'
 description: 'Add a city, download its roads when you agree, use Travel mode.'
-updated: '29 November 2026'
+updated: '2 December 2026'
 author: 'Logeshkumar Sivakumar'
 ---
 
@@ -46,9 +46,11 @@ The boundary is the line around a tracked place. It is useful when the official 
 
 Yes. On the city page, use **Edit boundary** or **Draw a boundary**. Only roads inside it count.
 
+The boundary can be any shape. Add as many corners as you need, for example to follow a river, a main road or the edge of your neighbourhood.
+
 <picture>
   <source media="not all" data-dark srcset="/assets/images/docs/boundary-dark.webp">
-  <img src="/assets/images/docs/boundary-light.webp" alt="Map with a boundary that can be edited." width="320">
+  <img src="/assets/images/docs/boundary-light.webp" alt="Map with a many-cornered boundary being drawn." width="320">
 </picture>
 
 _Editing a boundary._
