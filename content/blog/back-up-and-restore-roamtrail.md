@@ -51,6 +51,8 @@ On a phone already set up, use **Settings** > **Backup** > **Restore from my bac
 
 _A tour of Settings, including backup. About 55 seconds, with music._
 
+Open the [video page](/videos/settings/) for chapters, captions, a transcript and credits.
+
 ## How do I sign out, export or delete?
 
 **Sign out on this phone** stops backups from this phone. Your files stay in your drive. To export your trips as GPX or GeoJSON, open **Settings** > **Storage**. To delete everything, see [How to delete your data](/delete-data/).

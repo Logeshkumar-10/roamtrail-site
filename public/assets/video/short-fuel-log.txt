@@ -1,0 +1,8 @@
+Log every fill
+Vehicle, brand, litres and amount.
+Or scan the receipt
+It is read on your phone, then you check the values.
+Know your costs
+Mileage and cost per kilometre from your fills.
+Visit us at roamtrail.in
+Documentation, support and the app download are on our website.

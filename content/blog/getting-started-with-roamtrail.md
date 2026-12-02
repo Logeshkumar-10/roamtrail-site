@@ -65,6 +65,8 @@ These are possible uses, not claims about current users.
 
 _Getting started. About 45 seconds, with music._
 
+Open the [video page](/videos/getting-started/) for chapters, captions, a transcript and credits.
+
 ## Questions people ask
 
 ### Can I skip the vehicle?

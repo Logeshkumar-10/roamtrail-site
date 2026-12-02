@@ -1,0 +1,19 @@
+1
+00:00:00,000 --> 00:00:09,000
+How much of your city?
+Add it and see the share of roads and rail you covered.
+
+2
+00:00:09,000 --> 00:00:18,000
+Draw any shape
+Add as many corners as you like. Only roads inside count.
+
+3
+00:00:18,000 --> 00:00:27,000
+Check it as you go
+The figure depends on how complete OpenStreetMap is.
+
+4
+00:00:27,000 --> 00:00:30,000
+Visit us at roamtrail.in
+Documentation, support and the app download are on our website.

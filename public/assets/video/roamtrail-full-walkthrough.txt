@@ -1,0 +1,72 @@
+Think about your own city for a moment.
+How much of it have you really seen?
+Let's find out, with RoamTrail.
+RoamTrail is a free travel tracker for Android.
+As you go about your day, it records where you've been, and the fog on your map slowly clears behind you.
+All of that history stays on your phone.
+And if you like, you can back it up to your own cloud drive.
+So how does it work?
+It's simple, really.
+First, you set it up once.
+Next, you tap Start tracking.
+Then you just travel the way you always do.
+Later, you open the app and look back, on your map and in your timeline.
+Getting started takes four short screens.
+First, you pick your language.
+Next, you tell it whether you're new here, or restoring a backup.
+Then you add your vehicle, or skip that if you don't have one.
+Finally, you allow location all the time.
+And don't worry, nothing is recorded until you tap Start tracking.
+One thing to know: the app is for people aged eighteen and over.
+Now you're on the move.
+It keeps recording, even with your screen locked.
+Open the map, and you can watch yourself move, live, with your own vehicle's marker.
+A little pointer shows which way you're heading.
+A small notification lets you know it's recording.
+Your phone's GPS does the work, so there's nothing extra to carry.
+GPS isn't perfect, though, so now and then your path may wander a little.
+And the map?
+Make it feel like yours.
+There are eleven styles to choose from, including your own colours.
+You can keep north at the top, let the map turn with you, or turn it yourself.
+You can even set how wide your cleared path should be.
+And if you switch on the heat layer, you can see which roads you drive the most.
+The darker the road, the more often you've been there.
+Here's where it gets interesting.
+Add your city, and watch how much of its roads and railway lines you've covered.
+Just remember, that number depends on how complete the open map data is.
+You can even draw a city's boundary yourself, in any shape, with as many corners as you like.
+Then the count matches the area you care about.
+Keep each of your vehicles here too, and pick the one you're using.
+And if you drive, log your fuel to see your mileage and cost per kilometre.
+Then there's your history.
+Your journeys are sorted into walking, driving, train or metro, and flights.
+If it guesses wrong, you can simply fix it.
+In the timeline, you can look back across all time, one year, one month, or just a single day.
+Been on a holiday?
+Save it as a trip.
+Start it before you leave, or create it later from past dates.
+Then go full screen, press play, and watch your route unfold again.
+Your vehicle marker moves along it, with the distance covered, the speed and the time at each moment.
+Everything else lives in Settings.
+This is where you manage your vehicles, tracking and tracked cities.
+Set a home zone, and the roads inside it won't light up as frequent.
+Set a never record zone, and nothing inside it is saved.
+Pick light or dark, one of three languages, and kilometres or miles.
+To keep your history safe, sign in and back it up to your own cloud drive.
+Backup can then run on its own: after each trip, daily, weekly or monthly.
+You choose Wi-Fi, mobile data or both, and whether it waits until you're charging.
+You can also export your trips, or delete your data, whenever you want.
+So what would you do with it?
+Maybe explore your city, one new road at a time.
+Or check whether you've ever been down that street.
+You could look back on a trip with family or friends.
+Or keep an eye on your fuel costs.
+If you ever get stuck, visit us on our website, roamtrail.in.
+You'll find the documentation there, with step by step guides.
+And on the support page, you'll find answers, and you can always email us.
+Ready to try it?
+Visit us on our website to read the documentation.
+Then download the app for your Android phone.
+It isn't on Google Play, so your phone may ask you to allow the install.
+See you on the road.

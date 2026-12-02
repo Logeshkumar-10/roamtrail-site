@@ -58,6 +58,8 @@ Version, credits, open-source licences, the privacy policy, the terms, and a sho
 
 _A tour of Settings. About 55 seconds, with music._
 
+Open the [video page](/videos/settings/) for chapters, captions, a transcript and credits.
+
 ## Questions people ask
 
 ### Where do I stop recording?

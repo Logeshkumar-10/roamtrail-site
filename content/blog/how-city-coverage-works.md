@@ -47,6 +47,8 @@ It is separate. It shows how far you walked there, and the ground you have been 
 
 _City coverage in 30 seconds, with music. Sample data._
 
+Open the [video page](/videos/short-city-coverage/) for chapters, captions, a transcript and credits.
+
 ## Why can the number look wrong?
 
 The percentage depends on two things the app does not control: the map data for the place and your phone's location signal.

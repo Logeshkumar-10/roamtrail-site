@@ -1,0 +1,19 @@
+1
+00:00:00,000 --> 00:00:09,000
+Which road do you use most?
+Your cleared map can show it.
+
+2
+00:00:09,000 --> 00:00:18,000
+Turn on the heat layer
+Darker roads are the ones you drove more often.
+
+3
+00:00:18,000 --> 00:00:27,000
+Home stays quiet
+A home zone shows no heat.
+
+4
+00:00:27,000 --> 00:00:30,000
+Visit us at roamtrail.in
+Documentation, support and the app download are on our website.

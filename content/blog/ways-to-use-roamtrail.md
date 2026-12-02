@@ -17,6 +17,8 @@ docs: /docs/map/
 
 _Ways to use RoamTrail. About 35 seconds, with music._
 
+Open the [video page](/videos/use-cases/) for chapters, captions, a transcript and credits.
+
 ## How can I explore my city one road at a time?
 
 Add your city and see how much of its roads and railway lines you have covered. Take a road you have not tried, and watch the figure grow. The [city coverage guide](/blog/how-city-coverage-works/) explains what counts.

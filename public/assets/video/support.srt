@@ -1,0 +1,19 @@
+1
+00:00:03,000 --> 00:00:10,000
+Visit Our Website
+Find us at roamtrail.in.
+
+2
+00:00:10,000 --> 00:00:17,000
+Documentation
+Step by step guides to the app, on our website.
+
+3
+00:00:17,000 --> 00:00:24,000
+Support
+Troubleshooting and answers. Email us, we reply within 2 days.
+
+4
+00:00:24,000 --> 00:00:27,000
+Visit us at roamtrail.in
+Documentation, support and the app download are on our website.

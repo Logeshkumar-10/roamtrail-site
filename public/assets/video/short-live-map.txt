@@ -1,0 +1,8 @@
+Watch yourself live
+Your vehicle's marker moves on the map.
+See which way you're heading
+A small pointer shows it in North-up or Free.
+Looking records nothing
+Recording starts only when you tap Start tracking.
+Visit us at roamtrail.in
+Documentation, support and the app download are on our website.

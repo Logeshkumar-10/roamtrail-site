@@ -62,6 +62,8 @@ _One day in the Timeline. Sample data._
 
 _RoamTrail in four steps. About 35 seconds, with music._
 
+Open the [video page](/videos/roamtrail-workflow/) for chapters, captions, a transcript and credits.
+
 ## Questions people ask
 
 ### Do I need to keep the app open?

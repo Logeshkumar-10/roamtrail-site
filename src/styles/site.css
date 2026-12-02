@@ -480,3 +480,13 @@ h1, h2, h3 { overflow-wrap: break-word; }
 .post table { display: block; overflow-x: auto; }
 @media (max-width: 620px) { .post table th, .post table td { min-width: 9rem; } }
 .sheet video.wide { max-width: 100%; }
+
+/* Videos */
+video.player { display: block; background: #000; }
+video.player.vertical { max-width: 360px; aspect-ratio: 9 / 16; margin-inline: auto; }
+.cards li > img:not(.cover) { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: var(--radius-s); margin-bottom: 1rem; }
+.cards li[data-short] > img { aspect-ratio: 9 / 16; max-height: 24rem; object-fit: cover; }
+.chapters { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.chapters button { min-height: 44px; padding: 0 1rem; border: 1px solid var(--line); border-radius: var(--radius-s); background: var(--surface); color: var(--text); font: inherit; cursor: pointer; }
+.chapters button:hover { border-color: var(--link); background: var(--muted); }
+.filters { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 2rem 0 0.5rem; }

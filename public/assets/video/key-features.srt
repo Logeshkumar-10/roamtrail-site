@@ -1,0 +1,34 @@
+1
+00:00:03,000 --> 00:00:12,500
+See City Coverage
+Add a city to see how much of its roads and railway lines you have covered.
+
+2
+00:00:12,500 --> 00:00:21,500
+Draw Any City Boundary
+Any shape, with as many corners as you like. Only roads inside it count.
+
+3
+00:00:21,500 --> 00:00:28,500
+Your Vehicles
+Pick the vehicle you are using, or Passenger, walking and more.
+
+4
+00:00:28,500 --> 00:00:35,500
+Fuel Mileage And Cost
+Log your fills to see mileage and cost per kilometre.
+
+5
+00:00:35,500 --> 00:00:44,000
+Most Used Roads
+Turn on the heat layer. Darker roads are the ones you drove more often.
+
+6
+00:00:44,000 --> 00:00:52,000
+Correct A Journey
+The journey type is a guess. Change the vehicle or way of travel.
+
+7
+00:00:52,000 --> 00:00:55,000
+Visit us at roamtrail.in
+Documentation, support and the app download are on our website.

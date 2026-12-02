@@ -1,0 +1,8 @@
+How much of your city?
+Add it and see the share of roads and rail you covered.
+Draw any shape
+Add as many corners as you like. Only roads inside count.
+Check it as you go
+The figure depends on how complete OpenStreetMap is.
+Visit us at roamtrail.in
+Documentation, support and the app download are on our website.
