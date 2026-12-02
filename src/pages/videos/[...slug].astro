@@ -43,9 +43,8 @@ const abs = (path: string) => new URL(path, site.url).href;
       <Content />
       <h2>Credits</h2>
       <ul>{v.credits.map((c) => <li>{c}</li>)}</ul>
-      <p>Credits for the whole site are on the <a href="/credits/">Credits page</a>.</p>
-      <p><a href="/videos/">All videos</a></p>
-      <p><a class="btn" href="/download/">Download the app</a></p>
+      <p class="fine">Credits for the whole site are on the <a href="/credits/">Credits page</a>.</p>
+      <p class="actions"><a class="btn" href="/download/">Download the app</a> <a class="btn line" href="/videos/">All videos</a></p>
     </article>
   ) : (
     <div class="wrap videolist">
