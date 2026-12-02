@@ -9,7 +9,16 @@ const docs = defineCollection({
 });
 const blog = defineCollection({
   loader: md('./content/blog'),
-  schema: z.object({ title: z.string(), description: z.string(), date: z.string(), docs: z.string().optional() }),
+  schema: z.object({
+    title: z.string(),
+    description: z.string(),
+    date: z.string(),
+    order: z.number(),
+    tags: z.array(z.string()),
+    cover: z.string(),
+    coverAlt: z.string(),
+    docs: z.string().optional(),
+  }),
 });
 const videos = defineCollection({
   loader: md('./content/videos'),

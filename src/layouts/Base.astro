@@ -18,8 +18,9 @@ interface Props {
   crumbs?: [string, string][];
   schema?: object;
   noindex?: boolean;
+  image?: string;
 }
-const { title, description, crumbs = [], schema, noindex } = Astro.props;
+const { title, description, crumbs = [], schema, noindex, image: cover } = Astro.props;
 // Videos and Blog join Resources once there is something to show.
 const resources = [
   ...resourcesNav,
@@ -29,7 +30,7 @@ const resources = [
 const canonical = new URL(Astro.url.pathname, site.url).href;
 const path = Astro.url.pathname;
 const area = /^\/(docs|resources|blog|videos)\//.test(path) ? 'learn' : /^\/(download|support|contact|feedback)\//.test(path) ? 'act' : /^\/(privacy|terms|delete-data|credits)\//.test(path) ? 'legal' : 'product';
-const image = new URL('/assets/images/social/roamtrail-home.jpg', site.url).href;
+const image = new URL(cover ?? '/assets/images/social/roamtrail-home.jpg', site.url).href;
 const trail = crumbs.length ? ([['/', 'Home'], ...crumbs] as [string, string][]) : [];
 const breadcrumbSchema = trail.length > 0 && {
   '@context': 'https://schema.org',
