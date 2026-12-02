@@ -54,6 +54,14 @@ _One day in the Timeline. Sample data._
 - You decide when recording begins, and you can stop at any time.
 - Your map grows with every trip, so looking back takes seconds.
 
+## Can I see it in action?
+
+<video class="wide" controls preload="none" playsinline poster="/assets/video/roamtrail-workflow.jpg" aria-label="Video: the four steps. Set up, start tracking, travel, look back.">
+  <source src="/assets/video/roamtrail-workflow.mp4" type="video/mp4">
+</video>
+
+_RoamTrail in four steps. About 35 seconds, with music._
+
 ## Questions people ask
 
 ### Do I need to keep the app open?
@@ -75,3 +83,5 @@ A journey appears after you stop for a short while, or when you stop tracking. I
 ## Next steps
 
 Try it: [download RoamTrail](/download/) and start with [Getting started](/blog/getting-started-with-roamtrail/). What is the first trip you want to see on your map?
+
+Related posts: [Keep RoamTrail recording](/blog/keep-roamtrail-recording/), [Save a trip and replay it](/blog/save-and-replay-trips/), [Back up and restore RoamTrail](/blog/back-up-and-restore-roamtrail/).

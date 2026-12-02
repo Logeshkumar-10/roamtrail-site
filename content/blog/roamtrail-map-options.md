@@ -2,7 +2,7 @@
 title: 'RoamTrail map styles and options'
 description: 'Choose from 11 map styles, turn the map three ways, set how wide your cleared path is, and see your most used roads in RoamTrail.'
 date: '2026-12-02'
-order: 4
+order: 11
 tags: ['map styles', 'map settings', 'heat layer']
 cover: /assets/images/blog/roamtrail-map-options-cover.jpg
 coverAlt: 'RoamTrail map settings with style, orientation and brush width, beside the title Map styles and options.'
@@ -64,6 +64,14 @@ _Often driven roads get darker. Sample data._
 - **See what matters to you.** A wide brush for long drives, a narrow one for walks.
 - **Find your habits.** The heat layer shows the roads you use most, and the ones you do not.
 
+## Can I see it in action?
+
+<video class="wide" controls preload="none" playsinline poster="/assets/video/map-options.jpg" aria-label="Video: eleven map styles, three ways to turn the map and the width of the cleared path.">
+  <source src="/assets/video/map-options.mp4" type="video/mp4">
+</video>
+
+_Map styles and options. About 35 seconds, with music._
+
 ## Questions people ask
 
 ### Does a new style change my recorded data?
@@ -85,3 +93,5 @@ The map data is from OpenStreetMap contributors and the tiles are from OpenFreeM
 ## Next steps
 
 Read the full [map settings guide](/docs/map-settings/), then [try it on your phone](/download/). Which style will you start with?
+
+Related posts: [How city coverage works](/blog/how-city-coverage-works/), [Ways to use RoamTrail](/blog/ways-to-use-roamtrail/).

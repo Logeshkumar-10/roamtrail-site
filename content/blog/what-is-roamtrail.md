@@ -58,6 +58,14 @@ These are possible uses, not claims about who uses the app today. RoamTrail is a
 
 **Who it is not for.** RoamTrail is not a fleet management product. It has no live tracking of other people, no shared or team map, and no navigation. It is for Android only, and it is not on Google Play.
 
+## Can I see it in action?
+
+<video class="wide" controls preload="none" playsinline poster="/assets/video/what-is-roamtrail.jpg" aria-label="Video: what RoamTrail is. A free travel tracker for Android whose map fog clears as you go.">
+  <source src="/assets/video/what-is-roamtrail.mp4" type="video/mp4">
+</video>
+
+_What is RoamTrail. About 30 seconds, with music._
+
 ## Questions people ask
 
 ### Is RoamTrail free?
@@ -79,3 +87,5 @@ No. A receipt photo is read on the phone and not kept, and a spoken note is save
 ## Next steps
 
 Read [Getting started](/docs/getting-started/) or [download RoamTrail](/download/). Which road in your city would you try first?
+
+Related posts: [How to install RoamTrail on Android](/blog/install-roamtrail-on-android/), [Where RoamTrail keeps your travel history](/blog/roamtrail-privacy-and-your-data/), [Ways to use RoamTrail](/blog/ways-to-use-roamtrail/).

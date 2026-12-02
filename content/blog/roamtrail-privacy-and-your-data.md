@@ -1,0 +1,75 @@
+---
+title: 'Where RoamTrail keeps your travel history'
+description: 'Your travel history stays on your phone, and in your own cloud drive only if you turn on backup. What leaves the phone, and how to export or delete it.'
+date: '2026-12-02'
+order: 12
+tags: ['privacy', 'your data', 'privacy zones']
+cover: /assets/images/blog/roamtrail-privacy-and-your-data-cover.jpg
+coverAlt: 'RoamTrail privacy screen inside the app, beside the title Where RoamTrail keeps your travel history.'
+docs: /docs/privacy/
+---
+
+**Your history stays on your phone and, only if you sign in for backup, in your own cloud drive.** RoamTrail has no server of its own, and it adds no advertising or analytics of its own. The official text is the [Privacy Policy](/privacy/). This post explains it in plain words.
+
+## What is stored, and where?
+
+On your phone: your recorded trips, your fog map, vehicles, fuel fills, notes, trips, zones and settings. If you turn on backup, a copy goes to your own OneDrive (Microsoft account) or Google Drive (Google account), in a private space for this app. Without a backup, losing or wiping the phone loses your history.
+
+## What is never saved?
+
+Receipt photos and voice recordings. A receipt photo is read on your phone and not kept. A spoken note is saved as text only.
+
+## What leaves my phone?
+
+Some features need the internet. This table lists what each sends, and when.
+
+| When | What goes out | To |
+| --- | --- | --- |
+| The map is open | The part of the map you view, and your IP address | OpenFreeMap |
+| You search for a place or add a city | The name you typed, or the city's area | OpenStreetMap services |
+| Travel mode is on (off at the start) | Your approximate position, now and then, outside tracked places | OpenStreetMap services |
+| You turn on backup | Your backup | Your own OneDrive or Google Drive |
+| You scan a receipt | Technical details about the phone and the scan, not listed as including the photo or its text | Google (ML Kit) |
+
+## How can I protect places that matter to me?
+
+A **home zone** shows no most-used-roads colour inside it, and you choose its size and whether the fog stays cleared. A **never record zone** saves nothing while you are inside. Points already saved are not deleted. Add one from **Settings** > **Home and privacy zones**, with **Use last position** or **Pick on map**.
+
+<picture>
+  <source media="not all" data-dark srcset="/assets/images/docs/zones-dark.webp">
+  <img src="/assets/images/docs/zones-light.webp" alt="Home and never record zones." width="320">
+</picture>
+
+_Home and privacy zones. Sample data._
+
+## What are my choices?
+
+You decide what is recorded, whether anything is backed up, and when your data is removed. You can:
+
+- refuse location, though then the app cannot record;
+- use never record zones;
+- leave backup and Travel mode off;
+- export your trips as GPX or GeoJSON, in **Settings** > **Storage**;
+- [delete your data](/delete-data/) at any time.
+
+## Questions people ask
+
+### Does RoamTrail have a server?
+
+No. It has no server of its own and adds no advertising or analytics. The table above lists the other services it contacts, and why.
+
+### Who can see my map?
+
+Only you. There is no shared or team map. Backup goes to your own drive.
+
+### How do I delete everything?
+
+In **Settings** > **Storage**, choose **Delete my data**. See [How to delete your data](/delete-data/).
+
+### Where do I ask a privacy question?
+
+Use the contact on the [releases page](https://github.com/Logeshkumar-10/roamtrail-releases#contact).
+
+## Next steps
+
+Read the full [Privacy and data](/privacy-and-data/) page and [Back up and restore RoamTrail](/blog/back-up-and-restore-roamtrail/). What would you want to keep private first?

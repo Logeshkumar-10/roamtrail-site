@@ -479,3 +479,4 @@ h1, h2, h3 { overflow-wrap: break-word; }
 .sheet video { display: block; width: 100%; max-width: 320px; height: auto; margin: 1.25rem auto 0; border-radius: 18px; }
 .post table { display: block; overflow-x: auto; }
 @media (max-width: 620px) { .post table th, .post table td { min-width: 9rem; } }
+.sheet video.wide { max-width: 100%; }

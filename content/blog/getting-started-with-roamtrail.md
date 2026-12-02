@@ -2,7 +2,7 @@
 title: 'Getting started with RoamTrail'
 description: 'Set up RoamTrail in four screens, allow location, tap Start tracking and see your first cleared path.'
 date: '2026-12-02'
-order: 3
+order: 4
 tags: ['getting started', 'setup', 'Android']
 cover: /assets/images/blog/getting-started-with-roamtrail-cover.jpg
 coverAlt: 'RoamTrail location permission screen beside the title Getting started with RoamTrail.'
@@ -57,6 +57,14 @@ These are possible uses, not claims about current users.
 
 **Who it is not for.** RoamTrail needs location all the time to record in the background. If you do not want that, it is not the right app for you.
 
+## Can I see it in action?
+
+<video class="wide" controls preload="none" playsinline poster="/assets/video/getting-started.jpg" aria-label="Video: the four setup screens, from language to allowing location all the time.">
+  <source src="/assets/video/getting-started.mp4" type="video/mp4">
+</video>
+
+_Getting started. About 45 seconds, with music._
+
 ## Questions people ask
 
 ### Can I skip the vehicle?
@@ -78,3 +86,5 @@ Yes. The language, vehicle, map and tracking choices all live in Settings. See t
 ## Next steps
 
 [Download RoamTrail](/download/) and follow the [full getting started guide](/docs/getting-started/). Which vehicle will you add first?
+
+Related posts: [Install RoamTrail on Android](/blog/install-roamtrail-on-android/), [Keep RoamTrail recording](/blog/keep-roamtrail-recording/), [Using RoamTrail without a car](/blog/roamtrail-without-a-car/).

@@ -87,6 +87,14 @@ These are possible uses, not claims about current users. RoamTrail is built for 
 
 **Who it is not for.** RoamTrail is a personal tracker, not a fleet management product. It has no team map, no live view of other people and no navigation. Coverage depends on how complete OpenStreetMap is, and GPS accuracy varies.
 
+## Can I see it in action?
+
+<video class="wide" controls preload="none" playsinline poster="/assets/video/key-features.jpg" aria-label="Video: city coverage, vehicles, fuel mileage, most used roads and correcting a journey.">
+  <source src="/assets/video/key-features.mp4" type="video/mp4">
+</video>
+
+_Key features. About 55 seconds, with music._
+
 ## Questions people ask
 
 ### Why is my coverage percentage low or high?
@@ -108,3 +116,5 @@ Train and metro rides are recognised in a tracked city that has railway lines. T
 ## Next steps
 
 Read [Getting started](/blog/getting-started-with-roamtrail/) or [download RoamTrail](/download/). Which city will you add first?
+
+Related posts: [How city coverage works](/blog/how-city-coverage-works/), [Correct a journey](/blog/correct-a-journey-in-roamtrail/), [The fuel log](/blog/roamtrail-fuel-log/), [Save a trip and replay it](/blog/save-and-replay-trips/).

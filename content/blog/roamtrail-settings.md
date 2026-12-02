@@ -2,7 +2,7 @@
 title: 'A tour of RoamTrail Settings'
 description: 'Every group in RoamTrail Settings in plain language: vehicles, tracking, cities, privacy zones, display, notifications, backup and your data.'
 date: '2026-12-02'
-order: 5
+order: 14
 tags: ['settings', 'privacy zones', 'backup']
 cover: /assets/images/blog/roamtrail-settings-cover.jpg
 coverAlt: 'RoamTrail Settings list in groups, beside the title A tour of RoamTrail Settings.'
@@ -50,6 +50,14 @@ Version, credits, open-source licences, the privacy policy, the terms, and a sho
 - **Control over data and battery.** You choose when it downloads and when it backs up.
 - **Comfort.** Theme, language, units and currency match how you live.
 
+## Can I see it in action?
+
+<video class="wide" controls preload="none" playsinline poster="/assets/video/settings.jpg" aria-label="Video: a tour of RoamTrail Settings.">
+  <source src="/assets/video/settings.mp4" type="video/mp4">
+</video>
+
+_A tour of Settings. About 55 seconds, with music._
+
 ## Questions people ask
 
 ### Where do I stop recording?
@@ -71,3 +79,5 @@ In **Settings** > **Storage**, choose **Delete my data**. See [How to delete you
 ## Next steps
 
 Read the full [Settings guide](/docs/settings/) and the [privacy page](/privacy-and-data/). Which setting will you change first?
+
+Related posts: [Where RoamTrail keeps your travel history](/blog/roamtrail-privacy-and-your-data/), [Back up and restore RoamTrail](/blog/back-up-and-restore-roamtrail/), [Keep RoamTrail recording](/blog/keep-roamtrail-recording/).

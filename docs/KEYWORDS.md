@@ -20,3 +20,13 @@ Guides use the question headings on each page; their keyword is the page title.
 | /blog/roamtrail-map-options/ | How do I change the RoamTrail map style? | RoamTrail map styles |
 | /blog/roamtrail-settings/ | What can I change in RoamTrail Settings? | RoamTrail settings |
 | /blog/roamtrail-key-features/ | What can RoamTrail do? | RoamTrail key features |
+| /blog/install-roamtrail-on-android/ | How do I install RoamTrail on Android? | install RoamTrail APK |
+| /blog/keep-roamtrail-recording/ | How do I keep RoamTrail recording with the screen locked? | RoamTrail background recording battery |
+| /blog/how-city-coverage-works/ | How does the RoamTrail coverage percentage work? | city coverage percentage tracker |
+| /blog/save-and-replay-trips/ | How do I save and replay a trip? | save and replay trips map |
+| /blog/correct-a-journey-in-roamtrail/ | How do I correct a wrong journey type? | correct journey type RoamTrail |
+| /blog/roamtrail-fuel-log/ | How do I see my mileage and cost per kilometre? | fuel log mileage cost per km app |
+| /blog/roamtrail-privacy-and-your-data/ | Where does RoamTrail keep my location history? | private location history tracker |
+| /blog/back-up-and-restore-roamtrail/ | How do I back up and restore RoamTrail? | RoamTrail backup restore |
+| /blog/roamtrail-without-a-car/ | Can I use RoamTrail without a car? | travel tracker for walking and public transport |
+| /blog/ways-to-use-roamtrail/ | What can I use RoamTrail for? | ways to use a travel tracker |
