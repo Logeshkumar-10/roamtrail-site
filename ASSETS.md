@@ -157,11 +157,11 @@ All files are RoamTrail's own, all rights reserved. Fonts: Inter and Plus Jakart
 | /assets/video/map-options.srt | /videos/map-options/ |  | RoamTrail animation with sample data, music-free web version | 1 |
 | /assets/video/map-options.txt | /videos/map-options/ |  | RoamTrail animation with sample data, music-free web version | 1 |
 | /assets/video/map-options.vtt | /videos/map-options/ |  | RoamTrail animation with sample data, music-free web version | 1 |
-| /assets/video/roamtrail-full-walkthrough.jpg | /videos/, /videos/roamtrail-full-walkthrough/ |  | RoamTrail animation with sample data, music-free web version | 50 |
-| /assets/video/roamtrail-full-walkthrough.mp4 | /videos/roamtrail-full-walkthrough/ |  | RoamTrail animation with sample data, music-free web version | 26752 |
+| /assets/video/roamtrail-full-walkthrough.jpg | /, /videos/, /videos/roamtrail-full-walkthrough/ |  | RoamTrail animation with sample data, music-free web version | 50 |
+| /assets/video/roamtrail-full-walkthrough.mp4 | /, /videos/roamtrail-full-walkthrough/ |  | RoamTrail animation with sample data, music-free web version | 26752 |
 | /assets/video/roamtrail-full-walkthrough.srt | /videos/roamtrail-full-walkthrough/ |  | RoamTrail animation with sample data, music-free web version | 7 |
 | /assets/video/roamtrail-full-walkthrough.txt | /videos/roamtrail-full-walkthrough/ |  | RoamTrail animation with sample data, music-free web version | 4 |
-| /assets/video/roamtrail-full-walkthrough.vtt | /videos/roamtrail-full-walkthrough/ |  | RoamTrail animation with sample data, music-free web version | 7 |
+| /assets/video/roamtrail-full-walkthrough.vtt | /, /videos/roamtrail-full-walkthrough/ |  | RoamTrail animation with sample data, music-free web version | 7 |
 | /assets/video/roamtrail-workflow.jpg | /blog/roamtrail-workflow/, /videos/, /videos/roamtrail-workflow/ |  | RoamTrail animation with sample data, music-free web version | 49 |
 | /assets/video/roamtrail-workflow.mp4 | /blog/roamtrail-workflow/, /videos/roamtrail-workflow/ |  | RoamTrail animation with sample data, music-free web version | 2331 |
 | /assets/video/roamtrail-workflow.srt | /videos/roamtrail-workflow/ |  | RoamTrail animation with sample data, music-free web version | 1 |
