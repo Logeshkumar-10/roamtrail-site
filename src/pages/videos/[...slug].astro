@@ -35,8 +35,12 @@ const abs = (path: string) => new URL(path, site.url).href;
         <track kind="captions" src={v.captions.replace(/\.srt$/, '.vtt')} srclang="en" label="English" />
       </video>
       <p>Read the <a href={v.transcript} download>transcript</a> or download the <a href={v.captions} download>captions (SRT)</a>.</p>
-      <h2>Chapters</h2>
-      <ol class="chapters">{v.chapters.map((c) => <li><button type="button" data-at={c.at}>{clock(c.at)} {c.title}</button></li>)}</ol>
+      {v.chapters.length > 2 && (
+        <>
+          <h2>Chapters</h2>
+          <ol class="chapters">{v.chapters.map((c) => <li><button type="button" data-at={c.at}>{clock(c.at)} {c.title}</button></li>)}</ol>
+        </>
+      )}
       <h2>Key points</h2>
       <ul>{v.takeaways.map((t) => <li>{t}</li>)}</ul>
       <h2>About this video</h2>

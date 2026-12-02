@@ -1,6 +1,6 @@
 ---
 title: 'How Much Of Your City Have You Covered'
-description: 'Roads and rail covered, as a share.'
+description: 'How much of your city have you covered? See it as a share of its roads and railway lines.'
 date: '2026-12-01'
 category: 'Features'
 short: true
@@ -15,6 +15,7 @@ chapters:
   - { at: 27, title: 'Get The App' }
 takeaways:
   - 'Only roads inside the boundary count.'
+  - 'Each road counts once, however often you pass it.'
   - 'The figure depends on OpenStreetMap data.'
 docs: /docs/coverage/
 blog: /blog/how-city-coverage-works/
@@ -23,7 +24,9 @@ credits:
   - 'Map data © OpenStreetMap contributors (ODbL). Map tiles by OpenFreeMap © OpenMapTiles.'
 ---
 
-City coverage and editing a city boundary.
+**What you will see.** A city boundary being drawn, roads lighting up and the coverage figure.
+
+**What you gain.** A clear target for exploring: new roads raise the figure, repeats do not.
 
 The screens show sample data.
 

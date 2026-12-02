@@ -1,6 +1,6 @@
 ---
 title: 'RoamTrail Workflow In Four Steps'
-description: 'Set up, start tracking, travel, look back.'
+description: 'Four steps, in order: set up once, tap Start tracking, travel, and look back on your map.'
 date: '2026-12-01'
 category: 'Overview'
 short: false
@@ -15,9 +15,9 @@ chapters:
   - { at: 3, title: 'Workflow' }
   - { at: 31, title: 'Get The App' }
 takeaways:
-  - 'Set up once.'
-  - 'Tap Start tracking, then travel as usual.'
-  - 'Look back on the Map and the Timeline.'
+  - 'Nothing is recorded until you tap Start tracking.'
+  - 'It keeps recording with the screen locked.'
+  - 'You look back on the Map and the Timeline.'
 docs: /docs/getting-started/
 blog: /blog/roamtrail-workflow/
 credits:
@@ -25,7 +25,9 @@ credits:
   - 'Map data © OpenStreetMap contributors (ODbL). Map tiles by OpenFreeMap © OpenMapTiles.'
 ---
 
-The four steps of using RoamTrail, from first start to looking back at your travel.
+**What you will see.** The setup screens, Start tracking, a journey with the screen locked, then the Map and the Timeline.
+
+**What you gain.** You know when recording starts and what you get at the end, before you install.
 
 The screens show sample data.
 

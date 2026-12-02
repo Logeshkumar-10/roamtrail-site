@@ -1,6 +1,6 @@
 ---
 title: 'See Yourself Live On The Map'
-description: 'Your vehicle marker moves with you.'
+description: 'See yourself move on the map, in your vehicle''s own icon and colour.'
 date: '2026-12-01'
 category: 'Features'
 short: true
@@ -14,8 +14,9 @@ chapters:
   - { at: 0, title: 'See Yourself Live On The Map' }
   - { at: 27, title: 'Get The App' }
 takeaways:
-  - 'The marker shows your vehicle.'
-  - 'Looking at the map records nothing.'
+  - 'The marker shows the vehicle you picked.'
+  - 'A small pointer shows your heading in North-up or Free.'
+  - 'Looking at the map records nothing. Only Start tracking does.'
 docs: /docs/map/
 blog: /blog/roamtrail-map-options/
 credits:
@@ -23,7 +24,9 @@ credits:
   - 'Map data © OpenStreetMap contributors (ODbL). Map tiles by OpenFreeMap © OpenMapTiles.'
 ---
 
-How the map shows where you are, live.
+**What you will see.** Your marker moving on the map, with a pointer for the way you are heading.
+
+**What you gain.** Know where you are on your cleared map at a glance.
 
 The screens show sample data.
 

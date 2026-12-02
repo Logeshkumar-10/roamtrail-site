@@ -1,6 +1,6 @@
 ---
 title: 'RoamTrail Settings Tour'
-description: 'Vehicles, zones, display, backup and your data.'
+description: 'A tour of every Settings group: vehicles, zones, display, backup and your data.'
 date: '2026-12-01'
 category: 'Walkthrough'
 short: false
@@ -15,9 +15,9 @@ chapters:
   - { at: 3, title: 'Settings' }
   - { at: 50, title: 'Get The App' }
 takeaways:
-  - 'Home zones show no heat.'
-  - 'Light or dark, English, Tamil or Hindi.'
-  - 'You can export or delete your data.'
+  - 'A home zone shows no heat. A never record zone saves nothing.'
+  - 'Choose light or dark, English, Tamil or Hindi, and kilometres or miles.'
+  - 'Export your trips, or delete your data, under Storage.'
 docs: /docs/settings/
 blog: /blog/roamtrail-settings/
 credits:
@@ -25,7 +25,9 @@ credits:
   - 'Map data © OpenStreetMap contributors (ODbL). Map tiles by OpenFreeMap © OpenMapTiles.'
 ---
 
-A tour of the Settings tab, including home zones, display choices, automatic backup and your data.
+**What you will see.** Vehicles and tracking, home and never record zones, display, language and units, backup to your own drive, and export or delete.
+
+**What you gain.** You stay in control of what is recorded, shown, backed up and deleted.
 
 The screens show sample data.
 

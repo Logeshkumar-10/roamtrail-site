@@ -1,6 +1,6 @@
 ---
 title: 'Documentation And Download'
-description: 'Where to read the documentation and download.'
+description: 'Read the guides and download the app at roamtrail.in. It is not on Google Play.'
 date: '2026-12-01'
 category: 'Getting started'
 short: false
@@ -25,7 +25,9 @@ credits:
   - 'Map data © OpenStreetMap contributors (ODbL). Map tiles by OpenFreeMap © OpenMapTiles.'
 ---
 
-Visit us on our website to read the documentation and download the app.
+**What you will see.** The documentation, the download page and the logo.
+
+**What you gain.** You know where to get the app, and why your phone may ask to allow the install.
 
 The screens show sample data.
 

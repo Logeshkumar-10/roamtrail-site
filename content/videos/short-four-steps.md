@@ -1,6 +1,6 @@
 ---
 title: 'Your Travel Map In Four Steps'
-description: 'From setup to looking back.'
+description: 'Your travel map in four steps, in 35 seconds.'
 date: '2026-12-01'
 category: 'Getting started'
 short: true
@@ -14,7 +14,9 @@ chapters:
   - { at: 0, title: 'Your Travel Map In Four Steps' }
   - { at: 32, title: 'Get The App' }
 takeaways:
-  - 'Set up, start tracking, travel, look back.'
+  - 'Set up once, in four short screens.'
+  - 'Nothing is recorded until you tap Start tracking.'
+  - 'Look back on your cleared map and replay your trips.'
 docs: /docs/getting-started/
 blog: /blog/roamtrail-workflow/
 credits:
@@ -22,7 +24,9 @@ credits:
   - 'Map data © OpenStreetMap contributors (ODbL). Map tiles by OpenFreeMap © OpenMapTiles.'
 ---
 
-The four steps of using RoamTrail.
+**What you will see.** One card for each step: set up, start tracking, travel, look back.
+
+**What you gain.** The whole idea at a glance.
 
 The screens show sample data.
 

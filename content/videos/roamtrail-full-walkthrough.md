@@ -1,6 +1,6 @@
 ---
 title: 'RoamTrail Full Walkthrough'
-description: 'The whole app, from setup to saved trips.'
+description: 'The whole app in five minutes: setup, the fog map, city coverage, the timeline, trips, settings and help.'
 date: '2026-12-01'
 category: 'Walkthrough'
 short: false
@@ -36,7 +36,9 @@ credits:
   - 'Map data © OpenStreetMap contributors (ODbL). Map tiles by OpenFreeMap © OpenMapTiles.'
 ---
 
-A spoken tour of RoamTrail, a free travel tracker for Android: setup, the fog map, tracked cities, the timeline, saved trips, settings and where to get help.
+**What you will see.** Every part of the app in order, with a voice explaining each step.
+
+**What you gain.** Decide whether RoamTrail is for you, or learn it from start to finish before your first trip.
 
 The screens show sample data.
 

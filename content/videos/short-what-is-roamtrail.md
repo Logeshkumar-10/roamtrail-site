@@ -1,6 +1,6 @@
 ---
 title: 'RoamTrail In 30 Seconds'
-description: 'A map that clears as you travel.'
+description: 'A free travel tracker whose map clears as you travel.'
 date: '2026-12-01'
 category: 'Overview'
 short: true
@@ -15,7 +15,8 @@ chapters:
   - { at: 27, title: 'Get The App' }
 takeaways:
   - 'Your map clears as you travel.'
-  - 'See city coverage.'
+  - 'You can see how much of a city you have covered.'
+  - 'It is free, for Android.'
 docs: /docs/map/
 blog: /blog/what-is-roamtrail/
 credits:
@@ -23,7 +24,9 @@ credits:
   - 'Map data © OpenStreetMap contributors (ODbL). Map tiles by OpenFreeMap © OpenMapTiles.'
 ---
 
-What RoamTrail does, in half a minute.
+**What you will see.** The fog clearing along a route and the city coverage figure.
+
+**What you gain.** The idea in half a minute.
 
 The screens show sample data.
 

@@ -1,6 +1,6 @@
 ---
 title: 'More Than A Line On A Map'
-description: 'The main features, one after another.'
+description: 'Five features in 40 seconds: coverage, most used roads, trip replay, fuel and map styles.'
 date: '2026-12-01'
 category: 'Features'
 short: true
@@ -14,7 +14,8 @@ chapters:
   - { at: 0, title: 'More Than A Line On A Map' }
   - { at: 37, title: 'Get The App' }
 takeaways:
-  - 'Five features in forty seconds.'
+  - 'City coverage, most used roads, trip replay, fuel log and map styles.'
+  - 'Each feature has a guide on this site.'
 docs: /docs/coverage/
 blog: /blog/roamtrail-key-features/
 credits:
@@ -22,7 +23,9 @@ credits:
   - 'Map data © OpenStreetMap contributors (ODbL). Map tiles by OpenFreeMap © OpenMapTiles.'
 ---
 
-City coverage, frequent roads, trip replay, fuel and map styles.
+**What you will see.** Each feature in turn, with sample data.
+
+**What you gain.** A fast overview before you read more.
 
 The screens show sample data.
 

@@ -1,6 +1,6 @@
 ---
 title: 'RoamTrail Key Features'
-description: 'City coverage, boundaries, vehicles, fuel and more.'
+description: 'City coverage, vehicles, fuel mileage, most used roads and journey fixes in under a minute.'
 date: '2026-12-01'
 category: 'Features'
 short: false
@@ -27,7 +27,9 @@ credits:
   - 'Map data © OpenStreetMap contributors (ODbL). Map tiles by OpenFreeMap © OpenMapTiles.'
 ---
 
-City coverage, editing a city boundary, vehicles, the fuel log, frequent roads and correcting a journey.
+**What you will see.** Adding a city and its boundary, picking a vehicle, logging a fuel fill, the heat layer and correcting a journey.
+
+**What you gain.** A quick view of what the app can tell you about your travel, and where it can be wrong.
 
 The screens show sample data.
 

@@ -1,6 +1,6 @@
 ---
 title: 'Timeline And Saved Trips'
-description: 'Look back by date, save trips and replay them.'
+description: 'Zoom from all time to one day, save a holiday as a trip, then replay the route.'
 date: '2026-12-01'
 category: 'Features'
 short: false
@@ -16,8 +16,8 @@ chapters:
   - { at: 34, title: 'Get The App' }
 takeaways:
   - 'See all time, a year, a month or a day.'
-  - 'Save a trip before or after you travel.'
-  - 'Replay your route.'
+  - 'Start a trip before you leave, or create it later from past dates.'
+  - 'Replay your route and drag to any moment.'
 docs: /docs/saved-trips-and-replay/
 blog: /blog/save-and-replay-trips/
 credits:
@@ -25,7 +25,9 @@ credits:
   - 'Map data © OpenStreetMap contributors (ODbL). Map tiles by OpenFreeMap © OpenMapTiles.'
 ---
 
-The timeline levels, saving a trip and replaying its route.
+**What you will see.** The timeline levels, starting a trip, creating one from past dates and the replay bar.
+
+**What you gain.** Relive a journey without scrolling through days.
 
 The screens show sample data.
 

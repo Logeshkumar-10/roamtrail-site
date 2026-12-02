@@ -1,6 +1,6 @@
 ---
 title: 'Ways To Use RoamTrail'
-description: 'Ideas for using your travel map.'
+description: 'Explore your city, check a street, look back on a trip and watch fuel costs.'
 date: '2026-12-01'
 category: 'Overview'
 short: false
@@ -15,9 +15,9 @@ chapters:
   - { at: 3, title: 'Use Cases' }
   - { at: 31, title: 'Get The App' }
 takeaways:
-  - 'Explore one new road at a time.'
-  - 'Check whether you have been down a street.'
-  - 'Look back on a trip.'
+  - 'Explore your city one new road at a time.'
+  - 'See at a glance whether you have been down a street.'
+  - 'Replay a trip, and watch your fuel cost per kilometre.'
 docs: /docs/map/
 blog: /blog/ways-to-use-roamtrail/
 credits:
@@ -25,7 +25,9 @@ credits:
   - 'Map data © OpenStreetMap contributors (ODbL). Map tiles by OpenFreeMap © OpenMapTiles.'
 ---
 
-Ideas: explore your city, check a street, look back on a trip and watch fuel costs.
+**What you will see.** The map, a city, a trip replay and the fuel figures.
+
+**What you gain.** Ideas to start with once you have installed it.
 
 The screens show sample data.
 
