@@ -7,7 +7,13 @@ All files are RoamTrail's own, all rights reserved. Fonts: Inter and Plus Jakart
 
 | File | Used on | Alt text | Source | Size (KB) |
 | --- | --- | --- | --- | --- |
-| /assets/icons/roamtrail-logo.svg | /, /404.html, /about/, /contact/, /credits/, /delete-data/ and 40 more |  | RoamTrail logo | 1 |
+| /assets/icons/roamtrail-logo.svg | /, /404.html, /about/, /blog/, /blog/getting-started-with-roamtrail/, /blog/roamtrail-key-features/ and 47 more |  | RoamTrail logo | 1 |
+| /assets/images/blog/getting-started-with-roamtrail-cover.jpg | /blog/, /blog/getting-started-with-roamtrail/ | RoamTrail location permission screen beside the title Getting started with RoamTrail. | Blog cover made from a sample data screenshot | 61 |
+| /assets/images/blog/roamtrail-key-features-cover.jpg | /blog/, /blog/roamtrail-key-features/ | RoamTrail city page with a coverage ring, beside the title RoamTrail key features. | Blog cover made from a sample data screenshot | 67 |
+| /assets/images/blog/roamtrail-map-options-cover.jpg | /blog/, /blog/roamtrail-map-options/ | RoamTrail map settings with style, orientation and brush width, beside the title Map styles and options. | Blog cover made from a sample data screenshot | 54 |
+| /assets/images/blog/roamtrail-settings-cover.jpg | /blog/, /blog/roamtrail-settings/ | RoamTrail Settings list in groups, beside the title A tour of RoamTrail Settings. | Blog cover made from a sample data screenshot | 62 |
+| /assets/images/blog/roamtrail-workflow-cover.jpg | /blog/, /blog/roamtrail-workflow/ | RoamTrail Home screen beside the title RoamTrail in four steps. | Blog cover made from a sample data screenshot | 65 |
+| /assets/images/blog/what-is-roamtrail-cover.jpg | /blog/, /blog/what-is-roamtrail/ | RoamTrail map with cleared paths through a mint coloured fog, beside the title What is RoamTrail. | Blog cover made from a sample data screenshot | 67 |
 | /assets/images/docs/about-dark.webp | /docs/about/ | Map and data credits with open-source licences. | Guide picture with sample data | 45 |
 | /assets/images/docs/about-light.webp | /docs/about/ | Map and data credits with open-source licences. | Guide picture with sample data | 52 |
 | /assets/images/docs/backup-dark.webp | /docs/backup-and-restore/ | Backup page with sign in choices. | Guide picture with sample data | 24 |
@@ -19,28 +25,28 @@ All files are RoamTrail's own, all rights reserved. Fonts: Inter and Plus Jakart
 | /assets/images/docs/cities-list-light.webp | /docs/cities-and-travel-mode/ | Tracked places with travel mode and download settings. | Guide picture with sample data | 52 |
 | /assets/images/docs/city-add-dark.webp | /docs/cities-and-travel-mode/ | Search results to pick a city boundary. | Guide picture with sample data | 35 |
 | /assets/images/docs/city-add-light.webp | /docs/cities-and-travel-mode/ | Search results to pick a city boundary. | Guide picture with sample data | 39 |
-| /assets/images/docs/city-dark.webp | /docs/coverage/ | City page with a coverage ring and road figures. | Guide picture with sample data | 57 |
-| /assets/images/docs/city-light.webp | /docs/coverage/ | City page with a coverage ring and road figures. | Guide picture with sample data | 64 |
+| /assets/images/docs/city-dark.webp | /blog/roamtrail-key-features/, /docs/coverage/ | City page with a coverage ring and road figures. | Guide picture with sample data | 57 |
+| /assets/images/docs/city-light.webp | /blog/roamtrail-key-features/, /docs/coverage/ | City page with a coverage ring and road figures. | Guide picture with sample data | 64 |
 | /assets/images/docs/display-dark.webp | /docs/display-language-units/ | Appearance, language, units and currency. | Guide picture with sample data | 29 |
 | /assets/images/docs/display-light.webp | /docs/display-language-units/ | Appearance, language, units and currency. | Guide picture with sample data | 31 |
 | /assets/images/docs/fuel-add-dark.webp | /docs/fuel-log/ | Form for litres, amount, vehicle and receipt scan. | Guide picture with sample data | 32 |
 | /assets/images/docs/fuel-add-light.webp | /docs/fuel-log/ | Form for litres, amount, vehicle and receipt scan. | Guide picture with sample data | 34 |
-| /assets/images/docs/fuel-dark.webp | /docs/fuel-log/ | Fuel page with fills and mileage. | Guide picture with sample data | 40 |
-| /assets/images/docs/fuel-light.webp | /docs/fuel-log/ | Fuel page with fills and mileage. | Guide picture with sample data | 45 |
+| /assets/images/docs/fuel-dark.webp | /blog/roamtrail-key-features/, /docs/fuel-log/ | Fuel page with fills and mileage. | Guide picture with sample data | 40 |
+| /assets/images/docs/fuel-light.webp | /blog/roamtrail-key-features/, /docs/fuel-log/ | Fuel page with fills and mileage. | Guide picture with sample data | 45 |
 | /assets/images/docs/fuel-list-dark.webp | /docs/fuel-log/ | List of fuel fills. | Guide picture with sample data | 36 |
 | /assets/images/docs/fuel-list-light.webp | /docs/fuel-log/ | List of fuel fills. | Guide picture with sample data | 44 |
 | /assets/images/docs/heat-dark.webp | /docs/map/ | Map with roads coloured by how often they were driven. | Guide picture with sample data | 77 |
 | /assets/images/docs/heat-light.webp | /docs/map/ | Map with roads coloured by how often they were driven. | Guide picture with sample data | 78 |
-| /assets/images/docs/home-dark.webp | /docs/home/ | Home screen with tracking card, city coverage and totals. | Guide picture with sample data | 36 |
-| /assets/images/docs/home-light.webp | /docs/home/ | Home screen with tracking card, city coverage and totals. | Guide picture with sample data | 40 |
-| /assets/images/docs/journey-edit-dark.webp | /docs/journeys-and-vehicles/ | Choices for vehicle and way of travel. | Guide picture with sample data | 34 |
-| /assets/images/docs/journey-edit-light.webp | /docs/journeys-and-vehicles/ | Choices for vehicle and way of travel. | Guide picture with sample data | 36 |
+| /assets/images/docs/home-dark.webp | /blog/what-is-roamtrail/, /docs/home/ | Home screen with tracking card, city coverage and totals. | Guide picture with sample data | 36 |
+| /assets/images/docs/home-light.webp | /blog/what-is-roamtrail/, /docs/home/ | Home screen with tracking card, city coverage and totals. | Guide picture with sample data | 40 |
+| /assets/images/docs/journey-edit-dark.webp | /blog/roamtrail-key-features/, /docs/journeys-and-vehicles/ | Choices for vehicle and way of travel. | Guide picture with sample data | 34 |
+| /assets/images/docs/journey-edit-light.webp | /blog/roamtrail-key-features/, /docs/journeys-and-vehicles/ | Choices for vehicle and way of travel. | Guide picture with sample data | 36 |
 | /assets/images/docs/map-mint-breeze-dark.webp | /docs/map/ | Map with cleared paths through a mint coloured fog. | Guide picture with sample data | 96 |
 | /assets/images/docs/map-mint-breeze-light.webp | /docs/map/ | Map with cleared paths through a mint coloured fog. | Guide picture with sample data | 97 |
-| /assets/images/docs/map-settings-dark.webp | /docs/map-settings/ | Map settings with style, orientation and brush width. | Guide picture with sample data | 26 |
-| /assets/images/docs/map-settings-light.webp | /docs/map-settings/ | Map settings with style, orientation and brush width. | Guide picture with sample data | 28 |
-| /assets/images/docs/map-styles-dark.webp | /docs/map-settings/ | List of map styles to choose from. | Guide picture with sample data | 40 |
-| /assets/images/docs/map-styles-light.webp | /docs/map-settings/ | List of map styles to choose from. | Guide picture with sample data | 39 |
+| /assets/images/docs/map-settings-dark.webp | /blog/roamtrail-map-options/, /docs/map-settings/ | Map settings with style, orientation and brush width. | Guide picture with sample data | 26 |
+| /assets/images/docs/map-settings-light.webp | /blog/roamtrail-map-options/, /docs/map-settings/ | Map settings with style, orientation and brush width. | Guide picture with sample data | 28 |
+| /assets/images/docs/map-styles-dark.webp | /blog/roamtrail-map-options/, /docs/map-settings/ | List of map styles to choose from. | Guide picture with sample data | 40 |
+| /assets/images/docs/map-styles-light.webp | /blog/roamtrail-map-options/, /docs/map-settings/ | List of map styles to choose from. | Guide picture with sample data | 39 |
 | /assets/images/docs/map-vehicle-picker-dark.webp | /docs/journeys-and-vehicles/ | List of vehicles to choose as active. | Guide picture with sample data | 49 |
 | /assets/images/docs/map-vehicle-picker-light.webp | /docs/journeys-and-vehicles/ | List of vehicles to choose as active. | Guide picture with sample data | 52 |
 | /assets/images/docs/note-add-dark.webp | /docs/notes/ | Text field with a speak button. | Guide picture with sample data | 31 |
@@ -49,16 +55,16 @@ All files are RoamTrail's own, all rights reserved. Fonts: Inter and Plus Jakart
 | /assets/images/docs/notifications-light.webp | /docs/notifications/ | Switches for each notification. | Guide picture with sample data | 23 |
 | /assets/images/docs/profile-dark.webp | /docs/profile/ | Name and date of birth fields. | Guide picture with sample data | 24 |
 | /assets/images/docs/profile-light.webp | /docs/profile/ | Name and date of birth fields. | Guide picture with sample data | 25 |
-| /assets/images/docs/settings-dark.webp | /docs/settings/ | Settings list in groups. | Guide picture with sample data | 32 |
-| /assets/images/docs/settings-light.webp | /docs/settings/ | Settings list in groups. | Guide picture with sample data | 37 |
+| /assets/images/docs/settings-dark.webp | /blog/roamtrail-settings/, /docs/settings/ | Settings list in groups. | Guide picture with sample data | 32 |
+| /assets/images/docs/settings-light.webp | /blog/roamtrail-settings/, /docs/settings/ | Settings list in groups. | Guide picture with sample data | 37 |
 | /assets/images/docs/sign-in-light.webp | /docs/backup-and-restore/ | Buttons to sign in with Microsoft or Google. | Guide picture with sample data | 25 |
-| /assets/images/docs/start-light.webp | /docs/getting-started/ | Location permission steps and a Start tracking button. | Guide picture with sample data | 43 |
+| /assets/images/docs/start-light.webp | /blog/getting-started-with-roamtrail/, /docs/getting-started/ | Location permission steps and a Start tracking button. | Guide picture with sample data | 43 |
 | /assets/images/docs/storage-dark.webp | /docs/storage-and-history/ | Storage page with export and delete options. | Guide picture with sample data | 54 |
 | /assets/images/docs/storage-light.webp | /docs/storage-and-history/ | Storage page with export and delete options. | Guide picture with sample data | 61 |
 | /assets/images/docs/timeline-all-dark.webp | /docs/timeline-and-trips/ | Timeline with totals and a map of all journeys. | Guide picture with sample data | 46 |
 | /assets/images/docs/timeline-all-light.webp | /docs/timeline-and-trips/ | Timeline with totals and a map of all journeys. | Guide picture with sample data | 50 |
-| /assets/images/docs/timeline-day-dark.webp | /docs/timeline-and-trips/ | One day with its route, journeys and a note. | Guide picture with sample data | 45 |
-| /assets/images/docs/timeline-day-light.webp | /docs/timeline-and-trips/ | One day with its route, journeys and a note. | Guide picture with sample data | 48 |
+| /assets/images/docs/timeline-day-dark.webp | /blog/roamtrail-workflow/, /docs/timeline-and-trips/ | One day in the Timeline with its route, journeys and a note. | Guide picture with sample data | 45 |
+| /assets/images/docs/timeline-day-light.webp | /blog/roamtrail-workflow/, /docs/timeline-and-trips/ | One day in the Timeline with its route, journeys and a note. | Guide picture with sample data | 48 |
 | /assets/images/docs/timeline-filter-dark.webp | /docs/timeline-and-trips/ | Filter options for journeys. | Guide picture with sample data | 27 |
 | /assets/images/docs/timeline-filter-light.webp | /docs/timeline-and-trips/ | Filter options for journeys. | Guide picture with sample data | 29 |
 | /assets/images/docs/timeline-month-dark.webp | /docs/timeline-and-trips/ | Timeline for one month with a calendar and journeys. | Guide picture with sample data | 42 |
@@ -106,7 +112,19 @@ All files are RoamTrail's own, all rights reserved. Fonts: Inter and Plus Jakart
 | /assets/images/screens/timeline-day-light.webp | /, /features/, /how-it-works/ | One day with its route, a note and journeys. | App screenshot with sample data | 31 |
 | /assets/images/screens/vehicle-stats-dark.webp | not used |  | App screenshot with sample data | 29 |
 | /assets/images/screens/vehicle-stats-light.webp | not used |  | App screenshot with sample data | 36 |
-| /assets/images/social/roamtrail-home.jpg | /, /404.html, /about/, /contact/, /credits/, /delete-data/ and 40 more |  | Link preview made from a sample data screenshot | 56 |
+| /assets/images/social/roamtrail-home.jpg | /, /404.html, /about/, /blog/, /contact/, /credits/ and 41 more |  | Link preview made from a sample data screenshot | 56 |
+| /assets/video/coverage-poster.webp | /blog/roamtrail-key-features/ |  | RoamTrail animation with sample data, music-free web version | 29 |
+| /assets/video/coverage-web.mp4 | /blog/roamtrail-key-features/ |  | RoamTrail animation with sample data, music-free web version | 138 |
+| /assets/video/coverage-web.webm | /blog/roamtrail-key-features/ |  | RoamTrail animation with sample data, music-free web version | 139 |
+| /assets/video/fog-poster.webp | /blog/what-is-roamtrail/ |  | RoamTrail animation with sample data, music-free web version | 20 |
+| /assets/video/fog-web.mp4 | /blog/what-is-roamtrail/ |  | RoamTrail animation with sample data, music-free web version | 674 |
+| /assets/video/fog-web.webm | /blog/what-is-roamtrail/ |  | RoamTrail animation with sample data, music-free web version | 753 |
+| /assets/video/frequent-poster.webp | /blog/roamtrail-map-options/ |  | RoamTrail animation with sample data, music-free web version | 27 |
+| /assets/video/frequent-web.mp4 | /blog/roamtrail-map-options/ |  | RoamTrail animation with sample data, music-free web version | 150 |
+| /assets/video/frequent-web.webm | /blog/roamtrail-map-options/ |  | RoamTrail animation with sample data, music-free web version | 156 |
+| /assets/video/vehicle-poster.webp | /blog/roamtrail-key-features/ |  | RoamTrail animation with sample data, music-free web version | 27 |
+| /assets/video/vehicle-web.mp4 | /blog/roamtrail-key-features/ |  | RoamTrail animation with sample data, music-free web version | 155 |
+| /assets/video/vehicle-web.webm | /blog/roamtrail-key-features/ |  | RoamTrail animation with sample data, music-free web version | 166 |
 
 ## Pages
 
@@ -117,6 +135,13 @@ The primary keyword and target question of each page are in docs/KEYWORDS.md.
 | / | RoamTrail: fog map travel tracker for Android | See where you have been on a fog map and how much of your city you have covered. Free, for Android. | See everywhere you have been. | Is RoamTrail free? / Is it on Google Play? / Where is my travel history kept? / Ready to look around? |
 | /404.html | Page not found \| RoamTrail | This page does not exist. | Page not found |  |
 | /about/ | About \| RoamTrail | Who makes RoamTrail and why it exists. | About the project |  |
+| /blog/ | Blog \| RoamTrail | What RoamTrail does, how it works and who it helps. | Blog |  |
+| /blog/getting-started-with-roamtrail/ | Getting started with RoamTrail \| RoamTrail | Set up RoamTrail in four screens, allow location, tap Start tracking and see your first cleared path. | Getting started with RoamTrail | What are the four setup screens? / Why does RoamTrail ask for location all the time? / What happens after setup? / Can I skip the vehicle? / Nothing is recorded. What do I check? / Will I lose my trips when I update? / Can I change my choices later? |
+| /blog/roamtrail-key-features/ | RoamTrail key features \| RoamTrail | City coverage, journey types, vehicles, fuel mileage, most used roads and trip replay: what RoamTrail does and how each feature helps. | RoamTrail key features | What is city coverage? / How are journeys sorted? / How do vehicles work? / What does the fuel log do? / What are most used roads? / What are trips and replay? / Why is my coverage percentage low or high? / Can I correct a journey that was labelled wrongly? / Does it save my receipt photos? / Does it work for trains? |
+| /blog/roamtrail-map-options/ | RoamTrail map styles and options \| RoamTrail | Choose from 11 map styles, turn the map three ways, set how wide your cleared path is, and see your most used roads in RoamTrail. | RoamTrail map styles and options | How do I change the map style? / How can I turn the map? / How wide should the cleared path be? / What is the heat layer? / How does this help? / Does a new style change my recorded data? / I changed the brush width and nothing changed. Why? / Is there a satellite or 3D view? / What do the credits on the map mean? |
+| /blog/roamtrail-settings/ | A tour of RoamTrail Settings \| RoamTrail | Every group in RoamTrail Settings in plain language: vehicles, tracking, cities, privacy zones, display, notifications, backup and your data. | A tour of RoamTrail Settings | What is in the “You” group? / What is in “Map and tracking”? / What is in “App”? / What is in “Your data”? / What is in “About”? / How does this help? / Where do I stop recording? / What is the difference between a home zone and a never record zone? / Can I export my trips? / How do I delete everything? |
+| /blog/roamtrail-workflow/ | RoamTrail in four steps \| RoamTrail | How RoamTrail works from start to finish: set up once, tap Start tracking, travel as usual, then look back on your map and timeline. | RoamTrail in four steps | Step 1: How do I set it up? / Step 2: How do I start tracking? / Step 3: What happens while I travel? / Step 4: How do I look back? / What can I add around the four steps? / How does this help? / Do I need to keep the app open? / Can I stop recording? / Where is my data? / Why is a journey missing from the Timeline? |
+| /blog/what-is-roamtrail/ | What is RoamTrail? \| RoamTrail | RoamTrail is a free Android travel tracker. It clears a fog map along the path you travel and shows how much of a city you have covered. | What is RoamTrail? | What does RoamTrail do? / How does it work? / Where is my travel history kept? / Is RoamTrail free? / Who can use it? / Does it work without a car? / Does it save my receipt photos or voice? |
 | /contact/ | Contact \| RoamTrail | Email the maker of RoamTrail. | Contact |  |
 | /credits/ | Credits \| RoamTrail | Map data, fonts, icons and services RoamTrail uses. | Credits and licences |  |
 | /delete-data/ | How to delete your data \| RoamTrail | Remove your RoamTrail data from your phone and your drive. | How to delete your data | What is on the phone, and what is in your drive? |

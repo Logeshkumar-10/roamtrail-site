@@ -471,3 +471,11 @@ h1, h2, h3 { overflow-wrap: break-word; }
 /* The data panel heading sits level with the middle of its text, like the other dark panels. */
 .band > .split { align-items: center; padding-block: clamp(2rem, 4vw, 3rem); }
 @media (max-width: 820px) { .dochome { padding-top: 1rem; } }
+
+/* Blog: cover images and clips */
+.cover { display: block; width: 100%; height: auto; border-radius: var(--radius-s); }
+.cards li > .cover { margin-bottom: 1rem; }
+.sheet img.cover { max-width: 100%; margin: 1.25rem 0 0; border-radius: var(--radius-s); }
+.sheet video { display: block; width: 100%; max-width: 320px; height: auto; margin: 1.25rem auto 0; border-radius: 18px; }
+.post table { display: block; overflow-x: auto; }
+@media (max-width: 620px) { .post table th, .post table td { min-width: 9rem; } }

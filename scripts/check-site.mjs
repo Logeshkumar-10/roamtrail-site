@@ -107,6 +107,8 @@ ${routes.map((r) => `| ${r} | ${parent(r)} | ${depth.get(r) ?? ''} | ${some(inbo
     [/images\/docs\//, 'Guide picture with sample data'],
     [/logeshkumar/, "Owner's photograph, backdrop removed, used with permission"],
     [/social\//, 'Link preview made from a sample data screenshot'],
+    [/images\/blog\//, 'Blog cover made from a sample data screenshot'],
+    [/assets\/video\//, 'RoamTrail animation with sample data, music-free web version'],
     [/icons\//, 'RoamTrail logo'],
   ];
   const html = [...pages.values()].join('\n');

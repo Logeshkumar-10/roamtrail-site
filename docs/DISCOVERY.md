@@ -8,4 +8,4 @@ Pages read on 29 November 2026. Nobody can promise rankings or AI citations.
 - AI features need no special files or markup. No llms.txt. https://developers.google.com/search/docs/appearance/ai-features
 - Crawlers: https://developers.openai.com/api/docs/bots , https://support.claude.com/en/articles/8896518 , https://docs.perplexity.ai/guides/bots . robots.txt blocks the training crawlers GPTBot, ClaudeBot and Google-Extended (owner's choice) and allows search crawlers.
 - Bing guidelines: TODO(verify) in a browser. The page did not load fully when read. https://www.bing.com/webmasters/help/webmaster-guidelines-30fba23a
-- BlogPosting and VideoObject markup exist only in templates with no content yet. TODO(verify) when the first post or video is added.
+- BlogPosting markup is on every blog post (headline, description, image, dates, author). VideoObject markup exists only in a template with no content yet. TODO(verify) when the first video is added. FAQPage markup is not added: Google documents that FAQ rich results are no longer shown, so the questions stay as visible text (read 2 December 2026).
