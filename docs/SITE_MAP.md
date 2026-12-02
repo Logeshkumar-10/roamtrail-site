@@ -17,7 +17,7 @@ graph TD
 
 | Page | Parent | Clicks from Home | Linked from | Links to |
 | --- | --- | --- | --- | --- |
-| / |  | 0 | /404.html, /about/, /blog/, /blog/back-up-and-restore-roamtrail/, /blog/correct-a-journey-in-roamtrail/, /blog/getting-started-with-roamtrail/ and 78 more | /, /overview/, /features/, /how-it-works/, /use-cases/, /privacy-and-data/ and 21 more |
+| / |  | 0 | /404.html, /about/, /blog/, /blog/back-up-and-restore-roamtrail/, /blog/correct-a-journey-in-roamtrail/, /blog/getting-started-with-roamtrail/ and 78 more | /, /overview/, /features/, /how-it-works/, /use-cases/, /privacy-and-data/ and 22 more |
 | /404.html |  |  |  | /404.html, /, /overview/, /features/, /how-it-works/, /use-cases/ and 16 more |
 | /about/ | / | 1 | /, /404.html, /blog/, /blog/back-up-and-restore-roamtrail/, /blog/correct-a-journey-in-roamtrail/, /blog/getting-started-with-roamtrail/ and 78 more | /about/, /, /overview/, /features/, /how-it-works/, /use-cases/ and 15 more |
 | /blog/ | / | 1 | /, /404.html, /about/, /blog/back-up-and-restore-roamtrail/, /blog/correct-a-journey-in-roamtrail/, /blog/getting-started-with-roamtrail/ and 78 more | /blog/, /, /overview/, /features/, /how-it-works/, /use-cases/ and 31 more |
@@ -86,7 +86,7 @@ graph TD
 | /videos/how-it-works/ | /videos/ | 2 | /blog/keep-roamtrail-recording/, /videos/ | /videos/how-it-works/, /, /overview/, /features/, /how-it-works/, /use-cases/ and 18 more |
 | /videos/key-features/ | /videos/ | 2 | /blog/roamtrail-key-features/, /videos/ | /videos/key-features/, /, /overview/, /features/, /how-it-works/, /use-cases/ and 20 more |
 | /videos/map-options/ | /videos/ | 2 | /blog/roamtrail-map-options/, /videos/ | /videos/map-options/, /, /overview/, /features/, /how-it-works/, /use-cases/ and 18 more |
-| /videos/roamtrail-full-walkthrough/ | /videos/ | 2 | /videos/ | /videos/roamtrail-full-walkthrough/, /, /overview/, /features/, /how-it-works/, /use-cases/ and 18 more |
+| /videos/roamtrail-full-walkthrough/ | /videos/ | 1 | /, /videos/ | /videos/roamtrail-full-walkthrough/, /, /overview/, /features/, /how-it-works/, /use-cases/ and 18 more |
 | /videos/roamtrail-workflow/ | /videos/ | 2 | /blog/roamtrail-workflow/, /videos/ | /videos/roamtrail-workflow/, /, /overview/, /features/, /how-it-works/, /use-cases/ and 18 more |
 | /videos/saved-trips/ | /videos/ | 2 | /blog/save-and-replay-trips/, /videos/ | /videos/saved-trips/, /, /overview/, /features/, /how-it-works/, /use-cases/ and 18 more |
 | /videos/settings/ | /videos/ | 2 | /blog/back-up-and-restore-roamtrail/, /blog/roamtrail-settings/, /videos/ | /videos/settings/, /, /overview/, /features/, /how-it-works/, /use-cases/ and 18 more |
