@@ -66,6 +66,8 @@ These are possible uses, not claims about who uses the app today. RoamTrail is a
 
 _What is RoamTrail. About 30 seconds, with music._
 
+Open the [video page](/videos/what-is-roamtrail/) for chapters, captions, a transcript and credits.
+
 ## Questions people ask
 
 ### Is RoamTrail free?

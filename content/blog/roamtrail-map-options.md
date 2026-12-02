@@ -72,6 +72,8 @@ _Often driven roads get darker. Sample data._
 
 _Map styles and options. About 35 seconds, with music._
 
+Open the [video page](/videos/map-options/) for chapters, captions, a transcript and credits.
+
 ## Questions people ask
 
 ### Does a new style change my recorded data?

@@ -17,6 +17,8 @@ docs: /docs/permissions-and-battery/
 
 _How recording works. About 40 seconds, with music._
 
+Open the [video page](/videos/how-it-works/) for chapters, captions, a transcript and credits.
+
 ## What does RoamTrail ask for, and why?
 
 | Permission | Why | When you are asked |

@@ -1,0 +1,14 @@
+See City Coverage
+Add a city to see how much of its roads and railway lines you have covered.
+Draw Any City Boundary
+Any shape, with as many corners as you like. Only roads inside it count.
+Your Vehicles
+Pick the vehicle you are using, or Passenger, walking and more.
+Fuel Mileage And Cost
+Log your fills to see mileage and cost per kilometre.
+Most Used Roads
+Turn on the heat layer. Darker roads are the ones you drove more often.
+Correct A Journey
+The journey type is a guess. Change the vehicle or way of travel.
+Visit us at roamtrail.in
+Documentation, support and the app download are on our website.

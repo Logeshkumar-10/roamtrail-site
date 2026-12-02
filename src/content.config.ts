@@ -29,7 +29,8 @@ const videos = defineCollection({
     category: z.enum(['Overview', 'Getting started', 'Features', 'Walkthrough']),
     short: z.boolean().default(false),
     seconds: z.number(),
-    embedUrl: z.string().url(),
+    order: z.number(),
+    file: z.string(),
     thumbnail: z.string(),
     captions: z.string(),
     transcript: z.string(),
@@ -37,6 +38,7 @@ const videos = defineCollection({
     takeaways: z.array(z.string()),
     docs: z.string().optional(),
     blog: z.string().optional(),
+    credits: z.array(z.string()),
   }),
 });
 export const collections = { docs, blog, videos };

@@ -1,0 +1,19 @@
+1
+00:00:00,000 --> 00:00:09,000
+Log every fill
+Vehicle, brand, litres and amount.
+
+2
+00:00:09,000 --> 00:00:18,000
+Or scan the receipt
+It is read on your phone, then you check the values.
+
+3
+00:00:18,000 --> 00:00:27,000
+Know your costs
+Mileage and cost per kilometre from your fills.
+
+4
+00:00:27,000 --> 00:00:30,000
+Visit us at roamtrail.in
+Documentation, support and the app download are on our website.

@@ -17,6 +17,8 @@ docs: /docs/saved-trips-and-replay/
 
 _Timeline and saved trips. About 40 seconds, with music. Sample data._
 
+Open the [video page](/videos/saved-trips/) for chapters, captions, a transcript and credits.
+
 ## How do I start a trip?
 
 Start it before you leave. Journeys from then until you end it join the trip.

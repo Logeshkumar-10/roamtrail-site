@@ -1,0 +1,14 @@
+Vehicles And Tracking
+Manage recording, battery help, vehicles and tracked cities.
+Home And Never Record Zones
+A home zone shows no heat. In a never record zone, nothing is saved.
+Display, Language And Units
+Also choose your currency.
+Back Up To Your Own Drive
+Sign in under Backup. Restore it later on a new phone.
+Automatic Backup
+Choose how often, which network, and only while charging.
+Export Or Delete Your Data
+Export trips as GPX or GeoJSON, or delete your data, under Storage.
+Visit us at roamtrail.in
+Documentation, support and the app download are on our website.

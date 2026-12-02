@@ -17,6 +17,8 @@ docs: /docs/install-and-update/
 
 _Guides and download, at roamtrail.in. About 30 seconds, with music._
 
+Open the [video page](/videos/app-resources/) for chapters, captions, a transcript and credits.
+
 ## How do I install it?
 
 1. On your phone, open the [download page](/download/) and download `RoamTrail-<version>.apk`. Use Wi-Fi if your mobile data is limited.

@@ -1,0 +1,14 @@
+More than a line on a map
+Cities, roads, trips, fuel and styles.
+City coverage
+See how much of a city you have covered.
+Most used roads
+A heat layer shows the roads you drive most.
+Trip replay
+Distance, speed and time follow your vehicle marker.
+Fuel costs
+Mileage and cost per kilometre from your fills.
+11 map styles
+Pick your colours, or make your own.
+Visit us at roamtrail.in
+Documentation, support and the app download are on our website.

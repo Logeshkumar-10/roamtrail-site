@@ -17,6 +17,8 @@ docs: /docs/fuel-log/
 
 _The fuel log in 30 seconds, with music. Sample data._
 
+Open the [video page](/videos/short-fuel-log/) for chapters, captions, a transcript and credits.
+
 ## How do I add a fill?
 
 A fill is one visit to the fuel pump.

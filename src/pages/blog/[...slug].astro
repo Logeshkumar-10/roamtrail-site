@@ -10,10 +10,10 @@ export async function getStaticPaths() {
   if (!posts.length) return [];
   return [
     { params: { slug: undefined }, props: { posts } },
-    ...posts.map((post, i) => ({ params: { slug: post.id }, props: { posts, post, prev: posts[i - 1], next: posts[i + 1] } })),
+    ...posts.map((post) => ({ params: { slug: post.id }, props: { posts, post } })),
   ];
 }
-const { posts, post, prev, next } = Astro.props;
+const { posts, post } = Astro.props;
 const Content = post ? (await render(post)).Content : null;
 const crumbs: [string, string][] = [['/resources/', 'Resources'], ['/blog/', 'Blog']];
 if (post) crumbs.push([`/blog/${post.id}/`, post.data.title]);
@@ -29,10 +29,6 @@ const shown = post && new Date(post.data.date).toLocaleDateString('en-GB', { day
       <p class="byline">By <a href="/about/">{site.author}</a>. {shown}.</p>
       <img class="cover" src={post.data.cover} alt={post.data.coverAlt} width="1200" height="627" />
       <Content />
-      <div class="pager">
-        {prev ? <a href={`/blog/${prev.id}/`}>Previous: {prev.data.title}</a> : <span />}
-        {next && <a href={`/blog/${next.id}/`}>Next: {next.data.title}</a>}
-      </div>
       <p><a href="/blog/">All posts</a></p>
     </article>
   ) : (

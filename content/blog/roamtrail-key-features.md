@@ -95,6 +95,8 @@ These are possible uses, not claims about current users. RoamTrail is built for 
 
 _Key features. About 55 seconds, with music._
 
+Open the [video page](/videos/key-features/) for chapters, captions, a transcript and credits.
+
 ## Questions people ask
 
 ### Why is my coverage percentage low or high?
