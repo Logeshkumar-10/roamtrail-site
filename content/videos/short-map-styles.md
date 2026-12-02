@@ -1,6 +1,6 @@
 ---
 title: 'Choose Your Map Style'
-description: 'Colours and orientation your way.'
+description: 'Eleven map styles and three ways to turn the map.'
 date: '2026-12-01'
 category: 'Features'
 short: true
@@ -14,8 +14,9 @@ chapters:
   - { at: 0, title: 'Choose Your Map Style' }
   - { at: 27, title: 'Get The App' }
 takeaways:
-  - 'There are 11 map styles.'
-  - 'North-up, Heading-up or Free.'
+  - 'There are 11 styles, including your own colours.'
+  - 'Turn it North-up, Heading-up or Free.'
+  - 'A style changes only how the map looks.'
 docs: /docs/map-settings/
 blog: /blog/roamtrail-map-options/
 credits:
@@ -23,7 +24,9 @@ credits:
   - 'Map data © OpenStreetMap contributors (ODbL). Map tiles by OpenFreeMap © OpenMapTiles.'
 ---
 
-Map styles and orientation choices.
+**What you will see.** Styles being chosen one after another, and the orientation choices.
+
+**What you gain.** A map you enjoy looking at.
 
 The screens show sample data.
 

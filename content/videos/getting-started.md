@@ -1,6 +1,6 @@
 ---
 title: 'Getting Started With RoamTrail'
-description: 'The four setup screens.'
+description: 'Four setup screens, then you are ready to record. What each one asks, and why.'
 date: '2026-12-01'
 category: 'Getting started'
 short: false
@@ -15,9 +15,9 @@ chapters:
   - { at: 3, title: 'Getting Started' }
   - { at: 42, title: 'Get The App' }
 takeaways:
-  - 'Setup takes four screens.'
-  - 'Location must be set to Allow all the time.'
-  - 'For ages 18 and over.'
+  - 'Setup is four screens, shown once.'
+  - 'Location must be set to Allow all the time, so it can record with the screen locked.'
+  - 'You can skip the vehicle or restore a backup. The app is for ages 18 and over.'
 docs: /docs/getting-started/
 blog: /blog/getting-started-with-roamtrail/
 credits:
@@ -25,7 +25,9 @@ credits:
   - 'Map data © OpenStreetMap contributors (ODbL). Map tiles by OpenFreeMap © OpenMapTiles.'
 ---
 
-How to set up RoamTrail: language, new or restore, your vehicle and location access.
+**What you will see.** Language, new or restore, your vehicle (or skipping it), and allowing location all the time.
+
+**What you gain.** No surprises: you know what the app asks for, and that nothing records until you say so.
 
 The screens show sample data.
 

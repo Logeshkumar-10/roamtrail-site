@@ -29,31 +29,34 @@ const abs = (path: string) => new URL(path, site.url).href;
   schema={v && { '@context': 'https://schema.org', '@type': 'VideoObject', name: v.title, description: v.description, thumbnailUrl: abs(v.thumbnail), uploadDate: v.date, duration: `PT${v.seconds}S`, contentUrl: abs(v.file), author: { '@type': 'Person', name: site.author, url: site.portfolio } }}>
   <Head title={v ? v.title : 'Videos'} lead={v ? v.description : 'Short walkthroughs of RoamTrail, with captions and transcripts.'} byline={false} />
   {video && v && Content ? (
-    <article class="wrap reading">
+    <article class="wrap reading sheet video-page">
       <video class:list={['player', { vertical: v.short }]} id="player" controls preload="none" playsinline poster={v.thumbnail}>
         <source src={v.file} type="video/mp4" />
         <track kind="captions" src={v.captions.replace(/\.srt$/, '.vtt')} srclang="en" label="English" />
       </video>
       <p>Read the <a href={v.transcript} download>transcript</a> or download the <a href={v.captions} download>captions (SRT)</a>.</p>
-      <h2>Chapters</h2>
-      <ol class="chapters">{v.chapters.map((c) => <li><button type="button" data-at={c.at}>{clock(c.at)} {c.title}</button></li>)}</ol>
+      {v.chapters.length > 2 && (
+        <>
+          <h2>Chapters</h2>
+          <ol class="chapters">{v.chapters.map((c) => <li><button type="button" data-at={c.at}>{clock(c.at)} {c.title}</button></li>)}</ol>
+        </>
+      )}
       <h2>Key points</h2>
       <ul>{v.takeaways.map((t) => <li>{t}</li>)}</ul>
       <h2>About this video</h2>
       <Content />
       <h2>Credits</h2>
       <ul>{v.credits.map((c) => <li>{c}</li>)}</ul>
-      <p>More about the credits are on the <a href="/credits/">Credits page</a>.</p>
-      <p><a href="/videos/">All videos</a></p>
-      <p><a class="btn" href="/download/">Download the app</a></p>
+      <p class="fine">Credits for the whole site are on the <a href="/credits/">Credits page</a>.</p>
+      <p class="actions"><a class="btn" href="/download/">Download the app</a> <a class="btn line" href="/videos/">All videos</a></p>
     </article>
   ) : (
-    <div class="wrap">
+    <div class="wrap videolist">
       {videos.length > 6 && <p class="filters">{['All', ...categories].map((c) => <button type="button" class="btn small" data-filter={c}>{c}</button>)}</p>}
       {groups.map(([name, list]) => list.length > 0 && (
         <section>
           <h2>{name}</h2>
-          <ul class="cards three">{list.map((x) => (
+          <ul class:list={['cards', name === 'Shorts' ? 'shorts' : 'three']}>{list.map((x) => (
             <li data-category={x.data.category} data-short={x.data.short ? '' : undefined}>
               <img src={x.data.thumbnail} alt="" loading="lazy" />
               <h3><a href={`/videos/${x.id}/`}>{x.data.title}</a></h3>

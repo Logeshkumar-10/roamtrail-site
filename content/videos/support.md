@@ -1,6 +1,6 @@
 ---
 title: 'Support And Documentation'
-description: 'Where to find documentation and help.'
+description: 'Where to get help: the guides, the support page and email.'
 date: '2026-12-01'
 category: 'Getting started'
 short: false
@@ -25,7 +25,9 @@ credits:
   - 'Map data © OpenStreetMap contributors (ODbL). Map tiles by OpenFreeMap © OpenMapTiles.'
 ---
 
-Where to find help: the documentation, the support page and email. Visit us on our website.
+**What you will see.** The documentation, the support page and how to email.
+
+**What you gain.** Quick answers, and a person to ask if the guides do not solve it.
 
 The screens show sample data.
 

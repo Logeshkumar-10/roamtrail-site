@@ -1,6 +1,6 @@
 ---
 title: 'How Recording Works'
-description: 'Recording with the screen locked.'
+description: 'What runs while you travel: a small notification, recording with the screen locked, and you on the map.'
 date: '2026-12-01'
 category: 'Overview'
 short: false
@@ -15,9 +15,9 @@ chapters:
   - { at: 3, title: 'How It Works' }
   - { at: 35, title: 'Get The App' }
 takeaways:
-  - 'The map shows your vehicle marker where you are.'
-  - 'It records with the screen locked.'
-  - 'GPS accuracy varies.'
+  - 'A small notification shows while it records.'
+  - 'It records with the screen locked. Looking at the map records nothing.'
+  - 'GPS accuracy varies, so a path can wander now and then.'
 docs: /docs/tracking/
 blog: /blog/keep-roamtrail-recording/
 credits:
@@ -25,7 +25,9 @@ credits:
   - 'Map data © OpenStreetMap contributors (ODbL). Map tiles by OpenFreeMap © OpenMapTiles.'
 ---
 
-What happens while RoamTrail records your travel, and how you see yourself on the map.
+**What you will see.** The small recording notification, your vehicle marker moving on the map, and a pointer for your heading.
+
+**What you gain.** You can trust it to keep going in your pocket, and you know why a path can wander now and then.
 
 The screens show sample data.
 

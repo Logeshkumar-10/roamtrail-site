@@ -482,11 +482,22 @@ h1, h2, h3 { overflow-wrap: break-word; }
 .sheet video.wide { max-width: 100%; }
 
 /* Videos */
-video.player { display: block; background: #000; }
-video.player.vertical { max-width: 360px; aspect-ratio: 9 / 16; margin-inline: auto; }
-.cards li > img:not(.cover) { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: var(--radius-s); margin-bottom: 1rem; }
-.cards li[data-short] > img { aspect-ratio: 9 / 16; max-height: 24rem; object-fit: cover; }
-.chapters { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 0.5rem; }
-.chapters button { min-height: 44px; padding: 0 1rem; border: 1px solid var(--line); border-radius: var(--radius-s); background: var(--surface); color: var(--text); font: inherit; cursor: pointer; }
+.sheet video.player { display: block; width: 100%; max-width: 100%; margin: 0; aspect-ratio: 16 / 9; background: #000; border-radius: var(--radius-s); }
+.sheet video.player.vertical { max-width: 340px; aspect-ratio: 9 / 16; margin-inline: auto; }
+.video-page .chapters { list-style: none; padding: 0; margin: 0.9rem 0 0; display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.video-page .chapters li { margin: 0; }
+.chapters button { min-height: 44px; padding: 0 1rem; border: 1px solid var(--line); border-radius: var(--radius-s); background: var(--bg); color: var(--text); font: inherit; font-size: 0.9375rem; cursor: pointer; transition: border-color 160ms ease, background-color 160ms ease; }
 .chapters button:hover { border-color: var(--link); background: var(--muted); }
-.filters { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 2rem 0 0.5rem; }
+.video-page .fine { font-size: 0.9375rem; color: var(--text-2); }
+.video-page .actions { max-width: none; display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 2.25rem; padding-top: 1.75rem; border-top: 1px solid var(--line); }
+.videolist section + section { margin-top: 4rem; }
+.filters { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 2rem 0 0; }
+.videolist h2 { margin-top: 2.5rem; font-size: 1.5rem; }
+.videolist .cards { margin-top: 1.25rem; }
+.cards li > img:not(.cover) { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border: 1px solid var(--line); border-radius: var(--radius-s); margin-bottom: 1rem; }
+.cards.shorts { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+@media (min-width: 700px) { .cards.shorts { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+.cards.shorts li { padding: 0.9rem; }
+.cards.shorts li > img { aspect-ratio: 9 / 16; margin-bottom: 0.75rem; }
+.cards.shorts h3 { font-size: 1rem; line-height: 1.3; }
+.cards.shorts p { font-size: 0.875rem; }

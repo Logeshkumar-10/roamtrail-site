@@ -1,6 +1,6 @@
 ---
 title: 'Replay Your Trip'
-description: 'Watch your route unfold again.'
+description: 'Replay a saved trip in full screen, with distance, time and speed.'
 date: '2026-12-01'
 category: 'Features'
 short: true
@@ -14,8 +14,9 @@ chapters:
   - { at: 0, title: 'Replay Your Trip' }
   - { at: 27, title: 'Get The App' }
 takeaways:
-  - 'Save a trip before or after you travel.'
-  - 'Replay shows distance, speed and time.'
+  - 'Save a trip before you leave, or create it later.'
+  - 'Replay shows distance, time and speed, and you can drag to any moment.'
+  - 'Full screen replay can be captured with the phone screen recorder.'
 docs: /docs/saved-trips-and-replay/
 blog: /blog/save-and-replay-trips/
 credits:
@@ -23,7 +24,9 @@ credits:
   - 'Map data © OpenStreetMap contributors (ODbL). Map tiles by OpenFreeMap © OpenMapTiles.'
 ---
 
-Saving a trip and replaying it in full screen.
+**What you will see.** A saved trip playing back, and the full screen replay card.
+
+**What you gain.** Relive a trip, and show it to others with a screen recording.
 
 The screens show sample data.
 

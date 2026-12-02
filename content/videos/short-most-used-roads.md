@@ -1,6 +1,6 @@
 ---
 title: 'Your Most Used Roads'
-description: 'A heat layer for the roads you drive.'
+description: 'Turn on the heat layer and your most used roads turn darker.'
 date: '2026-12-01'
 category: 'Features'
 short: true
@@ -15,6 +15,7 @@ chapters:
   - { at: 27, title: 'Get The App' }
 takeaways:
   - 'Darker roads were driven more often.'
+  - 'Walking and train rides add no heat.'
   - 'A home zone shows no heat.'
 docs: /docs/map/
 blog: /blog/roamtrail-map-options/
@@ -23,7 +24,9 @@ credits:
   - 'Map data © OpenStreetMap contributors (ODbL). Map tiles by OpenFreeMap © OpenMapTiles.'
 ---
 
-The heat layer and home zones.
+**What you will see.** Roads deepening in colour as the same journey repeats.
+
+**What you gain.** See your habits, and the roads you have not tried.
 
 The screens show sample data.
 
