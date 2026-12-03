@@ -24,7 +24,7 @@ const shown = post && new Date(post.data.date).toLocaleDateString('en-GB', { day
 <Base title={`${post ? post.data.title : 'Blog'} | RoamTrail`} description={post ? post.data.description : 'What RoamTrail does, how it works and who it helps.'} {crumbs} image={post?.data.cover}
   schema={post && { '@context': 'https://schema.org', '@type': 'BlogPosting', headline: post.data.title, description: post.data.description, image: cover, keywords: post.data.tags.join(', '), datePublished: post.data.date, dateModified: post.data.date, mainEntityOfPage: new URL(`/blog/${post.id}/`, site.url).href, author: { '@type': 'Person', name: site.author, url: site.portfolio } }}>
   <Head title={post ? post.data.title : 'Blog'} lead={post ? undefined : 'What RoamTrail does, how it works and who it helps.'} byline={false}>
-    {post && <p class="byline">By <a href="/about/">{site.author}</a>. {shown}.</p>}
+    {post && <p class="byline">By <a href={site.portfolio}>{site.author}</a>. {shown}.</p>}
   </Head>
   {post && Content ? (
     <article class="wrap reading sheet post">

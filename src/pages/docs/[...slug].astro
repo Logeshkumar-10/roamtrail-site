@@ -88,7 +88,7 @@ const title = `${name}${name.includes('RoamTrail') ? '' : ' | RoamTrail'}`;
       ) : (
         <div id="body"><Content /></div>
       )}
-      <p class="byline">By <a href="/about/">{doc.data.author}</a>. Last updated {doc.data.updated}.</p>
+      <p class="byline">Last updated {doc.data.updated}.</p>
       {!home && (
         <div class="pager">
           {prev ? <a href={`/docs/${prev.id}/`}>Previous: {prev.title}</a> : <span />}
@@ -99,7 +99,7 @@ const title = `${name}${name.includes('RoamTrail') ? '' : ' | RoamTrail'}`;
   </div>
   <Next related={[['/download/', 'Download RoamTrail'], ['/support/', 'Support']]} />
   <script>
-    // The name and date sit under the title, which comes from the guide itself. Runs last so
+    // The date sits under the title, which comes from the guide itself. Runs last so
     // the contents list and search keep their place after the opening paragraph.
     const byline = () => document.querySelector('#body h1')?.after(document.querySelector('.byline')!);
 

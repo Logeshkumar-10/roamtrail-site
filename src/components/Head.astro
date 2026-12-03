@@ -8,6 +8,6 @@ const { title, lead, byline = true } = Astro.props;
 <header class="wrap pagehead">
   <h1>{title}</h1>
   {lead && <p class="lead">{lead}</p>}
-  {byline && <p class="byline">By <a href="/about/">{site.author}</a>. Last updated {updated}.</p>}
+  {byline && <p class="byline">By <a href={site.portfolio}>{site.author}</a>. Last updated {updated}.</p>}
   <slot />
 </header>

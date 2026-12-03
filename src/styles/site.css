@@ -452,7 +452,7 @@ h1, h2, h3 { overflow-wrap: break-word; }
 
 /* Only a card that leads somewhere reacts, and the whole card is its link. */
 .tile, .feature:has(> a), .cards li:has(a), .creator { position: relative; transition: transform 220ms var(--ease-out), box-shadow 220ms var(--ease-out), border-color 200ms ease; }
-.tile > a::before, .tile > div > a::before, .feature > a::before, .cards li a::before, .creator a:not(.own)::before { content: ''; position: absolute; inset: 0; z-index: 1; border-radius: var(--radius); }
+.tile > a::before, .tile > div > a::before, .feature > a::before, .cards li a::before, .creator .own::before { content: ''; position: absolute; inset: 0; z-index: 1; border-radius: var(--radius); }
 .tile:focus-within, .feature:has(> a):focus-within, .cards li:has(a):focus-within, .creator:focus-within { border-color: var(--link); }
 .shot img { transition: transform 400ms var(--ease-out); }
 @media (hover: hover) and (pointer: fine) {
@@ -463,8 +463,8 @@ h1, h2, h3 { overflow-wrap: break-word; }
   .tile, .feature:has(> a), .cards li:has(a), .creator, .shot img { transition: none !important; }
   .tile:hover, .feature:has(> a):hover, .cards li:has(a):hover, .creator:hover, .tile:hover .shot img, .feature:has(> a):hover .shot img, .cards li:has(a):hover .shot img, .creator:hover .shot img { transform: none !important; }
 }
-/* The portfolio link sits above the card-wide link. */
-.creator .own { position: relative; z-index: 2; }
+/* The card leads to the portfolio, as the name does; the About link sits above it. */
+.creator a:not(.own) { position: relative; z-index: 2; }
 /* Backup and restore on Home. */
 .backup .details { margin-block: 2.5rem 1.75rem; }
 .backup .details > div { border-top: 2px solid var(--link); padding-top: 1rem; }
@@ -508,7 +508,7 @@ h1, h2, h3 { overflow-wrap: break-word; }
 .tour { max-width: 56rem; margin: 2.5rem auto 0; }
 .tour video { display: block; width: 100%; aspect-ratio: 16 / 9; background: #000; border-radius: var(--radius); box-shadow: var(--lift); }
 .tour figcaption { margin-top: 1rem; font-size: 0.9375rem; color: var(--text-2); }
-/* A name and date never float: they sit with the title. */
+/* A name or date never floats: they sit with the title. */
 .pagehead .byline { margin-top: 1.25rem; max-width: none; }
 .doc #body .byline { margin-top: 0.5rem; }
 .sheet > h2:first-child { margin-top: 0; padding-top: 0; border-top: 0; }
