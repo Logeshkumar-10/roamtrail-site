@@ -9,9 +9,10 @@ const html = await legal('TERMS');
 ---
 
 <Base title="Terms of Use | RoamTrail" description="The terms for using RoamTrail." crumbs={[['/terms/', 'Terms of Use']]}>
-  <Head title="Terms of Use" byline={false} />
-  <article class="wrap reading sheet">
+  <Head title="Terms of Use" byline={false}>
     <p class="byline">RoamTrail is made by {site.author}.</p>
+  </Head>
+  <article class="wrap reading sheet">
     <Fragment set:html={html} />
   </article>
   <Next related={[['/privacy/', 'Privacy Policy'], ['/download/', 'Download RoamTrail']]} />

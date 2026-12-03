@@ -9,9 +9,10 @@ const html = await legal('PRIVACY');
 ---
 
 <Base title="Privacy Policy | RoamTrail" description="How RoamTrail handles your data." crumbs={[['/privacy/', 'Privacy Policy']]}>
-  <Head title="Privacy Policy" byline={false} />
-  <article class="wrap reading sheet">
+  <Head title="Privacy Policy" byline={false}>
     <p class="byline">RoamTrail is made by {site.author}.</p>
+  </Head>
+  <article class="wrap reading sheet">
     <Fragment set:html={html} />
   </article>
   <Next related={[['/delete-data/', 'How to delete your data'], ['/terms/', 'Terms of Use']]} />

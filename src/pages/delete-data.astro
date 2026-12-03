@@ -9,9 +9,10 @@ const html = await legal('DELETE-DATA');
 ---
 
 <Base title="How to delete your data | RoamTrail" description="Remove your RoamTrail data from your phone and your drive." crumbs={[['/delete-data/', 'How to delete your data']]}>
-  <Head title="How to delete your data" byline={false} />
-  <article class="wrap reading sheet">
+  <Head title="How to delete your data" byline={false}>
     <p class="byline">RoamTrail is made by {site.author}.</p>
+  </Head>
+  <article class="wrap reading sheet">
     <Fragment set:html={html} />
   </article>
   <Next related={[['/privacy/', 'Privacy Policy'], ['/contact/', 'Contact']]} />
