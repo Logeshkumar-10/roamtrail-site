@@ -30,5 +30,6 @@ Guides use the question headings on each page; their keyword is the page title.
 | /blog/back-up-and-restore-roamtrail/ | How do I back up and restore RoamTrail? | RoamTrail backup restore |
 | /blog/roamtrail-without-a-car/ | Can I use RoamTrail without a car? | travel tracker for walking and public transport |
 | /blog/ways-to-use-roamtrail/ | What can I use RoamTrail for? | ways to use a travel tracker |
+| /blog/how-to-contact-roamtrail/ | How do I contact RoamTrail? | contact RoamTrail |
 | /videos/ | Where can I watch RoamTrail videos? | RoamTrail videos |
 | /videos/<slug>/ | The question in each video title | The video title. 21 pages, one per video |

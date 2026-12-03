@@ -2,7 +2,7 @@
 import Base from '../layouts/Base.astro';
 import Shot from '../components/Shot.astro';
 import Icon from '../components/Icon.astro';
-import { site } from '../data/site';
+import { site, profiles } from '../data/site';
 
 const features = [
   { title: 'City coverage', a: 'Add a city, town or village by name. RoamTrail shows the share of its roads and railway lines you have travelled. The figure is an estimate and depends on how complete OpenStreetMap is.', shot: 'city', alt: 'City page with a coverage ring, distance covered and most travelled roads.', link: ['/docs/coverage/', 'How coverage works'] },
@@ -43,6 +43,7 @@ const faq = [
 const schema = {
   '@context': 'https://schema.org',
   '@type': 'SoftwareApplication',
+  sameAs: profiles.map(([href]) => href),
   name: site.name,
   url: site.url,
   operatingSystem: 'Android',

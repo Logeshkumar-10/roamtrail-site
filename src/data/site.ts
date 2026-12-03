@@ -8,6 +8,13 @@ export const site = {
   releases: 'https://github.com/Logeshkumar-10/roamtrail-releases/releases',
 };
 
+// RoamTrail's own accounts: shown in the footer and on Contact, and named in the home page's structured data.
+export const profiles = [
+  ['https://www.youtube.com/@roamtrailapp', 'YouTube'],
+  ['https://www.linkedin.com/company/roamtrailapp', 'LinkedIn'],
+  ['https://www.instagram.com/roamtrailapp', 'Instagram'],
+] as const;
+
 // Address, name, icon.
 export const productNav = [
   ['/overview/', 'Overview', 'info-circle'],

@@ -10,7 +10,7 @@ import interMedium from '@fontsource/inter/files/inter-latin-500-normal.woff2?ur
 import jakartaBold from '@fontsource/plus-jakarta-sans/files/plus-jakarta-sans-latin-700-normal.woff2?url';
 import { has } from '../lib/has';
 import Icon from '../components/Icon.astro';
-import { site, productNav, resourcesNav, footerGroups } from '../data/site';
+import { site, productNav, resourcesNav, footerGroups, profiles } from '../data/site';
 
 interface Props {
   title: string;
@@ -131,6 +131,7 @@ const groups = [
           <div>
             <a class="brand" href="/"><img src="/assets/icons/roamtrail-logo.svg" alt="" width="30" height="30" />{site.name}</a>
             <p>A free travel tracker for Android that clears a fog map where you go.</p>
+            <ul class="follow" aria-label="RoamTrail on social media">{profiles.map(([href, text]) => <li><a href={href} rel="me noopener" aria-label={text} title={text}><Icon name={`brand-${text.toLowerCase()}`} size={26} /></a></li>)}</ul>
           </div>
           <nav aria-label="Footer">
             {footerGroups.map(([name, links]) => (

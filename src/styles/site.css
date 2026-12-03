@@ -250,6 +250,8 @@ article.wrap.sheet { max-width: 52rem; margin-bottom: 2.5rem; }
 .foot nav { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1.5rem; }
 .foot .foot-name { margin: 0 0 0.35rem; color: var(--white); font: 600 0.9375rem var(--head); }
 .foot ul { list-style: none; padding: 0; margin: 0; }
+.foot ul.follow { display: flex; flex-wrap: wrap; column-gap: 0.25rem; margin: 0.5rem 0 0 -9px; }
+.foot .follow a { min-width: 44px; justify-content: center; }
 .foot li a { display: inline-flex; align-items: center; min-height: 44px; }
 .foot-end { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.5rem 2rem; margin-top: 2.5rem; padding-top: 1.25rem; border-top: 1px solid var(--veil-line); font-size: 0.875rem; }
 .foot-end p { margin: 0; }
