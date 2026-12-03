@@ -395,7 +395,6 @@ main a.more::after, .tile > a::after, .feature > a::after, .cards li > a:not(.bt
 .stuck { margin-top: 2.5rem; padding: 1.25rem 1.5rem; border-radius: var(--radius-s); background: var(--sky); }
 .stuck:empty { display: none; }
 .stuck p { margin: 0; }
-.dochome .byline { margin-top: 1.5rem; }
 @media (max-width: 960px) { .guidelist.start ul { grid-template-columns: minmax(0, 1fr); } }
 @media (max-width: 620px) { .guidelist ul { grid-template-columns: minmax(0, 1fr); } }
 .doc nav a { display: block; padding: 0.45rem 0.75rem; border-radius: 8px; font-size: 0.9375rem; line-height: 1.4; color: var(--text-2); text-decoration: none; }
@@ -510,5 +509,5 @@ h1, h2, h3 { overflow-wrap: break-word; }
 .tour figcaption { margin-top: 1rem; font-size: 0.9375rem; color: var(--text-2); }
 /* A name or date never floats: they sit with the title. */
 .pagehead .byline { margin-top: 1.25rem; max-width: none; }
-.doc #body .byline { margin-top: 0.5rem; }
+.dochome header .byline { margin-top: 0.5rem; }
 .sheet > h2:first-child { margin-top: 0; padding-top: 0; border-top: 0; }
