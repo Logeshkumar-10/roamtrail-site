@@ -99,6 +99,10 @@ const title = `${name}${name.includes('RoamTrail') ? '' : ' | RoamTrail'}`;
   </div>
   <Next related={[['/download/', 'Download RoamTrail'], ['/support/', 'Support']]} />
   <script>
+    // The name and date sit under the title, which comes from the guide itself. Runs last so
+    // the contents list and search keep their place after the opening paragraph.
+    const byline = () => document.querySelector('#body h1')?.after(document.querySelector('.byline')!);
+
     // The guide list stays open on wide screens and folds away on phones.
     const guides = document.querySelector<HTMLDetailsElement>('.guides');
     if (guides && matchMedia('(min-width: 821px)').matches) guides.open = true;
@@ -147,5 +151,6 @@ const title = `${name}${name.includes('RoamTrail') ? '' : ' | RoamTrail'}`;
         document.querySelector<HTMLElement>('#faq-none')!.hidden = shown > 0;
       });
     }
+    byline();
   </script>
 </Base>

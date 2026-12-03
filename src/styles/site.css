@@ -508,6 +508,7 @@ h1, h2, h3 { overflow-wrap: break-word; }
 .tour { max-width: 56rem; margin: 2.5rem auto 0; }
 .tour video { display: block; width: 100%; aspect-ratio: 16 / 9; background: #000; border-radius: var(--radius); box-shadow: var(--lift); }
 .tour figcaption { margin-top: 1rem; font-size: 0.9375rem; color: var(--text-2); }
-/* A byline never floats: it sits in the title block, or closes the article under a rule. */
-.pagehead .byline { margin-top: 1.25rem; }
-.doc article > .byline { margin-top: 2.5rem; padding-top: 1rem; border-top: 1px solid var(--line); }
+/* A name and date never float: they sit with the title. */
+.pagehead .byline { margin-top: 1.25rem; max-width: none; }
+.doc #body .byline { margin-top: 0.5rem; }
+.sheet > h2:first-child { margin-top: 0; padding-top: 0; border-top: 0; }

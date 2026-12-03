@@ -5,12 +5,15 @@ import Next from '../components/Next.astro';
 import { legal } from '../lib/legal';
 import { site } from '../data/site';
 
-const html = await legal('TERMS');
+const text = await legal('TERMS');
+// The published "Last updated" line belongs with the title, not alone at the top of the card.
+const dated = text.match(/<p>(Last updated[^<]*)<\/p>/);
+const html = dated ? text.replace(dated[0], '') : text;
 ---
 
 <Base title="Terms of Use | RoamTrail" description="The terms for using RoamTrail." crumbs={[['/terms/', 'Terms of Use']]}>
   <Head title="Terms of Use" byline={false}>
-    <p class="byline">RoamTrail is made by {site.author}.</p>
+    <p class="byline">RoamTrail is made by {site.author}. {dated?.[1]}</p>
   </Head>
   <article class="wrap reading sheet">
     <Fragment set:html={html} />
