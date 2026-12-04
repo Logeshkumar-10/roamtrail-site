@@ -1,0 +1,52 @@
+---
+// Shared by link only: not in any menu, the sitemap or search (see HIDDEN in scripts/check-site.mjs).
+import Base from '../layouts/Base.astro';
+import Head from '../components/Head.astro';
+import Next from '../components/Next.astro';
+import { site } from '../data/site';
+import { releases } from '../lib/releases';
+
+const latest = (await releases())[0];
+// The embed address printed by the form script (ends in viewform?embedded=true).
+const form = 'https://docs.google.com/forms/d/e/1FAIpQLSdWPWIF-BHXfLMuHq3VC0U3cTdcXXKtOq-1tLa8sto6zQXp1A/viewform?embedded=true';
+---
+
+<Base title="RoamTrail beta test" description="How to try RoamTrail and send your feedback." crumbs={[['/beta/', 'Beta test']]} noindex>
+  <Head title="Beta test" lead="Thank you for trying RoamTrail, a free Android app that shows where you have travelled on your own map. Try it for about a week and tell me what goes wrong." />
+  <div class="wrap stack">
+    <section class="box">
+      <h2>Before you start</h2>
+      <ul>
+        <li>You must be 18 or older.</li>
+        <li>You need Android 7.0 or newer on a 64-bit ARM phone.</li>
+        <li>It records your location only after you tap Start tracking. Read the <a href="/privacy/">Privacy Policy</a> and <a href="/terms/">Terms of Use</a>.</li>
+        <li>It is not on Google Play. Backup to your own OneDrive or Google Drive is optional.</li>
+      </ul>
+      <div class="actions"><a class="btn" href={latest.url}>Download version {latest.version}</a></div>
+      <p>SHA-256 checksum: <code style="overflow-wrap: anywhere">{latest.sha256}</code></p>
+    </section>
+    <section class="box">
+      <h2>What to do</h2>
+      <ol class="steps">
+        <li>Download the file on Wi-Fi and open it. Allow the install when Android asks. If Play Protect offers to scan it, choose Scan app.</li>
+        <li>If you see "Restricted by Advanced Protection", that is your phone's own security setting. You can stop here rather than turn it off.</li>
+        <li>Set up the app, then tap Start tracking.</li>
+        <li>Take a walk or a drive of at least 15 minutes with the phone locked. Do not touch the phone while driving.</li>
+        <li>Check your route on Map and in Timeline.</li>
+        <li>Open Settings, then Backup. Sign in and tap Back up now.</li>
+        <li>Only after the backup shows as done: reinstall the app, or use another phone, and choose Restore my backup. Uninstalling deletes what is on the phone.</li>
+        <li>Use it for the rest of the week, then fill in the form below.</li>
+      </ol>
+      <p><a class="more" href="/docs/getting-started/">Getting started guide</a></p>
+    </section>
+    <section class="box" id="feedback">
+      <h2>Feedback form</h2>
+      <p>Your answers are saved with Google Forms in a Google Sheet that only {site.author} manages, and are used only to fix and improve RoamTrail. Google handles them under its own privacy policy. Do not include your home address, maps or screenshots that show where you live. To have your answers deleted, write to <a href={`mailto:${site.email}`}>{site.email}</a>.</p>
+      {form && (<>
+        <iframe src={form} title="Beta feedback form" loading="lazy" style="width: 100%; height: 1900px; border: 0; background: #fff; border-radius: 12px"></iframe>
+        <p><a href={form.replace('?embedded=true', '')}>Open the form in a new tab</a></p>
+      </>)}
+    </section>
+  </div>
+  <Next related={[['/docs/troubleshooting/', 'Troubleshooting'], ['/support/', 'Support']]} />
+</Base>

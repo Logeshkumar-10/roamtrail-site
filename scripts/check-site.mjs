@@ -57,6 +57,9 @@ for (const key of ['title', 'description']) {
   }
 }
 
+// Shared by link only: nothing links to these and they stay out of the sitemap.
+const HIDDEN = ['/beta/'];
+
 // Orphans and click depth from Home.
 const depth = new Map([['/', 0]]);
 for (const queue = ['/']; queue.length; ) {
@@ -64,13 +67,13 @@ for (const queue = ['/']; queue.length; ) {
   for (const to of info.get(at).links) if (!depth.has(to)) (depth.set(to, depth.get(at) + 1), queue.push(to));
 }
 for (const route of pages.keys()) {
-  if (route === '/404.html') continue;
+  if (route === '/404.html' || HIDDEN.includes(route)) continue;
   if (![...info].some(([from, i]) => from !== route && i.links.has(route))) fail(route, 'no page links here');
   if (!(depth.get(route) <= 3)) fail(route, `more than 3 clicks from Home (${depth.get(route)})`);
 }
 
 const sitemap = files.filter((f) => /^sitemap-\d+\.xml$/.test(f)).map((f) => readFileSync(join('dist', f), 'utf8')).join('');
-for (const route of pages.keys()) if (route !== '/404.html' && !sitemap.includes(`<loc>https://roamtrail.in${route}</loc>`)) fail(route, 'not in the sitemap');
+for (const route of pages.keys()) if (route !== '/404.html' && !HIDDEN.includes(route) && !sitemap.includes(`<loc>https://roamtrail.in${route}</loc>`)) fail(route, 'not in the sitemap');
 for (const route of ['/', '/privacy/', '/terms/', '/delete-data/', '/contact/']) if (!pages.has(route)) fail(route, 'fixed public address not built');
 
 if (problems.length) {
