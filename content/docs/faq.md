@@ -51,7 +51,7 @@ See [How coverage works](/docs/coverage/). Missing roads in OpenStreetMap and we
 
 ## Can I use Google Drive backup?
 
-Only with accounts the developer has added, for now. Microsoft accounts work with OneDrive.
+Yes, with a Google account. Microsoft accounts work with OneDrive.
 
 ## Does it save my receipt photos or voice?
 

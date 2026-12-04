@@ -9,8 +9,6 @@ author: 'Logeshkumar Sivakumar'
 
 Backup is optional. If you sign in, your history goes to your own OneDrive (Microsoft account) or Google Drive (Google account). RoamTrail has no server of its own. Without a backup, if you lose the phone, you lose your history.
 
-**Google Drive backup currently works only for accounts the developer has added.** Microsoft accounts work for anyone.
-
 ## Turn on backup
 
 A backup is a second copy of your history, kept in your own cloud drive in a space set aside for this app.
@@ -83,5 +81,5 @@ Export gives you your own copy of your trips as a file. Delete removes your data
 
 - **"Waiting" or "Your setting is Wi-Fi only":** connect to the right network or change the setting.
 - **Signed out:** sign in again under **Settings** > **Backup**.
-- **Google sign-in refused:** your account is probably not on the added list yet.
+- **Sign-in refused:** check your connection and try again.
 

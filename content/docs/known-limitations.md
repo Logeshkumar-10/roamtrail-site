@@ -29,7 +29,6 @@ RoamTrail records and shows your travel. It isn't a navigation, safety, or emerg
 
 - Some phone makers stop background apps.
 - From 0.1.6, 32-bit phones aren't supported. 0.1.5 is the last version for them.
-- Google Drive backup is limited to added accounts for now.
 - Without a backup, losing or wiping the phone, or uninstalling, loses your data.
 
 ## If something goes wrong

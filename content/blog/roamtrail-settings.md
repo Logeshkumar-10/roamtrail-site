@@ -37,7 +37,7 @@ _The Settings list. Sample data._
 
 ## What is in "Your data"?
 
-- **Backup:** sign in to keep a copy in your own cloud drive. Choose how often it runs, which network it uses, and whether it waits until you are charging. Microsoft accounts can back up today. Google Drive backup works only for accounts the developer has added.
+- **Backup:** sign in to keep a copy in your own cloud drive. Choose how often it runs, which network it uses, and whether it waits until you are charging. Microsoft and Google accounts can both back up.
 - **Storage:** see the space used, choose how long old journeys keep their fine detail, export your trips as GPX or GeoJSON, or **delete my data**.
 
 ## What is in "About"?

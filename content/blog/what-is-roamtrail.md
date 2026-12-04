@@ -41,7 +41,7 @@ _The Home screen. Sample data._
 
 ## Where is my travel history kept?
 
-On your phone. RoamTrail has no server of its own and no advertising. If you want a copy, you can turn on backup to your own cloud drive: OneDrive for Microsoft accounts. Google Drive backup works only for accounts the developer has added, for now. You can export your trips or delete your data at any time.
+On your phone. RoamTrail has no server of its own and no advertising. If you want a copy, you can turn on backup to your own cloud drive: OneDrive for Microsoft accounts, Google Drive for Google accounts. You can export your trips or delete your data at any time.
 
 ## Who benefits and how
 

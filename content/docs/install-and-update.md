@@ -40,5 +40,6 @@ Get-FileHash .\RoamTrail-<version>.apk -Algorithm SHA256
 
 - **"App not installed":** check you have free space, Android 7.0 or newer and a 64-bit ARM phone, then download the file again.
 - **"Package appears to be invalid":** the download may be damaged. Delete it and download it again. If it fails again, try another browser.
+- **"Restricted by Advanced Protection":** your phone has Advanced Protection turned on, which blocks installing apps from outside the Play Store. This is your own security setting. If you choose to turn it off to install or update, turn it on again afterwards.
 - **Play Protect offers only to stop the install:** don't force it. Check that the file came from the releases page, and tell us using the contact on that page.
 
