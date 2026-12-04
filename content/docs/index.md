@@ -7,7 +7,7 @@ author: 'Logeshkumar Sivakumar'
 
 # RoamTrail help
 
-RoamTrail is an Android travel tracker that clears a fog map where you go and shows how much of your city you've covered. These guides are for version 0.1.6. Button names are from the English app.
+RoamTrail is an Android travel tracker that clears a fog map where you go and shows how much of your city you've covered. These guides are for version 0.1.7. Button names are from the English app.
 
 Stuck? Read [Troubleshooting](/docs/troubleshooting/) or the [frequently asked questions](/docs/faq/).
 

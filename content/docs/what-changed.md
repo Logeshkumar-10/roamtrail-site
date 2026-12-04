@@ -1,6 +1,6 @@
 ---
 title: 'Release notes'
-description: 'What is in each RoamTrail release, from 0.1.1 to 0.1.6, with dates and download links.'
+description: 'What is in each RoamTrail release, from 0.1.1 to 0.1.7, with dates and download links.'
 updated: '1 December 2026'
 author: 'Logeshkumar Sivakumar'
 ---
@@ -13,6 +13,7 @@ What changed in each RoamTrail release, newest first. Each release has its APK f
 
 | Version | Released         | In short                                         |
 | ------- | ---------------- | ------------------------------------------------ |
+| 0.1.7   | 4 December 2026  | Updated software packages, no new features       |
 | 0.1.6   | 1 December 2026  | A much smaller download, for 64-bit ARM phones   |
 | 0.1.5   | 1 December 2026  | Flights, easier replay, live Timeline stretch    |
 | 0.1.4   | 26 November 2026 | Terms of service and an updated Privacy Policy   |
@@ -21,6 +22,13 @@ What changed in each RoamTrail release, newest first. Each release has its APK f
 | 0.1.1   | 24 November 2026 | First public download                            |
 
 </div>
+
+## 0.1.7 (4 December 2026)
+
+File: RoamTrail-0.1.7.apk. [Download and checksum](https://github.com/Logeshkumar-10/roamtrail-releases/releases/tag/v0.1.7).
+
+- Updated software packages. No new features, and the app works the same as 0.1.6.
+- Install it over your current version. Your trips and settings stay.
 
 ## 0.1.6 (1 December 2026)
 

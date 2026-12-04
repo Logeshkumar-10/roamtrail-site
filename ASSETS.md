@@ -300,7 +300,7 @@ The primary keyword and target question of each page are in docs/KEYWORDS.md.
 | /docs/timeline-and-trips/ | Timeline \| RoamTrail | Browse your journeys by day, month, year or all time, and filter them by vehicle or way of travel. | Timeline |  |
 | /docs/tracking/ | Tracking settings \| RoamTrail | Start or stop recording, get battery help, check past train rides and set your step length. | Tracking settings |  |
 | /docs/troubleshooting/ | Troubleshooting RoamTrail | Fix recording that stops, missing journeys, map loading, downloads and backup problems. | Troubleshooting RoamTrail |  |
-| /docs/what-changed/ | Release notes \| RoamTrail | What is in each RoamTrail release, from 0.1.1 to 0.1.6, with dates and download links. | Release notes |  |
+| /docs/what-changed/ | Release notes \| RoamTrail | What is in each RoamTrail release, from 0.1.1 to 0.1.7, with dates and download links. | Release notes |  |
 | /download/ | Download RoamTrail for Android | Latest APK, size, checksum and install steps. | Download | Why does Play Protect warn me? / How do I update? |
 | /features/ | RoamTrail features | Fog map, city coverage, timeline, fuel log and backup. | Features | Does it recognise train rides? / Does it give directions? |
 | /feedback/ | Feedback \| RoamTrail | Tell us what works and what does not. | Feedback |  |
