@@ -7,7 +7,7 @@ All files are RoamTrail's own, all rights reserved. Fonts: Inter and Plus Jakart
 
 | File | Used on | Alt text | Source | Size (KB) |
 | --- | --- | --- | --- | --- |
-| /assets/icons/roamtrail-logo.svg | /, /404.html, /about/, /blog/, /blog/back-up-and-restore-roamtrail/, /blog/correct-a-journey-in-roamtrail/ and 80 more |  | RoamTrail logo | 1 |
+| /assets/icons/roamtrail-logo.svg | /, /404.html, /about/, /beta/, /blog/, /blog/back-up-and-restore-roamtrail/ and 81 more |  | RoamTrail logo | 1 |
 | /assets/images/blog/back-up-and-restore-roamtrail-cover.jpg | /blog/, /blog/back-up-and-restore-roamtrail/ | RoamTrail backup page with sign in choices, beside the title How to back up and restore RoamTrail. | Blog cover made from a sample data screenshot | 57 |
 | /assets/images/blog/correct-a-journey-in-roamtrail-cover.jpg | /blog/, /blog/correct-a-journey-in-roamtrail/ | RoamTrail choices for vehicle and way of travel, beside the title How to correct a journey. | Blog cover made from a sample data screenshot | 56 |
 | /assets/images/blog/getting-started-with-roamtrail-cover.jpg | /blog/, /blog/getting-started-with-roamtrail/ | RoamTrail location permission screen beside the title Getting started with RoamTrail. | Blog cover made from a sample data screenshot | 61 |
@@ -123,7 +123,7 @@ All files are RoamTrail's own, all rights reserved. Fonts: Inter and Plus Jakart
 | /assets/images/screens/timeline-day-light.webp | /, /features/, /how-it-works/ | One day with its route, a note and journeys. | App screenshot with sample data | 31 |
 | /assets/images/screens/vehicle-stats-dark.webp | not used |  | App screenshot with sample data | 29 |
 | /assets/images/screens/vehicle-stats-light.webp | not used |  | App screenshot with sample data | 36 |
-| /assets/images/social/roamtrail-home.jpg | /, /404.html, /about/, /blog/, /contact/, /credits/ and 42 more |  | Link preview made from a sample data screenshot | 56 |
+| /assets/images/social/roamtrail-home.jpg | /, /404.html, /about/, /beta/, /blog/, /contact/ and 43 more |  | Link preview made from a sample data screenshot | 56 |
 | /assets/video/app-resources.jpg | /blog/install-roamtrail-on-android/, /videos/, /videos/app-resources/ |  | RoamTrail animation with sample data, music-free web version | 67 |
 | /assets/video/app-resources.mp4 | /blog/install-roamtrail-on-android/, /videos/app-resources/ |  | RoamTrail animation with sample data, music-free web version | 1819 |
 | /assets/video/app-resources.srt | /videos/app-resources/ |  | RoamTrail animation with sample data, music-free web version | 1 |
@@ -158,11 +158,13 @@ All files are RoamTrail's own, all rights reserved. Fonts: Inter and Plus Jakart
 | /assets/video/map-options.srt | /videos/map-options/ |  | RoamTrail animation with sample data, music-free web version | 1 |
 | /assets/video/map-options.txt | /videos/map-options/ |  | RoamTrail animation with sample data, music-free web version | 1 |
 | /assets/video/map-options.vtt | /videos/map-options/ |  | RoamTrail animation with sample data, music-free web version | 1 |
-| /assets/video/roamtrail-full-walkthrough.jpg | /, /videos/, /videos/roamtrail-full-walkthrough/ |  | RoamTrail animation with sample data, music-free web version | 50 |
-| /assets/video/roamtrail-full-walkthrough.mp4 | /, /videos/roamtrail-full-walkthrough/ |  | RoamTrail animation with sample data, music-free web version | 26752 |
+| /assets/video/promo.jpg | / |  | RoamTrail animation with sample data, music-free web version | 65 |
+| /assets/video/promo.mp4 | / |  | RoamTrail animation with sample data, music-free web version | 3505 |
+| /assets/video/roamtrail-full-walkthrough.jpg | /videos/, /videos/roamtrail-full-walkthrough/ |  | RoamTrail animation with sample data, music-free web version | 50 |
+| /assets/video/roamtrail-full-walkthrough.mp4 | /videos/roamtrail-full-walkthrough/ |  | RoamTrail animation with sample data, music-free web version | 26752 |
 | /assets/video/roamtrail-full-walkthrough.srt | /videos/roamtrail-full-walkthrough/ |  | RoamTrail animation with sample data, music-free web version | 7 |
 | /assets/video/roamtrail-full-walkthrough.txt | /videos/roamtrail-full-walkthrough/ |  | RoamTrail animation with sample data, music-free web version | 4 |
-| /assets/video/roamtrail-full-walkthrough.vtt | /, /videos/roamtrail-full-walkthrough/ |  | RoamTrail animation with sample data, music-free web version | 7 |
+| /assets/video/roamtrail-full-walkthrough.vtt | /videos/roamtrail-full-walkthrough/ |  | RoamTrail animation with sample data, music-free web version | 7 |
 | /assets/video/roamtrail-workflow.jpg | /blog/roamtrail-workflow/, /videos/, /videos/roamtrail-workflow/ |  | RoamTrail animation with sample data, music-free web version | 49 |
 | /assets/video/roamtrail-workflow.mp4 | /blog/roamtrail-workflow/, /videos/roamtrail-workflow/ |  | RoamTrail animation with sample data, music-free web version | 2331 |
 | /assets/video/roamtrail-workflow.srt | /videos/roamtrail-workflow/ |  | RoamTrail animation with sample data, music-free web version | 1 |
@@ -251,6 +253,7 @@ The primary keyword and target question of each page are in docs/KEYWORDS.md.
 | / | RoamTrail: fog map travel tracker for Android | See where you have been on a fog map and how much of your city you have covered. Free, for Android. | See everywhere you have been. | Is RoamTrail free? / Is it on Google Play? / Where is my travel history kept? / Ready to look around? |
 | /404.html | Page not found \| RoamTrail | This page does not exist. | Page not found |  |
 | /about/ | About \| RoamTrail | Who makes RoamTrail and why it exists. | About the project |  |
+| /beta/ | RoamTrail beta test | How to try RoamTrail and send your feedback. | Beta test |  |
 | /blog/ | Blog \| RoamTrail | What RoamTrail does, how it works and who it helps. | Blog |  |
 | /blog/back-up-and-restore-roamtrail/ | How to back up and restore RoamTrail \| RoamTrail | Back up your RoamTrail history to your own OneDrive or Google Drive, choose how often, and restore it on a new phone. | How to back up and restore RoamTrail | How do I turn backup on? / How often does it back up? / What is backed up? / How do I restore on a new phone? / How do I sign out, export or delete? / What can go wrong? / Is my backup private? / Will a restore overwrite what is on my phone? / Can two phones stay in sync? |
 | /blog/correct-a-journey-in-roamtrail/ | How to correct a journey in RoamTrail \| RoamTrail | RoamTrail guesses whether a journey was walking, driving, train or metro, or a flight. Here is how to fix a wrong guess for one journey or a whole day. | How to correct a journey in RoamTrail | What is a journey? / How do I correct one? / What about vehicles? / How are train, metro and flights handled? / What figures do I get for each vehicle? / Why was my journey labelled wrongly? / Will my correction be kept? / Can I change a whole day at once? / A journey is missing. What do I check? |
