@@ -30,7 +30,7 @@ const abs = (path: string) => new URL(path, site.url).href;
   <Head title={v ? v.title : 'Videos'} lead={v ? v.description : 'Short walkthroughs of RoamTrail, with captions and transcripts.'} byline={false} />
   {video && v && Content ? (
     <article class="wrap reading sheet video-page">
-      <video class:list={['player', { vertical: v.short }]} id="player" controls preload="none" playsinline poster={v.thumbnail}>
+      <video class:list={['player', { vertical: v.short }]} id="player" controls controlslist="nodownload" oncontextmenu="return false" preload="none" playsinline poster={v.thumbnail}>
         <source src={v.file} type="video/mp4" />
         <track kind="captions" src={v.captions.replace(/\.srt$/, '.vtt')} srclang="en" label="English" />
       </video>
