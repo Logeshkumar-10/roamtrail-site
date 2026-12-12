@@ -55,7 +55,7 @@ _Each vehicle keeps its own history. Sample data._
 
 ## What does the fuel log do?
 
-Log a fill with litres, amount, date and vehicle. You can scan a receipt or pump photo: the photo is read on your phone, you check the values, and the photo is not kept. RoamTrail then shows mileage and cost per kilometre. It says whether the distance came from the odometer or from your recorded trips.
+Log a fill with litres, amount, odometer reading, date and vehicle. You can scan a receipt or pump photo: the photo is read on your phone, you check the values, and the photo is not kept. RoamTrail then shows mileage and cost per kilometre. Distance comes from your odometer readings, and older fills without one use your recorded trips.
 
 <picture>
   <source media="not all" data-dark srcset="/assets/images/docs/fuel-dark.webp">
@@ -63,6 +63,10 @@ Log a fill with litres, amount, date and vehicle. You can scan a receipt or pump
 </picture>
 
 **What you gain:** what each vehicle costs you, in one place. See the [Fuel log](/docs/fuel-log/).
+
+## Can I add notes?
+
+Yes. Add a note to today or to an earlier day from the Timeline. Type it, speak it in English, or read it from a photo. Only the text is kept, never audio or pictures. See [Notes](/docs/notes/).
 
 ## What are most used roads?
 

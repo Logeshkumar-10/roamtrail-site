@@ -12,7 +12,7 @@ const size = (bytes: number) => `${Math.round(bytes / 1_000_000)} MB`;
 ---
 
 <Base title="Download RoamTrail for Android" description="Latest APK, size, checksum and install steps." crumbs={[['/download/', 'Download']]}>
-  <Head title="Download" lead="Download the RoamTrail app file (APK) from its public releases page and install it on your Android phone. It is free and not on Google Play." />
+  <Head title="Download" lead="Download the RoamTrail app file (APK) from its public releases page and install it on your Android phone. It is free." />
   <div class="wrap stack">
     <section class="box">
     <h2>Version {latest.version}</h2>
@@ -31,7 +31,7 @@ const size = (bytes: number) => `${Math.round(bytes / 1_000_000)} MB`;
       <li>On your phone, download the file. Use Wi-Fi if your mobile data is limited.</li>
       <li>Open the downloaded file.</li>
       <li>If Android asks, allow your browser or file manager to install unknown apps.</li>
-      <li>If Google Play Protect offers to scan the app, choose Scan app and follow the result.</li>
+      <li>If your phone offers to scan the app, choose Scan app and follow the result.</li>
       <li>Afterwards, turn the install permission off again.</li>
     </ol>
 
@@ -66,7 +66,7 @@ const size = (bytes: number) => `${Math.round(bytes / 1_000_000)} MB`;
     </section>
   </div>
   <Faq items={[
-    ['Why does Play Protect warn me?', 'The app did not come from the Play Store. Only install a file from the releases page.'],
+    ['Why does my phone warn me?', 'The app was installed from a file. Only install a file from the releases page.'],
     ['How do I update?', 'Download the newer file and install it over the old one. Do not uninstall first, or the data on the phone is removed.'],
   ]} />
   <Next next={['/docs/getting-started/', 'Set it up']} related={[['/docs/install-and-update/', 'Install and update guide'], ['/docs/faq/', 'Questions and answers'], ['/support/', 'Support']]} />

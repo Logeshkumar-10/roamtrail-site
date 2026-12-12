@@ -9,9 +9,9 @@ author: 'Logeshkumar Sivakumar'
 
 Short answers, with a link where there is more to read.
 
-## Is RoamTrail on Google Play?
+## Where do I get the app?
 
-No. Download the APK from the [releases page](https://github.com/Logeshkumar-10/roamtrail-releases/releases). See [Install and update](/docs/install-and-update/).
+Download the APK from the [releases page](https://github.com/Logeshkumar-10/roamtrail-releases/releases). See [Install and update](/docs/install-and-update/).
 
 ## Is it free?
 
