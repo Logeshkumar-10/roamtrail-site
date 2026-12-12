@@ -20,7 +20,7 @@ RoamTrail records and shows your travel. It isn't a navigation, safety, or emerg
 ## What it doesn't do
 
 - No turn by turn navigation, route planner, satellite view, or 3D map.
-- No iPhone version, and not on Google Play.
+- No iPhone version.
 - No shared or team maps, and no live sync between phones.
 - No search through your history, and it doesn't ask about places you stopped at.
 - Buses and trams aren't recognised by themselves.

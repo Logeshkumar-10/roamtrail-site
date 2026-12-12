@@ -275,13 +275,5 @@ Ready to try it?
 Visit us on our website to read the documentation.
 
 70
-00:04:58,635 --> 00:05:00,977
-Then download the app for your Android phone.
-
-71
-00:05:03,635 --> 00:05:07,306
-It isn't on Google Play, so your phone may ask you to allow the install.
-
-72
-00:05:07,656 --> 00:05:08,915
+00:04:58,506 --> 00:04:59,765
 See you on the road.
