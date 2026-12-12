@@ -1,5 +1,5 @@
 Log every fill
-Vehicle, brand, litres and amount.
+Vehicle, brand, litres, amount and odometer.
 Or scan the receipt
 It is read on your phone, then you check the values.
 Know your costs
