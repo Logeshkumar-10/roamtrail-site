@@ -56,7 +56,7 @@ These are possible uses, not claims about who uses the app today. RoamTrail is a
 | Community, tourism and city-exploration groups | A shared goal of seeing a whole town | Each member can track the same town and compare coverage figures | A friendly target for a group |
 | Researchers | A record of one person's movement | Trips exported as GPX or GeoJSON | A simple file from one person's own travel |
 
-**Who it is not for.** RoamTrail is not a fleet management product. It has no live tracking of other people, no shared or team map, and no navigation. It is for Android only, and it is not on Google Play.
+**Who it is not for.** RoamTrail is not a fleet management product. It has no live tracking of other people, no shared or team map, and no navigation. It is for Android only.
 
 ## Can I see it in action?
 
@@ -84,7 +84,7 @@ Yes. Tap **I don't have a vehicle** during setup, or choose Passenger or Walking
 
 ### Does it save my receipt photos or voice?
 
-No. A receipt photo is read on the phone and not kept, and a spoken note is saved as text only.
+No. A receipt or note photo is read on the phone and not kept, and a spoken note is saved as text only.
 
 ## Next steps
 

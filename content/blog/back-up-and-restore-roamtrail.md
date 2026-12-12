@@ -43,7 +43,7 @@ Your history, journeys, cleared fog, coverage, vehicles, fuel fills, notes, trip
 3. Sign in with the same account.
 4. Tap **Restore my history**.
 
-On a phone already set up, use **Settings** > **Backup** > **Restore from my backup**. Anything already there stays. A restored backup skips the vehicle step in setup.
+On a phone already set up, use **Settings** > **Backup** > **Restore from my backup**. Anything already there stays. If another phone has a backup, that one is restored. Things you deleted on this phone do not come back. A restored backup skips the vehicle step in setup.
 
 <video class="wide" controls preload="none" playsinline poster="/assets/video/settings.jpg" aria-label="Video: a tour of RoamTrail Settings, including backup to your own drive, automatic backup, export and delete.">
   <source src="/assets/video/settings.mp4" type="video/mp4">
@@ -55,7 +55,7 @@ Open the [video page](/videos/settings/) for chapters, captions, a transcript an
 
 ## How do I sign out, export or delete?
 
-**Sign out on this phone** stops backups from this phone. Your files stay in your drive. To export your trips as GPX or GeoJSON, open **Settings** > **Storage**. To delete everything, see [How to delete your data](/delete-data/).
+**Sign out on this phone** asks you to confirm, then stops backups from this phone. Your files stay in your drive. To export your trips as GPX or GeoJSON, open **Settings** > **Storage**. To delete everything, see [How to delete your data](/delete-data/).
 
 ## What can go wrong?
 

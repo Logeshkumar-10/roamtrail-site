@@ -25,8 +25,8 @@ Open the [video page](/videos/how-it-works/) for chapters, captions, a transcrip
 | --- | --- | --- |
 | Location, then **all the time** | To record trips with the phone locked | On the last setup screen |
 | Notifications | The recording notification and reminders you switch on | When you start tracking |
-| Camera | To scan a fuel receipt | Only when you scan with the camera |
-| Microphone | To speak a note | Only when you tap **Speak** |
+| Camera | To scan a fuel receipt or read a note from a photo | Only when you use the camera |
+| Microphone | To speak a note, in English | Only when you tap **Speak** |
 
 If you refuse location, the app still opens, but it cannot record.
 

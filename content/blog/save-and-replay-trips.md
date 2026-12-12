@@ -58,7 +58,7 @@ _The replay bar. Sample data._
 
 ## What else can I do with a trip?
 
-Open a trip to see its dates, its journeys, its distance, figures for each vehicle and an estimate of the area explored. You can **Rename** it, or **Ungroup** it. Ungrouping keeps the journeys. Journeys in a saved trip also keep their full detail, while older journeys outside a trip lose fine detail over time. See [Storage](/docs/storage-and-history/).
+Open a trip to see its dates, its journeys, its distance, figures for each vehicle and an estimate of the area explored. You can **Rename** it, or **Ungroup** it. The app asks first, and the journeys stay. Journeys in a saved trip also keep their full detail, while older journeys outside a trip lose fine detail over time. See [Storage](/docs/storage-and-history/).
 
 ## How does this help?
 

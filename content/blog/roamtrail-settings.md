@@ -28,12 +28,12 @@ _The Settings list. Sample data._
 - **Map:** the style, how the map turns, and how wide your cleared path is. See [Map styles and options](/blog/roamtrail-map-options/).
 - **Tracking:** start or stop recording, get battery help, and re-check past journeys for train rides.
 - **Tracked cities and travel mode:** add a city, and choose when downloads are allowed, such as Wi-Fi only, and the size you will accept. Travel mode, off to begin with, suggests the town you are in and never downloads without your yes.
-- **Home and privacy zones:** a **home zone** shows no most-used-roads colour inside it. A **never record zone** saves nothing inside it.
+- **Home and privacy zones:** a **home zone** shows no most-used-roads colour inside it. A **never record zone** saves nothing inside it. Tap a zone in the list to rename, resize or remove it.
 
 ## What is in "App"?
 
 - **Display, language and units:** Light, Dark or System theme, English, Tamil or Hindi, kilometres or miles, and your currency.
-- **Notifications:** a master switch, plus reminders you choose, such as "Track this city?" and "Log fuel?". Backup result is on to begin with. Quiet hours are optional.
+- **Notifications:** a master switch, plus reminders you choose, such as "Track this city?". Backup result is on to begin with. Quiet hours are optional.
 
 ## What is in "Your data"?
 
