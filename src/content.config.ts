@@ -5,7 +5,7 @@ import { z } from 'astro/zod';
 const md = (base: string) => glob({ pattern: '*.md', base });
 const docs = defineCollection({
   loader: md('./content/docs'),
-  schema: z.object({ title: z.string(), description: z.string(), updated: z.string(), author: z.string() }),
+  schema: z.object({ title: z.string(), description: z.string(), author: z.string() }),
 });
 const blog = defineCollection({
   loader: md('./content/blog'),

@@ -36,6 +36,3 @@ export const footerGroups = [
   ['Support', [['/support/', 'Support'], ['/contact/', 'Contact'], ['/feedback/', 'Feedback'], ['/about/', 'About']]],
   ['Legal', [['/privacy/', 'Privacy Policy'], ['/terms/', 'Terms of Use'], ['/delete-data/', 'Delete your data']]],
 ] as const;
-
-// Shown on our own pages. Change it when their text changes.
-export const updated = '30 November 2026';

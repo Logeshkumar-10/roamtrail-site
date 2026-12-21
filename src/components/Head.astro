@@ -1,8 +1,10 @@
 ---
 // The title block of a page: one H1, a direct answer, and who wrote it.
-import { site, updated } from '../data/site';
+import { site } from '../data/site';
+import { lastChanged } from '../data/updated';
 interface Props { title: string; lead?: string; byline?: boolean }
 const { title, lead, byline = true } = Astro.props;
+const updated = byline && lastChanged(`src/pages/${Astro.url.pathname.replace(/^\/|\/$/g, '')}.astro`);
 ---
 
 <header class="wrap pagehead">

@@ -3,6 +3,7 @@ import { getCollection, getEntry, render } from 'astro:content';
 import { marked } from 'marked';
 import Base from '../../layouts/Base.astro';
 import Next from '../../components/Next.astro';
+import { lastChanged } from '../../data/updated';
 
 export async function getStaticPaths() {
   const docs = await getCollection('docs');
@@ -28,6 +29,7 @@ const { id, list, groups, intro } = Astro.props;
 const doc = (await getEntry('docs', id))!;
 const { Content, headings } = await render(doc);
 const home = id === 'index';
+const updated = home && lastChanged('content/docs'); // the newest of all the guides
 const sections = headings.filter((h) => h.depth === 2);
 // Long guides get their own contents list. The questions page has search instead.
 const toc = !home && id !== 'faq' && sections.length >= 4;
@@ -73,7 +75,7 @@ const title = `${name}${name.includes('RoamTrail') ? '' : ' | RoamTrail'}`;
         <div id="body">
           <header>
             <h1>RoamTrail documentation</h1>
-            <p class="byline">Last updated {doc.data.updated}.</p>
+            <p class="byline">Last updated {updated}.</p>
             <Fragment set:html={marked.parse(lead)} />
             <label class="search"><span class="sr">Search the guides</span><input type="search" id="guide-search" placeholder="Search the guides" autocomplete="off" /></label>
           </header>
