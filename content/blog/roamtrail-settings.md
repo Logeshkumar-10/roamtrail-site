@@ -33,7 +33,7 @@ _The Settings list. Sample data._
 ## What is in "App"?
 
 - **Display, language and units:** Light, Dark or System theme, English, Tamil or Hindi, kilometres or miles, and your currency.
-- **Notifications:** a master switch, plus reminders you choose, such as "Track this city?". Backup result is on to begin with. Quiet hours are optional.
+- **Notifications:** a master switch, plus reminders you choose, such as "Track this city?". Backup result is on to begin with. Quiet hours are optional. If Android blocks notifications, the switch shows off and says why.
 
 ## What is in "Your data"?
 
