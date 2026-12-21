@@ -19,7 +19,7 @@ A permission is your consent for an app to use part of your phone. RoamTrail ask
 | ------------------------------- | ------------------------------------------------------ | ---------------------------------- |
 | Location, then **all the time** | To record trips with the phone locked                  | On the last setup screen           |
 | Notifications                   | The recording notification and reminders you switch on | When you start tracking            |
-| Camera                          | To scan a fuel receipt                                 | Only when you scan with the camera |
+| Camera                          | To scan a fuel receipt or read a note                  | Only when you scan with the camera |
 | Microphone                      | To speak a note                                        | Only when you tap **Speak**        |
 
 </div>

@@ -27,7 +27,6 @@ Each has its own switch under the main **Allow notifications** switch.
 | Notification     | What it tells you                                    | At the start |
 | ---------------- | ---------------------------------------------------- | ------------ |
 | Track this city? | You're somewhere you don't track. Needs Travel mode. | Off          |
-| Log fuel?        | You stopped where you bought fuel before             | Off          |
 | Backup result    | How a scheduled backup went                          | On           |
 
 </div>

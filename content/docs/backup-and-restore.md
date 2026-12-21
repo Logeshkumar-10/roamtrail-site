@@ -1,7 +1,7 @@
 ---
 title: 'Backup and restore'
 description: 'Back up RoamTrail to your own OneDrive or Google Drive, choose when, and restore on a new phone.'
-updated: '29 November 2026'
+updated: '13 December 2026'
 author: 'Logeshkumar Sivakumar'
 ---
 
@@ -45,7 +45,7 @@ The Backup page shows **Last backup**, **Next backup**, **Last problem**, and **
 Signing out stops backups from this phone. Your files stay in your drive.
 
 1. Open **Settings** > **Backup**.
-2. Tap **Sign out on this phone**.
+2. Tap **Sign out on this phone**, then confirm.
 
 ## What is backed up
 
@@ -68,7 +68,7 @@ _Signing in to restore._
 
 In the picture: (1) Sign in with Microsoft or Google, (2) Or continue without signing in.
 
-On a phone already set up, use **Settings** > **Backup** > **Restore from my backup**. Anything already there stays.
+On a phone already set up, use **Settings** > **Backup** > **Restore from my backup**. Anything already there stays. If another phone has a backup, that one is restored, not this phone's. Things you deleted on this phone don't come back.
 
 ## Delete or export
 

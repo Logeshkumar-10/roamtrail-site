@@ -1,7 +1,7 @@
 ---
 title: 'Your profile'
 description: 'Add your name and date of birth if you want to. Both are optional.'
-updated: '29 November 2026'
+updated: '13 December 2026'
 author: 'Logeshkumar Sivakumar'
 ---
 
@@ -30,5 +30,5 @@ Your age is worked out when it's shown and isn't saved. To remove something, cle
 
 ## If something goes wrong
 
-- **Home says "Welcome back" without your name:** add a name in the profile.
+- **Home says "Hello" without your name:** add a name in the profile.
 
