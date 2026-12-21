@@ -1,6 +1,6 @@
 ---
 title: 'How to install RoamTrail on Android'
-description: 'RoamTrail is not on Google Play. Download the APK, allow the install, answer the Play Protect warning, and fix "App not installed" if it appears.'
+description: 'Download the RoamTrail APK, allow the install, answer the security warning, and fix "App not installed" if it appears.'
 date: '2026-12-02'
 order: 3
 tags: ['install', 'APK', 'Android']
@@ -9,9 +9,9 @@ coverAlt: 'RoamTrail first start screen with two choices, beside the title How t
 docs: /docs/install-and-update/
 ---
 
-**To install RoamTrail, download one file (an APK) from the releases page and open it on your phone.** RoamTrail is not on Google Play, so Android asks for your permission first. You need Android 7.0 or newer and a 64-bit ARM phone, which most recent phones are. The download is about 61 MB.
+**To install RoamTrail, download one file (an APK) from the releases page and open it on your phone.** Android asks for your permission before it installs a file from your browser. You need Android 7.0 or newer and a 64-bit ARM phone, which most recent phones are. The download is about 61 MB.
 
-<video class="wide" controls preload="none" playsinline poster="/assets/video/app-resources.jpg" aria-label="Video: where to read the guides and download RoamTrail at roamtrail.in. It is not on Google Play.">
+<video class="wide" controls preload="none" playsinline poster="/assets/video/app-resources.jpg" aria-label="Video: where to read the guides and download RoamTrail at roamtrail.in.">
   <source src="/assets/video/app-resources.mp4" type="video/mp4">
 </video>
 
@@ -25,18 +25,18 @@ Open the [video page](/videos/app-resources/) for chapters, captions, a transcri
 2. Open the downloaded file.
 3. If Android says it cannot install from this source, open the settings it offers and turn on **install unknown apps** for your browser or file manager. On Android 7.1 or older this is **Unknown sources** under **Settings** > **Security**.
 4. Open the file again and install it.
-5. If Google Play Protect warns you, choose **Scan app** and follow the result.
+5. If your phone warns you or offers to scan the app, choose **Scan app** and follow the result.
 6. Afterwards, turn **install unknown apps** off again.
 
 Only install a file from the official releases page.
 
-## Why does Play Protect warn me?
+## Why does my phone warn me?
 
-RoamTrail did not come from the Play Store, so Play Protect treats it as an unknown source. If it offers only to stop the install, do not force it. Check that the file came from the releases page, and use the contact on that page.
+You installed it from a file, so your phone treats it as an unknown source. If it offers only to stop the install, do not force it. Check that the file came from the releases page, and use the contact on that page.
 
 ## How do I update RoamTrail?
 
-No app store updates it, so you get new versions yourself. Download the newer APK and install it over the old one. Your trips and settings stay. **Do not uninstall first**, because that removes your data from the phone.
+A file you install yourself does not update itself, so you get new versions yourself. Download the newer APK and install it over the old one. Your trips and settings stay. **Do not uninstall first**, because that removes your data from the phone.
 
 ## What if the install fails?
 
@@ -55,9 +55,9 @@ This step is optional.
 
 ## Questions people ask
 
-### Is RoamTrail on Google Play?
+### Where do I get the file?
 
-No. Download the APK from the releases page. See [Install and update](/docs/install-and-update/).
+From the official releases page, linked on the [download page](/download/). See [Install and update](/docs/install-and-update/).
 
 ### Will I lose my trips when I update?
 

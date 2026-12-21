@@ -13,7 +13,7 @@ docs: /docs/getting-started/
 
 ## Before you start
 
-You need an Android phone with Android 7.0 or newer and a 64-bit ARM processor, which most recent phones have. You must be 18 or older. RoamTrail is not on Google Play, so you install it from the [download page](/download/). The steps, and what to do if your phone asks to allow the install, are in [Install and update](/docs/install-and-update/).
+You need an Android phone with Android 7.0 or newer and a 64-bit ARM processor, which most recent phones have. You must be 18 or older. You install it from the [download page](/download/). The steps, and what to do if your phone asks to allow the install, are in [Install and update](/docs/install-and-update/).
 
 ## What are the four setup screens?
 

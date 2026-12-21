@@ -17,7 +17,7 @@ On your phone: your recorded trips, your fog map, vehicles, fuel fills, notes, t
 
 ## What is never saved?
 
-Receipt photos and voice recordings. A receipt photo is read on your phone and not kept. A spoken note is saved as text only.
+Receipt photos, note photos and voice recordings. A receipt or note photo is read on your phone and not kept. A note you type, speak or read from a photo is saved as text only.
 
 ## What leaves my phone?
 
@@ -29,7 +29,7 @@ Some features need the internet. This table lists what each sends, and when.
 | You search for a place or add a city | The name you typed, or the city's area | OpenStreetMap services |
 | Travel mode is on (off at the start) | Your approximate position, now and then, outside tracked places | OpenStreetMap services |
 | You turn on backup | Your backup | Your own OneDrive or Google Drive |
-| You scan a receipt | Technical details about the phone and the scan, not listed as including the photo or its text | Google (ML Kit) |
+| You scan a receipt or read a note from a photo | Technical details about the phone and the scan, not listed as including the photo or its text | Google (ML Kit) |
 
 ## How can I protect places that matter to me?
 

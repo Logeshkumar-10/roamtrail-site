@@ -1,10 +1,10 @@
 ---
 title: 'Documentation And Download'
-description: 'Read the guides and download the app at roamtrail.in. It is not on Google Play.'
+description: 'Read the guides and download the app at roamtrail.in.'
 date: '2026-12-01'
 category: 'Getting started'
 short: false
-seconds: 28
+seconds: 13
 order: 12
 file: /assets/video/app-resources.mp4
 thumbnail: /assets/video/app-resources.jpg
@@ -13,10 +13,10 @@ transcript: /assets/video/app-resources.txt
 chapters:
   - { at: 0, title: 'Intro' }
   - { at: 3, title: 'Documentation And Download' }
-  - { at: 25, title: 'Get The App' }
+  - { at: 10, title: 'Get The App' }
 takeaways:
   - 'Documentation and downloads are at roamtrail.in.'
-  - 'The app is not on Google Play.'
+  - 'Install the downloaded file from your phone.'
   - 'Your phone may ask you to allow the install.'
 docs: /docs/install-and-update/
 blog: /blog/install-roamtrail-on-android/
@@ -25,9 +25,9 @@ credits:
   - 'Map data © OpenStreetMap contributors (ODbL). Map tiles by OpenFreeMap © OpenMapTiles.'
 ---
 
-**What you will see.** The documentation, the download page and the logo.
+**What you will see.** The documentation on roamtrail.in and where to get the app.
 
-**What you gain.** You know where to get the app, and why your phone may ask to allow the install.
+**What you gain.** You know where the guides and the download are.
 
 The screens show sample data.
 

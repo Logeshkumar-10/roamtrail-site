@@ -25,7 +25,7 @@ A fill is one visit to the fuel pump.
 
 1. Open **Fuel** and tap **Add a fill**.
 2. Choose the vehicle, brand and fuel type.
-3. Enter litres, amount, date and time. Odometer and location are optional.
+3. Enter litres, amount, odometer reading, date and time. The odometer reading cannot be lower than your previous fill's. No location is saved with a fill.
 4. Tap **Save fill**.
 
 <picture>
@@ -54,9 +54,9 @@ The photo is read on your phone and the temporary copy is deleted. A photo alrea
 
 ## How are mileage and cost per kilometre worked out?
 
-You need at least two fills. Distance comes from your odometer entries, or from your recorded trips if you did not enter them, and the app says which. GPS misses stretches that were not recorded, so the consumption can look better than it is. Only driving in your own vehicle counts, and Passenger journeys never do.
+You need at least two fills. The distance between two fills counts against the earlier one, so your latest fill is included only after you add the next. Distance comes from your odometer readings. Older fills saved without one use your recorded trips, and the app says which. GPS misses stretches that were not recorded, so the consumption can look better than it is. Only driving in your own vehicle counts, and Passenger journeys never do.
 
-Choose the currency and the unit (kilometres per litre or litres per 100 km) in **Settings** > **Display, language and units**. Amounts are never converted. An optional **Log fuel?** reminder is in **Settings** > **Notifications**.
+Choose the currency and the unit (kilometres per litre or litres per 100 km) in **Settings** > **Display, language and units**. Amounts are never converted.
 
 ## How does this help?
 
@@ -80,7 +80,7 @@ Read a photo from your gallery, or type the values.
 
 ### Can I change or delete a fill?
 
-Yes. Tap the fill, change it and save, or tap **Delete this fill**. You can undo straight away.
+Yes. Tap the fill, change it and save, or tap **Delete this fill**. The app asks first, and you can undo straight away.
 
 ## Next steps
 

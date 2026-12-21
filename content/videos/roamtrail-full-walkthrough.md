@@ -4,7 +4,7 @@ description: 'The whole app in five minutes: setup, the fog map, city coverage, 
 date: '2026-12-01'
 category: 'Walkthrough'
 short: false
-seconds: 313
+seconds: 304
 order: 1
 file: /assets/video/roamtrail-full-walkthrough.mp4
 thumbnail: /assets/video/roamtrail-full-walkthrough.jpg
@@ -23,7 +23,7 @@ chapters:
   - { at: 250, title: 'Use Cases' }
   - { at: 273, title: 'Support And Documentation' }
   - { at: 290, title: 'Documentation And Download' }
-  - { at: 309, title: 'Get The App' }
+  - { at: 298, title: 'Get The App' }
 takeaways:
   - 'The fog clears along the path you travel.'
   - 'Nothing is recorded before you tap Start tracking.'
