@@ -1,7 +1,7 @@
 ---
 title: 'Frequently asked questions'
 description: 'Short answers about installing, permissions, privacy, coverage and backup in RoamTrail.'
-updated: '1 December 2026'
+updated: '13 December 2026'
 author: 'Logeshkumar Sivakumar'
 ---
 

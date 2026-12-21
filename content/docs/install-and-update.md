@@ -1,7 +1,7 @@
 ---
 title: 'Install and update RoamTrail'
 description: 'Download the RoamTrail APK, allow the install on Android, and update without losing your trips.'
-updated: '1 December 2026'
+updated: '13 December 2026'
 author: 'Logeshkumar Sivakumar'
 ---
 

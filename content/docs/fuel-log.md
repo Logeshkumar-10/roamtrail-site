@@ -1,7 +1,7 @@
 ---
 title: 'Fuel log and receipt scanning'
 description: 'Record fuel fills, scan a receipt on your phone, and see mileage and cost per km.'
-updated: '29 November 2026'
+updated: '13 December 2026'
 author: 'Logeshkumar Sivakumar'
 ---
 
@@ -24,7 +24,7 @@ A fill is one visit to the fuel pump. The fuel log keeps what you bought, what y
 
 1. Open **Fuel** and tap **Add a fill**.
 2. Choose the vehicle, brand, and fuel type.
-3. Enter litres, amount, date, and time. Odometer and location are optional.
+3. Enter litres, amount, odometer reading, date, and time. The odometer reading can't be lower than your previous fill's. No location is saved with a fill.
 4. Tap **Save fill**.
 
 <picture>
@@ -50,13 +50,13 @@ The photo is read on your phone and the temporary copy is deleted. A photo alrea
 A saved fill can be corrected at any time.
 
 1. On **Fuel**, tap a recent fill, or **See all fills** and tap one.
-2. Change it and tap **Save fill**, or tap **Delete this fill**. You can **Undo** straight away.
+2. Change it and tap **Save fill**, or tap **Delete this fill**. The app asks first, and you can **Undo** straight away.
 
 ## The Fuel tab
 
 It sums up your fills so you can see where the money goes.
 
-- Recent fills, and totals for **This month** or **All time**.
+- Recent fills, and totals for **All time** or **This month**.
 - Figures for each vehicle.
 - The price per litre over time, and **Spending by brand**.
 
@@ -64,7 +64,7 @@ It sums up your fills so you can see where the money goes.
 
 Fuel consumption tells you how far a vehicle goes on its fuel, and cost per km tells you what that distance costs you.
 
-You need at least two fills. Distance comes from your odometer entries, or from GPS if you didn't enter them. The app says which. GPS misses stretches that weren't recorded, so consumption may look better than it is. Only driving in your own vehicle counts.
+You need at least two fills. The distance between two fills counts against the earlier one, so your latest fill is included only after you add the next. Distance comes from your odometer readings. Fills saved without one use GPS instead. The app says which. GPS misses stretches that weren't recorded, so consumption may look better than it is. Only driving in your own vehicle counts.
 
 <picture>
   <source media="not all" data-dark srcset="/assets/images/docs/fuel-list-dark.webp">
@@ -75,7 +75,7 @@ _All fills._
 
 In the picture: (1) Add a fill, (2) Mileage of a finished fill.
 
-Choose the currency symbol and the unit (km per litre or litres per 100 km) in **Settings** > **Display, language and units**. Amounts are never converted. An optional **Log fuel?** reminder is in **Settings** > **Notifications**.
+Choose the currency symbol and the unit (km per litre or litres per 100 km) in **Settings** > **Display, language and units**. Amounts are never converted.
 
 ## If something goes wrong
 

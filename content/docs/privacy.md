@@ -21,13 +21,13 @@ Some features need the internet. This table lists what each of them sends, and w
 | You search for a place or track a city | The name you typed, or the city's area                                                        | OpenStreetMap services            |
 | Travel mode is on (off at the start)   | Your approximate position, now and then, outside tracked places                               | OpenStreetMap services            |
 | You turn on backup                     | Your backup                                                                                   | Your own OneDrive or Google Drive |
-| You scan a receipt                     | Technical details about the phone and the scan, not listed as including the photo or its text | Google (ML Kit)                   |
+| You scan a receipt or a note photo     | Technical details about the phone and the scan, not listed as including the photo or its text | Google (ML Kit)                   |
 
 </div>
 
 ## What is never saved
 
-Receipt photos and voice recordings are not saved by the app.
+Photos you scan and voice recordings are not saved by the app.
 
 ## Your choices
 

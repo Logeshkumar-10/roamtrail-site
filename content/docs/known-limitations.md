@@ -1,7 +1,7 @@
 ---
 title: 'Known limitations'
 description: 'What RoamTrail cannot do, and where its estimates can be wrong.'
-updated: '1 December 2026'
+updated: '13 December 2026'
 author: 'Logeshkumar Sivakumar'
 ---
 

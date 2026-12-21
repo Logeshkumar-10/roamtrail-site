@@ -70,6 +70,8 @@ On a city page, you have two more choices:
 - **Free space: clear road data** frees space and keeps what you covered.
 - **Stop tracking this place** removes the place and its coverage. Your journeys and fog stay.
 
+The app asks before anything is removed.
+
 ## Travel mode
 
 Travel mode is off at the start. When it's on and you're somewhere you don't track, the app asks whether to track that place. It never downloads without your yes. See [Privacy and your data](/docs/privacy/) for what is sent.

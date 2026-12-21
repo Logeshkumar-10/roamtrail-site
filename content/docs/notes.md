@@ -1,13 +1,13 @@
 ---
 title: 'Notes'
-description: 'Add a typed or spoken note to a day in the Timeline. Only the text is saved.'
-updated: '29 November 2026'
+description: 'Add a note to any day by typing, speaking or reading a photo. Only the text is saved.'
+updated: '12 December 2026'
 author: 'Logeshkumar Sivakumar'
 ---
 
 # Notes
 
-Save a text note on any day in the Timeline, by typing or speaking. Only the text is kept, never audio.
+Save a text note for today or any earlier day, by typing, speaking in English or reading a photo. Only the text is kept, never audio or pictures.
 
 ## Add a note
 
@@ -15,9 +15,10 @@ A note is a few words you attach to a day, to remember what you saw or did.
 
 1. Open the day in the **Timeline**.
 2. Tap **Add a note**.
-3. Type, or tap **Speak** and talk.
-4. Check the text.
-5. Tap **Save note**.
+3. Change the **Date** if the note belongs to another day.
+4. Type, tap **Speak** and talk in English, or tap **Read text with camera** or **Read text from a photo**.
+5. Check the text.
+6. Tap **Save note**.
 
 <picture>
   <source media="not all" data-dark srcset="/assets/images/docs/note-add-dark.webp">
@@ -26,18 +27,17 @@ A note is a few words you attach to a day, to remember what you saw or did.
 
 _Adding a note._
 
-In the picture: (1) Speak, or type the note, (2) Save note.
-
 Speaking needs Android 13 or newer and a phone that can turn speech into text by itself.
 
 ## Saved notes
 
-A note shows on its day with the time, and recent ones also show on Home. You can't edit or delete a single note yet. **Delete my data** removes all notes along with everything else.
+A note shows on its day with the time, and recent ones also show on Home. Tap **Remove note** to delete one; the app asks first. A note can't be edited yet.
 
-When you speak, choose the **Language you will speak** first.
+Speaking and reading photos work in English. Photos in other Latin-script languages can be read too; Tamil and Hindi writing is not.
 
 ## If something goes wrong
 
 - **Speaking is off:** download the voice pack if the app offers it, or type the note.
+- **No text from a photo:** try a sharper, straight photo of printed text, or type the note.
 - **Microphone refused:** allow it in the phone's app settings, or type.
 
