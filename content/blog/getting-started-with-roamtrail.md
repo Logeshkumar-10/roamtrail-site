@@ -34,6 +34,8 @@ So it can record while your phone is locked. The app explains this before the sy
 
 ## What happens after setup?
 
+If you tap **Not now** and start later from Home or Settings, the app explains why it needs your location before Android asks.
+
 The app opens on the Map, and a small notification shows while it records. It has five tabs:
 
 - **Home:** start or stop tracking, city coverage and totals.

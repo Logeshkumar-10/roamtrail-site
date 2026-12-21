@@ -55,7 +55,7 @@ Open the [video page](/videos/settings/) for chapters, captions, a transcript an
 
 ## How do I sign out, export or delete?
 
-**Sign out on this phone** asks you to confirm, then stops backups from this phone. Your files stay in your drive. To export your trips as GPX or GeoJSON, open **Settings** > **Storage**. To delete everything, see [How to delete your data](/delete-data/).
+**Sign out on this phone** asks you to confirm, then stops backups from this phone. Your files stay in your drive. When you sign in again, the app asks which account to use. To export your trips as GPX or GeoJSON, open **Settings** > **Storage**. To delete everything, see [How to delete your data](/delete-data/).
 
 ## What can go wrong?
 
