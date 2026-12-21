@@ -1,7 +1,7 @@
 ---
 title: 'Home and privacy zones'
 description: 'Hide heat around your home, or stop recording inside places you choose.'
-updated: '29 November 2026'
+updated: '13 December 2026'
 author: 'Logeshkumar Sivakumar'
 ---
 
@@ -43,8 +43,9 @@ In the picture: (1) Move the map under the marker, (2) Use this spot.
 Each zone keeps its own name and size.
 
 1. Open **Settings** > **Home and privacy zones**.
-2. Change the name and tap **Save name**, or use the plus and minus buttons to change the radius.
-3. To delete it, tap **Remove**. You can **Undo** straight away.
+2. Tap the zone in the list.
+3. Change the name and tap **Save name**, or use the plus and minus buttons to change the radius.
+4. To delete it, tap **Remove**. The app asks first, and you can **Undo** straight away.
 
 ## If something goes wrong
 

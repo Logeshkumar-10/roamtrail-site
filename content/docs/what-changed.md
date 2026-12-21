@@ -1,18 +1,20 @@
 ---
 title: 'Release notes'
-description: 'What is in each RoamTrail release, from 0.1.1 to 0.1.7, with dates and download links.'
-updated: '1 December 2026'
+description: 'What is in each RoamTrail release, from 0.1.1 to 0.1.9, with dates and download links.'
+updated: '21 December 2026'
 author: 'Logeshkumar Sivakumar'
 ---
 
 # Release notes
 
-What changed in each RoamTrail release, newest first. Each release has its APK file and checksum on the [releases page](https://github.com/Logeshkumar-10/roamtrail-releases/releases). To move to a newer version, see [Install and update](/docs/install-and-update/).
+What changed in each RoamTrail release, newest first. APK files and checksums are on the [releases page](https://github.com/Logeshkumar-10/roamtrail-releases/releases). To move to a newer version, see [Install and update](/docs/install-and-update/).
 
 <div class="tablewrap" role="region" aria-label="Table" tabindex="0">
 
 | Version | Released         | In short                                         |
 | ------- | ---------------- | ------------------------------------------------ |
+| 0.1.9   | 21 December 2026 | Change trip times, choose the account, fixes     |
+| 0.1.8   | 12 December 2026 | Note dates and photos, fuel log and backup fixes |
 | 0.1.7   | 4 December 2026  | Updated software packages, no new features       |
 | 0.1.6   | 1 December 2026  | A much smaller download, for 64-bit ARM phones   |
 | 0.1.5   | 1 December 2026  | Flights, easier replay, live Timeline stretch    |
@@ -22,6 +24,36 @@ What changed in each RoamTrail release, newest first. Each release has its APK f
 | 0.1.1   | 24 November 2026 | First public download                            |
 
 </div>
+
+## 0.1.9 (21 December 2026)
+
+File: RoamTrail-0.1.9.apk. [Download and checksum](https://github.com/Logeshkumar-10/roamtrail-releases/releases/tag/v0.1.9).
+
+- Trips: a running trip shows as one box, a saved trip's dates and times can be changed, and ending a trip counts the drive you just made.
+- Replay: speed and speed colours no longer jump when the GPS position jumps.
+- Timeline: the day view no longer misses journeys, and a lost GPS signal is only called Train/Metro when you walked into it.
+- Sign-in: after signing out, you can choose which Google or Microsoft account to use.
+- Location: the app explains why it needs location before Android asks.
+- Safer restore and startup, and the notification switch shows when Android blocks notifications.
+- Includes the 0.1.8 changes below.
+- Install it over your current version. Your trips and settings stay.
+- Checked in part, with test builds.
+
+## 0.1.8 (12 December 2026)
+
+This version was not published as a download. Its changes are in 0.1.9.
+
+- Notes: save one for today or an earlier day, delete it from the Timeline, or read one from a photo.
+- Speaking a note now works in English only. The app is still in English, Tamil, and Hindi.
+- Fuel log: the odometer reading is now required, and mileage uses the fuel from the earlier fill.
+- "1,000" is now read as one thousand.
+- Every delete, remove, and sign out asks first.
+- Home and privacy zones are a simple list, and All time comes first on the Fuel tab.
+- During setup, Android Back goes to the previous step.
+- The "Log fuel?" reminder is gone, and a new fill no longer saves your position.
+- Fixes to backup and restore, a crash from an unknown link, and the fog brush width.
+- New app icon.
+- Install it over your current version. Your trips and settings stay.
 
 ## 0.1.7 (4 December 2026)
 

@@ -1,7 +1,7 @@
 ---
 title: 'Getting started with RoamTrail'
 description: 'Set up RoamTrail in four screens, start tracking and see your first cleared path.'
-updated: '29 November 2026'
+updated: '13 December 2026'
 author: 'Logeshkumar Sivakumar'
 ---
 
@@ -47,6 +47,8 @@ In the picture: (1) Choose a type and a name, (2) Or tap I don't have a vehicle.
 _Screen 4, location and start._
 
 In the picture: (1) Allow location, (2) Allow all the time, (3) Start tracking.
+
+To go back a step during setup, use Android's Back button or gesture.
 
 ## After setup
 

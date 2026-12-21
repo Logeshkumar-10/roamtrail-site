@@ -1,7 +1,7 @@
 ---
 title: 'Saved trips and replay'
 description: 'Group journeys into saved trips, replay a route and show the replay full screen.'
-updated: '1 December 2026'
+updated: '21 December 2026'
 author: 'Logeshkumar Sivakumar'
 ---
 
@@ -69,7 +69,8 @@ Each saved trip shows its dates, number of journeys, and distance.
 
 1. On the **Saved trips** tab, tap **Open and replay** on the trip.
 2. To change its name, tap **Rename**, enter the new name, and tap **Save name**.
-3. To remove the group, tap **Ungroup (keeps the journeys)**. This happens at once, without asking.
+3. To move its start or end, tap **Change dates and times**, make the change, and tap **Save times**. A journey that runs past the start or end is cut there.
+4. To remove the group, tap **Ungroup (keeps the journeys)**. The app asks first. The journeys stay.
 
 The trip page also shows figures for each vehicle and an estimate of the area explored.
 
