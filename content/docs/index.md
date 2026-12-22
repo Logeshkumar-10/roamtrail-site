@@ -1,13 +1,13 @@
 ---
 title: 'RoamTrail help'
 description: 'Guides for installing and using RoamTrail, the Android travel tracker.'
-updated: '13 December 2026'
+updated: '22 December 2026'
 author: 'Logeshkumar Sivakumar'
 ---
 
 # RoamTrail help
 
-RoamTrail is an Android travel tracker that clears a fog map where you go and shows how much of your city you've covered. These guides are for version 0.1.9. Button names are from the English app.
+RoamTrail is an Android travel tracker that clears a fog map where you go and shows how much of your city you've covered. These guides are for version 0.1.10. Button names are from the English app.
 
 Stuck? Read [Troubleshooting](/docs/troubleshooting/) or the [frequently asked questions](/docs/faq/).
 

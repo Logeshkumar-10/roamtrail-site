@@ -47,7 +47,7 @@ Start a trip before you leave. Journeys from then until you end it join the trip
 5. When you're back, tap **End trip** on the **Saved trips** tab or on Home.
 6. Tap **End trip** again to confirm.
 
-While a trip is running, you can't start or create another one.
+While a trip is running, you can't start or create another one. You can still tap **Open and replay** to see it so far.
 
 ## Create a trip from past dates
 
@@ -69,7 +69,7 @@ Each saved trip shows its dates, number of journeys, and distance.
 
 1. On the **Saved trips** tab, tap **Open and replay** on the trip.
 2. To change its name, tap **Rename**, enter the new name, and tap **Save name**.
-3. To move its start or end, tap **Change dates and times**, make the change, and tap **Save times**. A journey that runs past the start or end is cut there.
+3. To move its start or end, tap **Change dates and times**, make the change, and tap **Save times**. A journey that runs past the start or end is cut there. This button shows only on a finished trip that has a start and end time.
 4. To remove the group, tap **Ungroup (keeps the journeys)**. The app asks first. The journeys stay.
 
 The trip page also shows figures for each vehicle and an estimate of the area explored.

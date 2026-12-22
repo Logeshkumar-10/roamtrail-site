@@ -1,7 +1,7 @@
 ---
 title: 'Vehicles and journeys'
 description: 'How journeys are saved as driving, walking, train, metro or flight, and how to correct them.'
-updated: '29 November 2026'
+updated: '22 December 2026'
 author: 'Logeshkumar Sivakumar'
 ---
 
@@ -45,7 +45,7 @@ Your primary vehicle is the one the app assumes when you haven't chosen anything
 2. Change its details and tap **Save vehicle**.
 3. Use **Make primary** or **Archive** as needed. **Restore** brings an archived vehicle back.
 
-You can't archive the primary vehicle or your last one. Make another vehicle primary first.
+You can't archive the primary vehicle or your last one. Make another vehicle primary first. If you archive the vehicle in use, the app switches to your primary vehicle.
 
 ## Choose what you are travelling in
 

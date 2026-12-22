@@ -1,7 +1,7 @@
 ---
 title: 'Tracking settings'
 description: 'Start or stop recording, get battery help, check past train rides and set your step length.'
-updated: '29 November 2026'
+updated: '22 December 2026'
 author: 'Logeshkumar Sivakumar'
 ---
 
@@ -24,6 +24,8 @@ Recording is what draws your journeys and clears the fog.
 
 1. Open **Settings** > **Tracking**.
 2. Tap **Start tracking** or **Stop tracking**.
+
+If location is not yet set to **Allow all the time**, the app first explains why it needs it. Tap **Allow location** to go on, or **Not now** to leave recording off.
 
 You can also do this on [Home](/docs/home/).
 
@@ -48,5 +50,5 @@ Step length is used to estimate steps from walking distance.
 
 ## If something goes wrong
 
-- **Recording doesn't start:** allow location, set to **Allow all the time**.
+- **Recording doesn't start:** tap **Open app settings**, then set location to **Allow all the time** and turn on **Use precise location**. See [Permissions and battery settings](/docs/permissions-and-battery/#allow-location-all-the-time-later).
 
