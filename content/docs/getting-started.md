@@ -1,7 +1,7 @@
 ---
 title: 'Getting started with RoamTrail'
 description: 'Set up RoamTrail in four screens, start tracking and see your first cleared path.'
-updated: '13 December 2026'
+updated: '23 December 2026'
 author: 'Logeshkumar Sivakumar'
 ---
 
@@ -38,7 +38,7 @@ _Screen 3, your vehicle._
 
 In the picture: (1) Choose a type and a name, (2) Or tap I don't have a vehicle.
 
-5. **Record your trips:** tap **Allow location**.
+5. **Record your trips:** tap **Allow location**. If Android asks how exact, choose **Precise**. If only approximate location is allowed, tap **Open app settings** and turn on **Use precise location**.
 6. Tap **Allow all the time**.
 7. Tap **Start tracking**, or tap **Not now** to start later.
 
@@ -62,7 +62,7 @@ The app opens on the Map, and a small notification shows while it records. It ha
 
 ## If something goes wrong
 
-- **Nothing is recorded:** check that location is set to **Allow all the time** and that Home says it is recording. See [Permissions and battery](/docs/permissions-and-battery/).
+- **Nothing is recorded:** check that location is set to **Allow all the time** with **Use precise location** on, and that Home says it is recording. See [Permissions and battery](/docs/permissions-and-battery/).
 - **A journey is not in the Timeline yet:** it appears after you stop for a short while, or when you stop tracking.
 - More help: [Troubleshooting](/docs/troubleshooting/).
 
