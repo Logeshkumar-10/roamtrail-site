@@ -1,6 +1,6 @@
 ---
 title: 'Choose Your Map Style'
-description: 'Eleven map styles and three ways to turn the map.'
+description: 'Eleven map styles and three ways to turn the map in RoamTrail, the free Android travel tracker.'
 date: '2026-12-01'
 category: 'Features'
 short: true

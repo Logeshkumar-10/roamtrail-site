@@ -13,7 +13,7 @@ const help = [
 ];
 ---
 
-<Base title="RoamTrail support" description="Guides, answers and how to reach us." crumbs={[['/support/', 'Support']]}>
+<Base title="RoamTrail support" description="RoamTrail support: troubleshooting, questions and answers, permission and battery help, and how to reach us by email." crumbs={[['/support/', 'Support']]}>
   <Head title="Support" lead="Start with the guides below. If they do not solve it, email us and we reply within 2 days." />
   <section class="wrap">
     <ul class="cards">{help.map(([href, name, text], i) => (<li><Icon name={['tool', 'help-circle', 'device-mobile', 'mail'][i]} /><h2><a href={href}>{name}</a></h2><p>{text}</p></li>))}</ul>

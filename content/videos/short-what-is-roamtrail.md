@@ -1,6 +1,6 @@
 ---
 title: 'RoamTrail In 30 Seconds'
-description: 'A free travel tracker whose map clears as you travel.'
+description: 'RoamTrail in 30 seconds: a free Android travel tracker whose fog map clears as you travel.'
 date: '2026-12-01'
 category: 'Overview'
 short: true

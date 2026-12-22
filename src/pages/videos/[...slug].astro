@@ -25,7 +25,7 @@ const groups = [['Videos', videos.filter((x) => !x.data.short)], ['Shorts', vide
 const abs = (path: string) => new URL(path, site.url).href;
 ---
 
-<Base title={`${v ? v.title : 'Videos'} | RoamTrail`} description={v ? v.description : 'Videos about using RoamTrail.'} {crumbs} image={v?.thumbnail}
+<Base title={`${v ? v.title : 'Videos'} | RoamTrail`} description={v ? v.description : 'RoamTrail videos with captions and transcripts: a full walkthrough and short clips about setup, the fog map, trips and fuel.'} {crumbs} image={v?.thumbnail}
   schema={v && { '@context': 'https://schema.org', '@type': 'VideoObject', name: v.title, description: v.description, thumbnailUrl: abs(v.thumbnail), uploadDate: v.date, duration: `PT${v.seconds}S`, contentUrl: abs(v.file), author: { '@type': 'Person', name: site.author, url: site.portfolio } }}>
   <Head title={v ? v.title : 'Videos'} lead={v ? v.description : 'Short walkthroughs of RoamTrail, with captions and transcripts.'} byline={false} />
   {video && v && Content ? (

@@ -1,6 +1,6 @@
 ---
 title: 'Your Travel Map In Four Steps'
-description: 'Your travel map in four steps, in 35 seconds.'
+description: 'Your travel map in four steps, in 35 seconds: set up RoamTrail, start tracking, travel and look back on your map.'
 date: '2026-12-01'
 category: 'Getting started'
 short: true
