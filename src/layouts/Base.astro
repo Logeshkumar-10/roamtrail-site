@@ -68,7 +68,10 @@ const groups = [
     <meta name="author" content={site.author} />
     <link rel="canonical" href={canonical} />
     {noindex && <meta name="robots" content="noindex" />}
+    <link rel="icon" href="/favicon.ico" sizes="48x48" />
+    <link rel="icon" href="/assets/icons/favicon-96.png" type="image/png" sizes="96x96" />
     <link rel="icon" href="/assets/icons/roamtrail-logo.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <meta name="theme-color" content="#F4F1EA" />
     <meta property="og:type" content="website" />
     <meta property="og:title" content={title} />
@@ -76,6 +79,8 @@ const groups = [
     <meta property="og:url" content={canonical} />
     <meta property="og:image" content={image} />
     <meta name="twitter:card" content="summary_large_image" />
+    {/* Google takes the site name in search results from this, on the home page. */}
+    {path === '/' && <script is:inline type="application/ld+json" set:html={JSON.stringify({ '@context': 'https://schema.org', '@type': 'WebSite', name: site.name, url: new URL('/', site.url).href })} />}
     {schema && <script is:inline type="application/ld+json" set:html={JSON.stringify(schema)} />}
     {breadcrumbSchema && <script is:inline type="application/ld+json" set:html={JSON.stringify(breadcrumbSchema)} />}
   </head>
