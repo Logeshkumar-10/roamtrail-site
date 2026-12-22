@@ -1,7 +1,7 @@
 ---
 title: 'Home'
 description: 'What you see on the Home tab: tracking, your cleared map, trips, city coverage and totals.'
-updated: '29 November 2026'
+updated: '22 December 2026'
 author: 'Logeshkumar Sivakumar'
 ---
 
@@ -23,11 +23,11 @@ In the picture: (1) Start or stop tracking, (2) Coverage of your tracked city, (
 Home is the first tab. It brings together what's happening now.
 
 - A greeting and a picture of your cleared map, with the share of your tracked city's roads. If you have no tracked city, **Track a city** adds one.
-- A tracking card with a button to start or stop recording.
+- A tracking card with a button to start or stop recording. When you start, if location is not yet set to **Allow all the time**, the app first explains why it needs it. Tap **Allow location** to go on, or **Not now** to leave recording off.
 - The trip you're on, with **End trip**.
 - Your tracked city's figures and your all-time totals.
 
-Messages appear here when something needs you. **Battery help** shows if recording couldn't restart, and a backup reminder offers **Sign in to back up** or **Not now**.
+Messages appear here when something needs you. **Open app settings** shows if you start recording and location isn't allowed all the time or is only approximate, **Battery help** shows if recording couldn't restart, and a backup reminder offers **Sign in to back up** or **Not now**.
 
 ## If something goes wrong
 

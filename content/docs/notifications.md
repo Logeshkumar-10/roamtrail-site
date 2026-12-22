@@ -1,7 +1,7 @@
 ---
 title: 'Notifications'
 description: 'Choose which RoamTrail notifications you get and set quiet hours.'
-updated: '29 November 2026'
+updated: '21 December 2026'
 author: 'Logeshkumar Sivakumar'
 ---
 
@@ -17,6 +17,8 @@ Notifications are messages that appear on your phone when RoamTrail isn't open. 
 _Settings, Notifications._
 
 In the picture: (1) Allow notifications, (2) Quiet hours.
+
+If Android is blocking notifications for RoamTrail, the page says so and **Allow notifications** shows as off. Turn the switch on to allow them.
 
 ## Notification types
 

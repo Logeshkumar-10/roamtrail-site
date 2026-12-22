@@ -1,7 +1,7 @@
 ---
 title: 'Release notes'
-description: 'What is in each RoamTrail release, from 0.1.1 to 0.1.9, with dates and download links.'
-updated: '21 December 2026'
+description: 'What is in each RoamTrail release, from 0.1.1 to 0.1.10, with dates and download links.'
+updated: '22 December 2026'
 author: 'Logeshkumar Sivakumar'
 ---
 
@@ -11,19 +11,34 @@ What changed in each RoamTrail release, newest first. APK files and checksums ar
 
 <div class="tablewrap" role="region" aria-label="Table" tabindex="0">
 
-| Version | Released         | In short                                         |
-| ------- | ---------------- | ------------------------------------------------ |
-| 0.1.9   | 21 December 2026 | Change trip times, choose the account, fixes     |
-| 0.1.8   | 12 December 2026 | Note dates and photos, fuel log and backup fixes |
-| 0.1.7   | 4 December 2026  | Updated software packages, no new features       |
-| 0.1.6   | 1 December 2026  | A much smaller download, for 64-bit ARM phones   |
-| 0.1.5   | 1 December 2026  | Flights, easier replay, live Timeline stretch    |
-| 0.1.4   | 26 November 2026 | Terms of service and an updated Privacy Policy   |
-| 0.1.3   | 26 November 2026 | Map, Timeline, typing and city download fixes    |
-| 0.1.2   | 25 November 2026 | Start without a vehicle, replay and backup fixes |
-| 0.1.1   | 24 November 2026 | First public download                            |
+| Version | Released         | In short                                           |
+| ------- | ---------------- | -------------------------------------------------- |
+| 0.1.10  | 22 December 2026 | Location help, walking, restore and boundary fixes |
+| 0.1.9   | 21 December 2026 | Change trip times, choose the account, fixes       |
+| 0.1.8   | 12 December 2026 | Note dates and photos, fuel log and backup fixes   |
+| 0.1.7   | 4 December 2026  | Updated software packages, no new features         |
+| 0.1.6   | 1 December 2026  | A much smaller download, for 64-bit ARM phones     |
+| 0.1.5   | 1 December 2026  | Flights, easier replay, live Timeline stretch      |
+| 0.1.4   | 26 November 2026 | Terms of service and an updated Privacy Policy     |
+| 0.1.3   | 26 November 2026 | Map, Timeline, typing and city download fixes      |
+| 0.1.2   | 25 November 2026 | Start without a vehicle, replay and backup fixes   |
+| 0.1.1   | 24 November 2026 | First public download                              |
 
 </div>
+
+## 0.1.10 (22 December 2026)
+
+File: RoamTrail-0.1.10.apk. [Download and checksum](https://github.com/Logeshkumar-10/roamtrail-releases/releases/tag/v0.1.10).
+
+- Location: with only approximate location allowed, the app says what to change instead of showing that it is recording. If Android no longer asks for location, a button opens the app settings.
+- Journeys: rides are no longer saved as Walking on phones that report speed 0 while moving, and a GPS position jump no longer adds distance or clears fog. Journeys already saved are not changed.
+- Restore: restoring a backup again after changing a trip's times on another phone no longer counts a drive twice.
+- Vehicles: archiving the vehicle in use switches to your primary vehicle.
+- Cities: the Map shows the same city percentage as Home, and the download size is no longer far too big for places with far-apart parts.
+- Drawing a boundary: every tap adds a corner, and the corner you pick turns amber.
+- Saved trips: the buttons fit long words and large text.
+- Install it over your current version. Your trips and settings stay.
+- Not yet checked on a phone.
 
 ## 0.1.9 (21 December 2026)
 

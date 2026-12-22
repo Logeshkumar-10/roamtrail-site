@@ -1,7 +1,7 @@
 ---
 title: 'Tracked cities and Travel mode'
 description: 'Add a city, download its roads when you agree, use Travel mode.'
-updated: '2 December 2026'
+updated: '22 December 2026'
 author: 'Logeshkumar Sivakumar'
 ---
 
@@ -90,7 +90,7 @@ Corners are the points that make up the boundary line.
 
 1. Open the boundary editor from the city page.
 2. Tap the map to add a corner on the nearest edge.
-3. To move a corner, tap it, then tap its new place.
+3. To move a corner, tap it. It turns amber. Then tap its new place.
 4. Tap **Use this boundary**.
 
 Use **Undo last change**, **Delete this corner**, or **Clear** to fix mistakes. **Go back to the official boundary** removes your drawing.
