@@ -1,6 +1,6 @@
 ---
 title: 'Your Most Used Roads'
-description: 'Turn on the heat layer and your most used roads turn darker.'
+description: 'Turn on the RoamTrail heat layer and the roads you drive most often turn darker on your map.'
 date: '2026-12-01'
 category: 'Features'
 short: true

@@ -11,7 +11,7 @@ const dated = text.match(/<p>(Last updated[^<]*)<\/p>/);
 const html = dated ? text.replace(dated[0], '') : text;
 ---
 
-<Base title="Terms of Use | RoamTrail" description="The terms for using RoamTrail." crumbs={[['/terms/', 'Terms of Use']]}>
+<Base title="Terms of Use | RoamTrail" description="The Terms of Use for RoamTrail, the Android travel tracker made by Logeshkumar Sivakumar, including who may use it." crumbs={[['/terms/', 'Terms of Use']]}>
   <Head title="Terms of Use" byline={false}>
     <p class="byline">RoamTrail is made by {site.author}. {dated?.[1]}</p>
   </Head>

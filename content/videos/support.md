@@ -1,6 +1,6 @@
 ---
 title: 'Support And Documentation'
-description: 'Where to get help: the guides, the support page and email.'
+description: 'Where to get help with RoamTrail: the user guides, the support page and email, in one short video.'
 date: '2026-12-01'
 category: 'Getting started'
 short: false

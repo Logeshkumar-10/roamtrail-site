@@ -1,0 +1,13 @@
+# RoamTrail
+
+> RoamTrail is a free Android travel tracker. It clears a fog map along the path you travel and shows how much of a city you have covered. History stays on your phone and, only if you sign in for backup, in your own OneDrive or Google Drive.
+
+## Pages
+
+- [Overview](https://roamtrail.in/overview/): what RoamTrail is
+- [Features](https://roamtrail.in/features/): fog map, city coverage, timeline, fuel log, backup
+- [How it works](https://roamtrail.in/how-it-works/): setup and daily use
+- [Download](https://roamtrail.in/download/): latest APK, checksum and install steps
+- [Documentation](https://roamtrail.in/docs/): user guides
+- [Questions and answers](https://roamtrail.in/docs/faq/)
+- [Privacy Policy](https://roamtrail.in/privacy/)
