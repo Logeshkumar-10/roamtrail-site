@@ -5,7 +5,7 @@ date: '2026-12-02'
 order: 14
 tags: ['settings', 'privacy zones', 'backup']
 cover: /assets/images/blog/roamtrail-settings-cover.jpg
-coverAlt: 'RoamTrail Settings list and display settings, beside the title RoamTrail settings explained.'
+coverAlt: 'RoamTrail Settings list, beside the title RoamTrail settings explained.'
 docs: /docs/settings/
 ---
 

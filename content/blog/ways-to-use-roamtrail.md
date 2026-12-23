@@ -5,7 +5,7 @@ date: '2026-12-02'
 order: 16
 tags: ['use cases', 'explore your city', 'travel map']
 cover: /assets/images/blog/ways-to-use-roamtrail-cover.jpg
-coverAlt: 'RoamTrail map with often used roads darker and city page, beside the title 4 ways to use RoamTrail.'
+coverAlt: 'RoamTrail map with often used roads darker, beside the title 4 ways to use RoamTrail.'
 docs: /docs/map/
 ---
 

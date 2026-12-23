@@ -5,7 +5,7 @@ date: '2026-12-02'
 order: 11
 tags: ['map styles', 'map settings', 'heat layer']
 cover: /assets/images/blog/roamtrail-map-options-cover.jpg
-coverAlt: 'RoamTrail map in the Neon Coast style and map settings, beside the title Map styles and options.'
+coverAlt: 'RoamTrail map in the Neon Coast style, beside the title Map styles and options.'
 docs: /docs/map-settings/
 ---
 

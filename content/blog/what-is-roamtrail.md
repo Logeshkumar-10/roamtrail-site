@@ -5,7 +5,7 @@ date: '2026-12-02'
 order: 1
 tags: ['travel tracker', 'fog map', 'Android']
 cover: /assets/images/blog/what-is-roamtrail-cover.jpg
-coverAlt: 'RoamTrail map with cleared paths and Home screen, beside the title What is RoamTrail.'
+coverAlt: 'RoamTrail map with cleared paths, beside the title What is RoamTrail.'
 docs: /docs/getting-started/
 ---
 

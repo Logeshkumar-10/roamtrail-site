@@ -5,7 +5,7 @@ date: '2026-12-02'
 order: 8
 tags: ['trips', 'replay', 'timeline']
 cover: /assets/images/blog/save-and-replay-trips-cover.jpg
-coverAlt: 'RoamTrail full screen trip replay and saved trips list, beside the title How to save and replay a trip.'
+coverAlt: 'RoamTrail full screen trip replay, beside the title How to save and replay a trip.'
 docs: /docs/saved-trips-and-replay/
 ---
 

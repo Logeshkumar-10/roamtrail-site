@@ -5,7 +5,7 @@ date: '2026-12-02'
 order: 3
 tags: ['install', 'APK', 'Android']
 cover: /assets/images/blog/install-roamtrail-on-android-cover.jpg
-coverAlt: 'RoamTrail welcome screen and first start choices, beside the title How to install RoamTrail on Android.'
+coverAlt: 'RoamTrail first start choices, new or restore, beside the title How to install RoamTrail on Android.'
 docs: /docs/install-and-update/
 ---
 

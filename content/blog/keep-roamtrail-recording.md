@@ -5,7 +5,7 @@ date: '2026-12-02'
 order: 5
 tags: ['battery', 'permissions', 'background recording']
 cover: /assets/images/blog/keep-roamtrail-recording-cover.jpg
-coverAlt: 'RoamTrail tracking settings and Home screen, beside the title Keep recording with the screen locked.'
+coverAlt: 'RoamTrail tracking settings with the battery buttons, beside the title Keep recording with the screen locked.'
 docs: /docs/permissions-and-battery/
 ---
 
