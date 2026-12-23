@@ -33,4 +33,4 @@ The screens show sample data.
 
 Read more: [Settings](/docs/settings/).
 
-Related post: [A tour of RoamTrail Settings](/blog/roamtrail-settings/).
+Related post: [RoamTrail settings explained](/blog/roamtrail-settings/).

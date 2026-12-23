@@ -1,5 +1,5 @@
 ---
-title: 'RoamTrail Workflow In Four Steps'
+title: 'How RoamTrail Works In 4 Steps'
 description: 'Four steps, in order: set up once, tap Start tracking, travel, and look back on your map.'
 date: '2026-12-01'
 category: 'Overview'
@@ -33,4 +33,4 @@ The screens show sample data.
 
 Read more: [Getting started](/docs/getting-started/).
 
-Related post: [RoamTrail in four steps](/blog/roamtrail-workflow/).
+Related post: [How RoamTrail works in 4 steps](/blog/roamtrail-workflow/).

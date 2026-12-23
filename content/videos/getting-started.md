@@ -1,5 +1,5 @@
 ---
-title: 'Getting Started With RoamTrail'
+title: 'How To Set Up RoamTrail'
 description: 'Four setup screens, then you are ready to record. What each one asks, and why.'
 date: '2026-12-01'
 category: 'Getting started'
@@ -33,4 +33,4 @@ The screens show sample data.
 
 Read more: [Getting started](/docs/getting-started/), [Permissions and battery](/docs/permissions-and-battery/).
 
-Related post: [Getting started with RoamTrail](/blog/getting-started-with-roamtrail/).
+Related post: [How to set up RoamTrail](/blog/getting-started-with-roamtrail/).

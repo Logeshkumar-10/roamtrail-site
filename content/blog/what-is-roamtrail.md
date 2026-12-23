@@ -5,7 +5,7 @@ date: '2026-12-02'
 order: 1
 tags: ['travel tracker', 'fog map', 'Android']
 cover: /assets/images/blog/what-is-roamtrail-cover.jpg
-coverAlt: 'RoamTrail map with cleared paths through a mint coloured fog, beside the title What is RoamTrail.'
+coverAlt: 'RoamTrail map with cleared paths and Home screen, beside the title What is RoamTrail.'
 docs: /docs/getting-started/
 ---
 
@@ -30,7 +30,7 @@ Details for each are in [Key features](/blog/roamtrail-key-features/).
 
 ## How does it work?
 
-You set the app up once, in four short screens. Then you tap **Start tracking** and travel as usual. A small notification shows while it records, and it keeps going with the screen locked. Later you open the map or the timeline and look back. The steps are in [RoamTrail in four steps](/blog/roamtrail-workflow/).
+You set the app up once, in four short screens. Then you tap **Start tracking** and travel as usual. A small notification shows while it records, and it keeps going with the screen locked. Later you open the map or the timeline and look back. The steps are in [How RoamTrail works in 4 steps](/blog/roamtrail-workflow/).
 
 <picture>
   <source media="not all" data-dark srcset="/assets/images/docs/home-dark.webp">
@@ -90,4 +90,4 @@ No. A receipt or note photo is read on the phone and not kept, and a spoken note
 
 Read [Getting started](/docs/getting-started/) or [download RoamTrail](/download/). Which road in your city would you try first?
 
-Related posts: [How to install RoamTrail on Android](/blog/install-roamtrail-on-android/), [Where RoamTrail keeps your travel history](/blog/roamtrail-privacy-and-your-data/), [Ways to use RoamTrail](/blog/ways-to-use-roamtrail/).
+Related posts: [How to install RoamTrail on Android](/blog/install-roamtrail-on-android/), [Where your travel history is kept](/blog/roamtrail-privacy-and-your-data/), [4 ways to use RoamTrail](/blog/ways-to-use-roamtrail/).

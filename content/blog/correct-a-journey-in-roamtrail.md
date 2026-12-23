@@ -1,11 +1,11 @@
 ---
-title: 'How to correct a journey in RoamTrail'
+title: 'How to correct a journey'
 description: 'RoamTrail guesses whether a journey was walking, driving, train or metro, or a flight. Here is how to fix a wrong guess for one journey or a whole day.'
 date: '2026-12-02'
 order: 9
 tags: ['journeys', 'vehicles', 'timeline']
 cover: /assets/images/blog/correct-a-journey-in-roamtrail-cover.jpg
-coverAlt: 'RoamTrail choices for vehicle and way of travel, beside the title How to correct a journey.'
+coverAlt: 'RoamTrail journey edit choices and a day in the Timeline, beside the title How to correct a journey.'
 docs: /docs/journeys-and-vehicles/
 ---
 

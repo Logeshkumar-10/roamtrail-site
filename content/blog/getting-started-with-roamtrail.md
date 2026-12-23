@@ -1,11 +1,11 @@
 ---
-title: 'Getting started with RoamTrail'
+title: 'How to set up RoamTrail'
 description: 'Set up RoamTrail in four screens, allow location, tap Start tracking and see your first cleared path.'
 date: '2026-12-02'
 order: 4
 tags: ['getting started', 'setup', 'Android']
 cover: /assets/images/blog/getting-started-with-roamtrail-cover.jpg
-coverAlt: 'RoamTrail location permission screen beside the title Getting started with RoamTrail.'
+coverAlt: 'RoamTrail welcome and vehicle setup screens, beside the title How to set up RoamTrail.'
 docs: /docs/getting-started/
 ---
 
@@ -65,7 +65,7 @@ These are possible uses, not claims about current users.
   <source src="/assets/video/getting-started.mp4" type="video/mp4">
 </video>
 
-_Getting started. About 45 seconds, with music._
+_How to set up RoamTrail. About 45 seconds, with music._
 
 Open the [video page](/videos/getting-started/) for chapters, captions, a transcript and credits.
 

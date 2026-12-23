@@ -1,11 +1,11 @@
 ---
-title: 'How to back up and restore RoamTrail'
+title: 'How to back up and restore'
 description: 'Back up your RoamTrail history to your own OneDrive or Google Drive, choose how often, and restore it on a new phone.'
 date: '2026-12-02'
 order: 13
 tags: ['backup', 'restore', 'OneDrive']
 cover: /assets/images/blog/back-up-and-restore-roamtrail-cover.jpg
-coverAlt: 'RoamTrail backup page with sign in choices, beside the title How to back up and restore RoamTrail.'
+coverAlt: 'RoamTrail backup page with sign in choices and the restore choice, beside the title How to back up and restore.'
 docs: /docs/backup-and-restore/
 ---
 
@@ -67,7 +67,7 @@ Open the [video page](/videos/settings/) for chapters, captions, a transcript an
 
 ### Is my backup private?
 
-It goes to your own drive, in a space set aside for this app. See [Where RoamTrail keeps your travel history](/blog/roamtrail-privacy-and-your-data/).
+It goes to your own drive, in a space set aside for this app. See [Where your travel history is kept](/blog/roamtrail-privacy-and-your-data/).
 
 ### Will a restore overwrite what is on my phone?
 

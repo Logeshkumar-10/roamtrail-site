@@ -1,5 +1,5 @@
 ---
-title: 'Support And Documentation'
+title: 'Help And Support'
 description: 'Where to get help with RoamTrail: the user guides, the support page and email, in one short video.'
 date: '2026-12-01'
 category: 'Getting started'
@@ -12,7 +12,7 @@ captions: /assets/video/support.srt
 transcript: /assets/video/support.txt
 chapters:
   - { at: 0, title: 'Intro' }
-  - { at: 3, title: 'Support And Documentation' }
+  - { at: 3, title: 'Help And Support' }
   - { at: 24, title: 'Get The App' }
 takeaways:
   - 'Documentation is at roamtrail.in/docs.'

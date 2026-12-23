@@ -1,5 +1,5 @@
 ---
-title: 'RoamTrail Full Walkthrough'
+title: 'RoamTrail Full App Walkthrough'
 description: 'The whole app in five minutes: setup, the fog map, city coverage, the timeline, trips, settings and help.'
 date: '2026-12-01'
 category: 'Walkthrough'

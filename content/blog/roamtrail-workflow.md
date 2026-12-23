@@ -1,11 +1,11 @@
 ---
-title: 'RoamTrail in four steps'
+title: 'How RoamTrail works in 4 steps'
 description: 'How RoamTrail works from start to finish: set up once, tap Start tracking, travel as usual, then look back on your map and timeline.'
 date: '2026-12-02'
 order: 2
 tags: ['how it works', 'workflow', 'Android']
 cover: /assets/images/blog/roamtrail-workflow-cover.jpg
-coverAlt: 'RoamTrail Home screen beside the title RoamTrail in four steps.'
+coverAlt: 'RoamTrail map with cleared paths and location access screen, beside the title How RoamTrail works in 4 steps.'
 docs: /docs/getting-started/
 ---
 
@@ -13,7 +13,7 @@ docs: /docs/getting-started/
 
 ## Step 1: How do I set it up?
 
-Setup is four short screens, shown once. You pick your language, choose new or restore a backup, add a vehicle or skip it, and allow location. You confirm you are 18 or older and accept the terms when you tap **Get started**. The full walk-through is in [Getting started with RoamTrail](/blog/getting-started-with-roamtrail/).
+Setup is four short screens, shown once. You pick your language, choose new or restore a backup, add a vehicle or skip it, and allow location. You confirm you are 18 or older and accept the terms when you tap **Get started**. The full walk-through is in [How to set up RoamTrail](/blog/getting-started-with-roamtrail/).
 
 ## Step 2: How do I start tracking?
 
@@ -60,7 +60,7 @@ _One day in the Timeline. Sample data._
   <source src="/assets/video/roamtrail-workflow.mp4" type="video/mp4">
 </video>
 
-_RoamTrail in four steps. About 35 seconds, with music._
+_How RoamTrail works in 4 steps. About 35 seconds, with music._
 
 Open the [video page](/videos/roamtrail-workflow/) for chapters, captions, a transcript and credits.
 

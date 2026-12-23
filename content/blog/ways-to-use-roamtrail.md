@@ -1,11 +1,11 @@
 ---
-title: 'Ways to use RoamTrail'
+title: '4 ways to use RoamTrail'
 description: 'Explore your city one road at a time, check a street, look back on a trip and watch fuel costs: practical ways to use RoamTrail.'
 date: '2026-12-02'
 order: 16
 tags: ['use cases', 'explore your city', 'travel map']
 cover: /assets/images/blog/ways-to-use-roamtrail-cover.jpg
-coverAlt: 'RoamTrail map with roads coloured by how often they were driven, beside the title Ways to use RoamTrail.'
+coverAlt: 'RoamTrail map with often used roads darker and city page, beside the title 4 ways to use RoamTrail.'
 docs: /docs/map/
 ---
 

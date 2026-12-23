@@ -1,11 +1,11 @@
 ---
-title: 'How to keep RoamTrail recording with the screen locked'
+title: 'Keep recording with the screen locked'
 description: 'Allow location all the time and turn off battery limits for RoamTrail, with extra switches for Samsung, Xiaomi, OnePlus, Oppo and Vivo phones.'
 date: '2026-12-02'
 order: 5
 tags: ['battery', 'permissions', 'background recording']
 cover: /assets/images/blog/keep-roamtrail-recording-cover.jpg
-coverAlt: 'RoamTrail tracking settings, beside the title Keep RoamTrail recording.'
+coverAlt: 'RoamTrail tracking settings and Home screen, beside the title Keep recording with the screen locked.'
 docs: /docs/permissions-and-battery/
 ---
 
@@ -15,7 +15,7 @@ docs: /docs/permissions-and-battery/
   <source src="/assets/video/how-it-works.mp4" type="video/mp4">
 </video>
 
-_How recording works. About 40 seconds, with music._
+_How trip recording works. About 40 seconds, with music._
 
 Open the [video page](/videos/how-it-works/) for chapters, captions, a transcript and credits.
 
@@ -78,4 +78,4 @@ Change it in the phone's app settings, as in the steps above.
 
 ## Next steps
 
-Read [How RoamTrail works in four steps](/blog/roamtrail-workflow/) and the full [permissions guide](/docs/permissions-and-battery/). Which phone brand do you use?
+Read [How RoamTrail works in 4 steps](/blog/roamtrail-workflow/) and the full [permissions guide](/docs/permissions-and-battery/). Which phone brand do you use?

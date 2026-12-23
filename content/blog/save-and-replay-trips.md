@@ -1,11 +1,11 @@
 ---
-title: 'Save a trip and replay it in RoamTrail'
+title: 'How to save and replay a trip'
 description: 'Save a holiday as a trip, start it before you leave or create it later from past dates, then replay the route on the map.'
 date: '2026-12-02'
 order: 8
 tags: ['trips', 'replay', 'timeline']
 cover: /assets/images/blog/save-and-replay-trips-cover.jpg
-coverAlt: 'RoamTrail full screen replay of a route, beside the title Save a trip and replay it.'
+coverAlt: 'RoamTrail full screen trip replay and saved trips list, beside the title How to save and replay a trip.'
 docs: /docs/saved-trips-and-replay/
 ---
 

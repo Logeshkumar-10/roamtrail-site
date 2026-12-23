@@ -33,4 +33,4 @@ The screens show sample data.
 
 Read more: [Saved trips and replay](/docs/saved-trips-and-replay/).
 
-Related post: [Save a trip and replay it in RoamTrail](/blog/save-and-replay-trips/).
+Related post: [How to save and replay a trip](/blog/save-and-replay-trips/).

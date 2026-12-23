@@ -1,11 +1,11 @@
 ---
-title: 'RoamTrail fuel log: mileage and cost per kilometre'
+title: 'Fuel log: mileage and cost'
 description: 'Log each fill, scan a receipt on your phone, and see fuel consumption and cost per kilometre for each vehicle in RoamTrail.'
 date: '2026-12-02'
 order: 10
 tags: ['fuel log', 'mileage', 'receipt scan']
 cover: /assets/images/blog/roamtrail-fuel-log-cover.jpg
-coverAlt: 'RoamTrail form for logging a fuel fill, beside the title RoamTrail fuel log.'
+coverAlt: 'RoamTrail fuel log totals and the form for a new fill, beside the title Fuel log: mileage and cost.'
 docs: /docs/fuel-log/
 ---
 

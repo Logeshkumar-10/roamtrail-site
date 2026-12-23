@@ -1,5 +1,5 @@
 ---
-title: 'How Much Of Your City Have You Covered'
+title: 'City Coverage: See How Much You Have Travelled'
 description: 'How much of your city have you covered? See it as a share of its roads and railway lines.'
 date: '2026-12-01'
 category: 'Features'
@@ -11,7 +11,7 @@ thumbnail: /assets/video/short-city-coverage.jpg
 captions: /assets/video/short-city-coverage.srt
 transcript: /assets/video/short-city-coverage.txt
 chapters:
-  - { at: 0, title: 'How Much Of Your City Have You Covered' }
+  - { at: 0, title: 'City Coverage: See How Much You Have Travelled' }
   - { at: 27, title: 'Get The App' }
 takeaways:
   - 'Only roads inside the boundary count.'
@@ -32,4 +32,4 @@ The screens show sample data.
 
 Read more: [Coverage](/docs/coverage/).
 
-Related post: [How RoamTrail city coverage works](/blog/how-city-coverage-works/).
+Related post: [How city coverage works](/blog/how-city-coverage-works/).
