@@ -5,7 +5,8 @@ import Next from '../components/Next.astro';
 import { legal } from '../lib/legal';
 import { site } from '../data/site';
 
-const html = await legal('DELETE-DATA');
+// Long web addresses may wrap after a slash, not in the middle of a word.
+const html = (await legal('DELETE-DATA')).replace(/>([^<>\s]+\/[^<>\s]+)<\/a>/g, (_, text) => `>${text.replaceAll('/', '/<wbr>')}</a>`);
 ---
 
 <Base title="How to delete your data | RoamTrail" description="How to delete your RoamTrail data from your phone and from your own OneDrive or Google Drive. RoamTrail has no server." crumbs={[['/delete-data/', 'How to delete your data']]}>

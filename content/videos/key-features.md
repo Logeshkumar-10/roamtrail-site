@@ -1,5 +1,5 @@
 ---
-title: 'RoamTrail Key Features'
+title: 'RoamTrail key features'
 description: 'City coverage, vehicles, fuel mileage, most used roads and journey fixes in under a minute.'
 date: '2026-12-01'
 category: 'Features'
@@ -12,10 +12,10 @@ captions: /assets/video/key-features.srt
 transcript: /assets/video/key-features.txt
 chapters:
   - { at: 0, title: 'Intro' }
-  - { at: 3, title: 'Key Features' }
-  - { at: 35, title: 'Map Options' }
-  - { at: 44, title: 'Timeline And Saved Trips' }
-  - { at: 52, title: 'Get The App' }
+  - { at: 3, title: 'Key features' }
+  - { at: 35, title: 'Map options' }
+  - { at: 44, title: 'Timeline and saved trips' }
+  - { at: 52, title: 'Get the app' }
 takeaways:
   - 'Coverage depends on how complete OpenStreetMap is.'
   - 'A wrong journey type can be corrected.'

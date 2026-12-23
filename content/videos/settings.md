@@ -1,5 +1,5 @@
 ---
-title: 'RoamTrail Settings Tour'
+title: 'RoamTrail settings tour'
 description: 'A tour of every Settings group: vehicles, zones, display, backup and your data.'
 date: '2026-12-01'
 category: 'Walkthrough'
@@ -13,7 +13,7 @@ transcript: /assets/video/settings.txt
 chapters:
   - { at: 0, title: 'Intro' }
   - { at: 3, title: 'Settings' }
-  - { at: 50, title: 'Get The App' }
+  - { at: 50, title: 'Get the app' }
 takeaways:
   - 'A home zone shows no heat. A never record zone saves nothing.'
   - 'Choose light or dark, English, Tamil or Hindi, and kilometres or miles.'

@@ -1,5 +1,5 @@
 ---
-title: 'City Coverage: See How Much You Have Travelled'
+title: 'City coverage: see how much you have travelled'
 description: 'How much of your city have you covered? See it as a share of its roads and railway lines.'
 date: '2026-12-01'
 category: 'Features'
@@ -11,8 +11,8 @@ thumbnail: /assets/video/short-city-coverage.jpg
 captions: /assets/video/short-city-coverage.srt
 transcript: /assets/video/short-city-coverage.txt
 chapters:
-  - { at: 0, title: 'City Coverage: See How Much You Have Travelled' }
-  - { at: 27, title: 'Get The App' }
+  - { at: 0, title: 'City coverage: see how much you have travelled' }
+  - { at: 27, title: 'Get the app' }
 takeaways:
   - 'Only roads inside the boundary count.'
   - 'Each road counts once, however often you pass it.'

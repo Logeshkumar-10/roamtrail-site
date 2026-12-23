@@ -15,7 +15,7 @@ export async function getStaticPaths() {
     items: [...part.matchAll(/^- \[([^\]]+)\]\(([^)]+)\)/gm)].map(([, label, href]) => {
       const id = href.match(/^\/docs\/([a-z-]+)\/$/)?.[1];
       const d = docs.find((x) => x.id === id);
-      return { id, href, title: d?.data.title ?? label, about: d?.data.description };
+      return { id, href, title: d?.data.title ?? label, about: d?.data.description ?? (href === '/delete-data/' ? 'How to delete your data from your phone and from your own drive.' : undefined) };
     }),
   }));
   // Reading order is the order of the guides in those sections.

@@ -1,5 +1,5 @@
 ---
-title: 'How To Set Up RoamTrail'
+title: 'How to set up RoamTrail'
 description: 'Four setup screens, then you are ready to record. What each one asks, and why.'
 date: '2026-12-01'
 category: 'Getting started'
@@ -12,8 +12,8 @@ captions: /assets/video/getting-started.srt
 transcript: /assets/video/getting-started.txt
 chapters:
   - { at: 0, title: 'Intro' }
-  - { at: 3, title: 'Getting Started' }
-  - { at: 42, title: 'Get The App' }
+  - { at: 3, title: 'Getting started' }
+  - { at: 42, title: 'Get the app' }
 takeaways:
   - 'Setup is four screens, shown once.'
   - 'Location must be set to Allow all the time, so it can record with the screen locked.'

@@ -1,5 +1,5 @@
 ---
-title: 'Timeline And Saved Trips'
+title: 'Timeline and saved trips'
 description: 'Zoom from all time to one day, save a holiday as a trip, then replay the route.'
 date: '2026-12-01'
 category: 'Features'
@@ -12,8 +12,8 @@ captions: /assets/video/saved-trips.srt
 transcript: /assets/video/saved-trips.txt
 chapters:
   - { at: 0, title: 'Intro' }
-  - { at: 3, title: 'Timeline And Saved Trips' }
-  - { at: 34, title: 'Get The App' }
+  - { at: 3, title: 'Timeline and saved trips' }
+  - { at: 34, title: 'Get the app' }
 takeaways:
   - 'See all time, a year, a month or a day.'
   - 'Start a trip before you leave, or create it later from past dates.'

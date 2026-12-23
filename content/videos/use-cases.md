@@ -1,5 +1,5 @@
 ---
-title: 'Ways To Use RoamTrail'
+title: 'Ways to use RoamTrail'
 description: 'Explore your city, check a street, look back on a trip and watch fuel costs.'
 date: '2026-12-01'
 category: 'Overview'
@@ -12,8 +12,8 @@ captions: /assets/video/use-cases.srt
 transcript: /assets/video/use-cases.txt
 chapters:
   - { at: 0, title: 'Intro' }
-  - { at: 3, title: 'Use Cases' }
-  - { at: 31, title: 'Get The App' }
+  - { at: 3, title: 'Use cases' }
+  - { at: 31, title: 'Get the app' }
 takeaways:
   - 'Explore your city one new road at a time.'
   - 'See at a glance whether you have been down a street.'

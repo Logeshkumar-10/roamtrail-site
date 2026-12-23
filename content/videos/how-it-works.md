@@ -1,5 +1,5 @@
 ---
-title: 'How Trip Recording Works'
+title: 'How trip recording works'
 description: 'What runs while you travel: a small notification, recording with the screen locked, and you on the map.'
 date: '2026-12-01'
 category: 'Overview'
@@ -12,8 +12,8 @@ captions: /assets/video/how-it-works.srt
 transcript: /assets/video/how-it-works.txt
 chapters:
   - { at: 0, title: 'Intro' }
-  - { at: 3, title: 'How It Works' }
-  - { at: 35, title: 'Get The App' }
+  - { at: 3, title: 'How it works' }
+  - { at: 35, title: 'Get the app' }
 takeaways:
   - 'A small notification shows while it records.'
   - 'It records with the screen locked. Looking at the map records nothing.'

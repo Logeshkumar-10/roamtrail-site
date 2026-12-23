@@ -1,5 +1,5 @@
 ---
-title: 'RoamTrail Full App Walkthrough'
+title: 'RoamTrail full app walkthrough'
 description: 'The whole app in five minutes: setup, the fog map, city coverage, the timeline, trips, settings and help.'
 date: '2026-12-01'
 category: 'Walkthrough'
@@ -12,18 +12,18 @@ captions: /assets/video/roamtrail-full-walkthrough.srt
 transcript: /assets/video/roamtrail-full-walkthrough.txt
 chapters:
   - { at: 0, title: 'Intro' }
-  - { at: 7, title: 'What Is RoamTrail' }
+  - { at: 7, title: 'What is RoamTrail' }
   - { at: 27, title: 'Workflow' }
-  - { at: 52, title: 'Getting Started' }
-  - { at: 82, title: 'How It Works' }
-  - { at: 111, title: 'Map Options' }
-  - { at: 138, title: 'Key Features' }
-  - { at: 170, title: 'Timeline And Saved Trips' }
+  - { at: 52, title: 'Getting started' }
+  - { at: 82, title: 'How it works' }
+  - { at: 111, title: 'Map options' }
+  - { at: 138, title: 'Key features' }
+  - { at: 170, title: 'Timeline and saved trips' }
   - { at: 209, title: 'Settings' }
-  - { at: 250, title: 'Use Cases' }
-  - { at: 273, title: 'Support And Documentation' }
-  - { at: 290, title: 'Documentation And Download' }
-  - { at: 298, title: 'Get The App' }
+  - { at: 250, title: 'Use cases' }
+  - { at: 273, title: 'Support and documentation' }
+  - { at: 290, title: 'Documentation and download' }
+  - { at: 298, title: 'Get the app' }
 takeaways:
   - 'The fog clears along the path you travel.'
   - 'Nothing is recorded before you tap Start tracking.'

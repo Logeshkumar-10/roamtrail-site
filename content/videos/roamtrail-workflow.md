@@ -1,5 +1,5 @@
 ---
-title: 'How RoamTrail Works In 4 Steps'
+title: 'How RoamTrail works in 4 steps'
 description: 'Four steps, in order: set up once, tap Start tracking, travel, and look back on your map.'
 date: '2026-12-01'
 category: 'Overview'
@@ -13,7 +13,7 @@ transcript: /assets/video/roamtrail-workflow.txt
 chapters:
   - { at: 0, title: 'Intro' }
   - { at: 3, title: 'Workflow' }
-  - { at: 31, title: 'Get The App' }
+  - { at: 31, title: 'Get the app' }
 takeaways:
   - 'Nothing is recorded until you tap Start tracking.'
   - 'It keeps recording with the screen locked.'

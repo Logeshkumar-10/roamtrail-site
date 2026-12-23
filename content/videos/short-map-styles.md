@@ -1,5 +1,5 @@
 ---
-title: 'Map Styles: Choose From 11 Map Colours'
+title: 'Map styles: choose from 11 map colours'
 description: 'Eleven map styles and three ways to turn the map in RoamTrail, the free Android travel tracker.'
 date: '2026-12-01'
 category: 'Features'
@@ -11,8 +11,8 @@ thumbnail: /assets/video/short-map-styles.jpg
 captions: /assets/video/short-map-styles.srt
 transcript: /assets/video/short-map-styles.txt
 chapters:
-  - { at: 0, title: 'Map Styles: Choose From 11 Map Colours' }
-  - { at: 27, title: 'Get The App' }
+  - { at: 0, title: 'Map styles: choose from 11 map colours' }
+  - { at: 27, title: 'Get the app' }
 takeaways:
   - 'There are 11 styles, including your own colours.'
   - 'Turn it North-up, Heading-up or Free.'
