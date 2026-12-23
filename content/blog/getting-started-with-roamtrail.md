@@ -5,7 +5,7 @@ date: '2026-12-02'
 order: 4
 tags: ['getting started', 'setup', 'Android']
 cover: /assets/images/blog/getting-started-with-roamtrail-cover.jpg
-coverAlt: 'RoamTrail welcome and vehicle setup screens, beside the title How to set up RoamTrail.'
+coverAlt: 'RoamTrail welcome screen, beside the title How to set up RoamTrail.'
 docs: /docs/getting-started/
 ---
 

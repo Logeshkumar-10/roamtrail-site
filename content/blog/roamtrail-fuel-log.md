@@ -5,7 +5,7 @@ date: '2026-12-02'
 order: 10
 tags: ['fuel log', 'mileage', 'receipt scan']
 cover: /assets/images/blog/roamtrail-fuel-log-cover.jpg
-coverAlt: 'RoamTrail fuel log totals and the form for a new fill, beside the title Fuel log: mileage and cost.'
+coverAlt: 'RoamTrail fuel log totals, beside the title Fuel log: mileage and cost.'
 docs: /docs/fuel-log/
 ---
 

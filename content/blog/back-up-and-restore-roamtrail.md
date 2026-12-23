@@ -5,7 +5,7 @@ date: '2026-12-02'
 order: 13
 tags: ['backup', 'restore', 'OneDrive']
 cover: /assets/images/blog/back-up-and-restore-roamtrail-cover.jpg
-coverAlt: 'RoamTrail backup page with sign in choices and the restore choice, beside the title How to back up and restore.'
+coverAlt: 'RoamTrail backup page with sign in choices, beside the title How to back up and restore.'
 docs: /docs/backup-and-restore/
 ---
 

@@ -9,23 +9,23 @@ All files are RoamTrail's own, all rights reserved. Fonts: Inter and Plus Jakart
 | --- | --- | --- | --- | --- |
 | /assets/icons/favicon-96.png | /, /404.html, /about/, /beta/, /blog/, /blog/back-up-and-restore-roamtrail/ and 81 more |  | RoamTrail logo | 6 |
 | /assets/icons/roamtrail-logo.svg | /, /404.html, /about/, /beta/, /blog/, /blog/back-up-and-restore-roamtrail/ and 81 more |  | RoamTrail logo | 2 |
-| /assets/images/blog/back-up-and-restore-roamtrail-cover.jpg | /blog/, /blog/back-up-and-restore-roamtrail/ | RoamTrail backup page with sign in choices and the restore choice, beside the title How to back up and restore. | Blog cover made from a sample data screenshot | 81 |
-| /assets/images/blog/correct-a-journey-in-roamtrail-cover.jpg | /blog/, /blog/correct-a-journey-in-roamtrail/ | RoamTrail journey edit choices and a day in the Timeline, beside the title How to correct a journey. | Blog cover made from a sample data screenshot | 90 |
-| /assets/images/blog/getting-started-with-roamtrail-cover.jpg | /blog/, /blog/getting-started-with-roamtrail/ | RoamTrail welcome and vehicle setup screens, beside the title How to set up RoamTrail. | Blog cover made from a sample data screenshot | 89 |
-| /assets/images/blog/how-city-coverage-works-cover.jpg | /blog/, /blog/how-city-coverage-works/ | RoamTrail city page with a coverage ring and Home screen, beside the title How city coverage works. | Blog cover made from a sample data screenshot | 99 |
-| /assets/images/blog/how-to-contact-roamtrail-cover.jpg | /blog/, /blog/how-to-contact-roamtrail/ | RoamTrail Home screen and Settings list, beside the title How to contact RoamTrail. | Blog cover made from a sample data screenshot | 90 |
-| /assets/images/blog/install-roamtrail-on-android-cover.jpg | /blog/, /blog/install-roamtrail-on-android/ | RoamTrail welcome screen and first start choices, beside the title How to install RoamTrail on Android. | Blog cover made from a sample data screenshot | 86 |
-| /assets/images/blog/keep-roamtrail-recording-cover.jpg | /blog/, /blog/keep-roamtrail-recording/ | RoamTrail tracking settings and Home screen, beside the title Keep recording with the screen locked. | Blog cover made from a sample data screenshot | 101 |
-| /assets/images/blog/roamtrail-fuel-log-cover.jpg | /blog/, /blog/roamtrail-fuel-log/ | RoamTrail fuel log totals and the form for a new fill, beside the title Fuel log: mileage and cost. | Blog cover made from a sample data screenshot | 92 |
-| /assets/images/blog/roamtrail-key-features-cover.jpg | /blog/, /blog/roamtrail-key-features/ | RoamTrail city page with a coverage ring and trip replay, beside the title RoamTrail key features. | Blog cover made from a sample data screenshot | 100 |
-| /assets/images/blog/roamtrail-map-options-cover.jpg | /blog/, /blog/roamtrail-map-options/ | RoamTrail map in the Neon Coast style and map settings, beside the title Map styles and options. | Blog cover made from a sample data screenshot | 109 |
-| /assets/images/blog/roamtrail-privacy-and-your-data-cover.jpg | /blog/, /blog/roamtrail-privacy-and-your-data/ | RoamTrail storage and backup settings, beside the title Where your travel history is kept. | Blog cover made from a sample data screenshot | 97 |
-| /assets/images/blog/roamtrail-settings-cover.jpg | /blog/, /blog/roamtrail-settings/ | RoamTrail Settings list and display settings, beside the title RoamTrail settings explained. | Blog cover made from a sample data screenshot | 89 |
-| /assets/images/blog/roamtrail-without-a-car-cover.jpg | /blog/, /blog/roamtrail-without-a-car/ | RoamTrail list of ways to travel and a day in the Timeline, beside the title Using RoamTrail without a car. | Blog cover made from a sample data screenshot | 96 |
-| /assets/images/blog/roamtrail-workflow-cover.jpg | /blog/, /blog/roamtrail-workflow/ | RoamTrail map with cleared paths and location access screen, beside the title How RoamTrail works in 4 steps. | Blog cover made from a sample data screenshot | 105 |
-| /assets/images/blog/save-and-replay-trips-cover.jpg | /blog/, /blog/save-and-replay-trips/ | RoamTrail full screen trip replay and saved trips list, beside the title How to save and replay a trip. | Blog cover made from a sample data screenshot | 97 |
-| /assets/images/blog/ways-to-use-roamtrail-cover.jpg | /blog/, /blog/ways-to-use-roamtrail/ | RoamTrail map with often used roads darker and city page, beside the title 4 ways to use RoamTrail. | Blog cover made from a sample data screenshot | 101 |
-| /assets/images/blog/what-is-roamtrail-cover.jpg | /blog/, /blog/what-is-roamtrail/ | RoamTrail map with cleared paths and Home screen, beside the title What is RoamTrail. | Blog cover made from a sample data screenshot | 102 |
+| /assets/images/blog/back-up-and-restore-roamtrail-cover.jpg | /blog/, /blog/back-up-and-restore-roamtrail/ | RoamTrail backup page with sign in choices, beside the title How to back up and restore. | Blog cover made from a sample data screenshot | 73 |
+| /assets/images/blog/correct-a-journey-in-roamtrail-cover.jpg | /blog/, /blog/correct-a-journey-in-roamtrail/ | RoamTrail journey edit choices, beside the title How to correct a journey. | Blog cover made from a sample data screenshot | 69 |
+| /assets/images/blog/getting-started-with-roamtrail-cover.jpg | /blog/, /blog/getting-started-with-roamtrail/ | RoamTrail welcome screen, beside the title How to set up RoamTrail. | Blog cover made from a sample data screenshot | 68 |
+| /assets/images/blog/how-city-coverage-works-cover.jpg | /blog/, /blog/how-city-coverage-works/ | RoamTrail city page with a coverage ring, beside the title How city coverage works. | Blog cover made from a sample data screenshot | 80 |
+| /assets/images/blog/how-to-contact-roamtrail-cover.jpg | /blog/, /blog/how-to-contact-roamtrail/ | RoamTrail Home screen, beside the title How to contact RoamTrail. | Blog cover made from a sample data screenshot | 68 |
+| /assets/images/blog/install-roamtrail-on-android-cover.jpg | /blog/, /blog/install-roamtrail-on-android/ | RoamTrail first start choices, new or restore, beside the title How to install RoamTrail on Android. | Blog cover made from a sample data screenshot | 63 |
+| /assets/images/blog/keep-roamtrail-recording-cover.jpg | /blog/, /blog/keep-roamtrail-recording/ | RoamTrail tracking settings with the battery buttons, beside the title Keep recording with the screen locked. | Blog cover made from a sample data screenshot | 86 |
+| /assets/images/blog/roamtrail-fuel-log-cover.jpg | /blog/, /blog/roamtrail-fuel-log/ | RoamTrail fuel log totals, beside the title Fuel log: mileage and cost. | Blog cover made from a sample data screenshot | 71 |
+| /assets/images/blog/roamtrail-key-features-cover.jpg | /blog/, /blog/roamtrail-key-features/ | RoamTrail city page with a coverage ring, beside the title RoamTrail key features. | Blog cover made from a sample data screenshot | 76 |
+| /assets/images/blog/roamtrail-map-options-cover.jpg | /blog/, /blog/roamtrail-map-options/ | RoamTrail map in the Neon Coast style, beside the title Map styles and options. | Blog cover made from a sample data screenshot | 90 |
+| /assets/images/blog/roamtrail-privacy-and-your-data-cover.jpg | /blog/, /blog/roamtrail-privacy-and-your-data/ | RoamTrail storage settings, beside the title Where your travel history is kept. | Blog cover made from a sample data screenshot | 84 |
+| /assets/images/blog/roamtrail-settings-cover.jpg | /blog/, /blog/roamtrail-settings/ | RoamTrail Settings list, beside the title RoamTrail settings explained. | Blog cover made from a sample data screenshot | 74 |
+| /assets/images/blog/roamtrail-without-a-car-cover.jpg | /blog/, /blog/roamtrail-without-a-car/ | RoamTrail list of ways to travel, beside the title Using RoamTrail without a car. | Blog cover made from a sample data screenshot | 73 |
+| /assets/images/blog/roamtrail-workflow-cover.jpg | /blog/, /blog/roamtrail-workflow/ | RoamTrail location access screen with its three steps, beside the title How RoamTrail works in 4 steps. | Blog cover made from a sample data screenshot | 82 |
+| /assets/images/blog/save-and-replay-trips-cover.jpg | /blog/, /blog/save-and-replay-trips/ | RoamTrail full screen trip replay, beside the title How to save and replay a trip. | Blog cover made from a sample data screenshot | 76 |
+| /assets/images/blog/ways-to-use-roamtrail-cover.jpg | /blog/, /blog/ways-to-use-roamtrail/ | RoamTrail map with often used roads darker, beside the title 4 ways to use RoamTrail. | Blog cover made from a sample data screenshot | 76 |
+| /assets/images/blog/what-is-roamtrail-cover.jpg | /blog/, /blog/what-is-roamtrail/ | RoamTrail map with cleared paths, beside the title What is RoamTrail. | Blog cover made from a sample data screenshot | 80 |
 | /assets/images/docs/about-dark.webp | /docs/about/ | Map and data credits with open-source licences. | Guide picture with sample data | 45 |
 | /assets/images/docs/about-light.webp | /docs/about/ | Map and data credits with open-source licences. | Guide picture with sample data | 52 |
 | /assets/images/docs/backup-dark.webp | /blog/back-up-and-restore-roamtrail/, /docs/backup-and-restore/ | Backup page with sign in choices. | Guide picture with sample data | 24 |
@@ -125,7 +125,7 @@ All files are RoamTrail's own, all rights reserved. Fonts: Inter and Plus Jakart
 | /assets/images/screens/vehicle-stats-dark.webp | not used |  | App screenshot with sample data | 29 |
 | /assets/images/screens/vehicle-stats-light.webp | not used |  | App screenshot with sample data | 36 |
 | /assets/images/social/roamtrail-home.jpg | /, /404.html, /about/, /beta/, /blog/, /contact/ and 43 more |  | Link preview made from a sample data screenshot | 55 |
-| /assets/video/app-resources.jpg | /blog/install-roamtrail-on-android/, /videos/, /videos/app-resources/ |  | RoamTrail animation with sample data, music-free web version | 112 |
+| /assets/video/app-resources.jpg | /blog/install-roamtrail-on-android/, /videos/, /videos/app-resources/ |  | RoamTrail animation with sample data, music-free web version | 72 |
 | /assets/video/app-resources.mp4 | /blog/install-roamtrail-on-android/, /videos/app-resources/ |  | RoamTrail animation with sample data, music-free web version | 762 |
 | /assets/video/app-resources.srt | /videos/app-resources/ |  | RoamTrail animation with sample data, music-free web version | 1 |
 | /assets/video/app-resources.txt | /videos/app-resources/ |  | RoamTrail animation with sample data, music-free web version | 1 |
@@ -139,99 +139,99 @@ All files are RoamTrail's own, all rights reserved. Fonts: Inter and Plus Jakart
 | /assets/video/frequent-poster.webp | /blog/roamtrail-map-options/ |  | RoamTrail animation with sample data, music-free web version | 27 |
 | /assets/video/frequent-web.mp4 | /blog/roamtrail-map-options/ |  | RoamTrail animation with sample data, music-free web version | 150 |
 | /assets/video/frequent-web.webm | /blog/roamtrail-map-options/ |  | RoamTrail animation with sample data, music-free web version | 156 |
-| /assets/video/getting-started.jpg | /blog/getting-started-with-roamtrail/, /videos/, /videos/getting-started/ |  | RoamTrail animation with sample data, music-free web version | 104 |
+| /assets/video/getting-started.jpg | /blog/getting-started-with-roamtrail/, /videos/, /videos/getting-started/ |  | RoamTrail animation with sample data, music-free web version | 78 |
 | /assets/video/getting-started.mp4 | /blog/getting-started-with-roamtrail/, /videos/getting-started/ |  | RoamTrail animation with sample data, music-free web version | 2849 |
 | /assets/video/getting-started.srt | /videos/getting-started/ |  | RoamTrail animation with sample data, music-free web version | 1 |
 | /assets/video/getting-started.txt | /videos/getting-started/ |  | RoamTrail animation with sample data, music-free web version | 1 |
 | /assets/video/getting-started.vtt | /videos/getting-started/ |  | RoamTrail animation with sample data, music-free web version | 1 |
-| /assets/video/how-it-works.jpg | /blog/keep-roamtrail-recording/, /videos/, /videos/how-it-works/ |  | RoamTrail animation with sample data, music-free web version | 114 |
+| /assets/video/how-it-works.jpg | /blog/keep-roamtrail-recording/, /videos/, /videos/how-it-works/ |  | RoamTrail animation with sample data, music-free web version | 97 |
 | /assets/video/how-it-works.mp4 | /blog/keep-roamtrail-recording/, /videos/how-it-works/ |  | RoamTrail animation with sample data, music-free web version | 2943 |
 | /assets/video/how-it-works.srt | /videos/how-it-works/ |  | RoamTrail animation with sample data, music-free web version | 1 |
 | /assets/video/how-it-works.txt | /videos/how-it-works/ |  | RoamTrail animation with sample data, music-free web version | 1 |
 | /assets/video/how-it-works.vtt | /videos/how-it-works/ |  | RoamTrail animation with sample data, music-free web version | 1 |
-| /assets/video/key-features.jpg | /blog/roamtrail-key-features/, /videos/, /videos/key-features/ |  | RoamTrail animation with sample data, music-free web version | 122 |
+| /assets/video/key-features.jpg | /blog/roamtrail-key-features/, /videos/, /videos/key-features/ |  | RoamTrail animation with sample data, music-free web version | 95 |
 | /assets/video/key-features.mp4 | /blog/roamtrail-key-features/, /videos/key-features/ |  | RoamTrail animation with sample data, music-free web version | 4252 |
 | /assets/video/key-features.srt | /videos/key-features/ |  | RoamTrail animation with sample data, music-free web version | 1 |
 | /assets/video/key-features.txt | /videos/key-features/ |  | RoamTrail animation with sample data, music-free web version | 1 |
 | /assets/video/key-features.vtt | /videos/key-features/ |  | RoamTrail animation with sample data, music-free web version | 1 |
-| /assets/video/map-options.jpg | /blog/roamtrail-map-options/, /videos/, /videos/map-options/ |  | RoamTrail animation with sample data, music-free web version | 134 |
+| /assets/video/map-options.jpg | /blog/roamtrail-map-options/, /videos/, /videos/map-options/ |  | RoamTrail animation with sample data, music-free web version | 112 |
 | /assets/video/map-options.mp4 | /blog/roamtrail-map-options/, /videos/map-options/ |  | RoamTrail animation with sample data, music-free web version | 2862 |
 | /assets/video/map-options.srt | /videos/map-options/ |  | RoamTrail animation with sample data, music-free web version | 1 |
 | /assets/video/map-options.txt | /videos/map-options/ |  | RoamTrail animation with sample data, music-free web version | 1 |
 | /assets/video/map-options.vtt | /videos/map-options/ |  | RoamTrail animation with sample data, music-free web version | 1 |
-| /assets/video/promo.jpg | / |  | RoamTrail animation with sample data, music-free web version | 127 |
+| /assets/video/promo.jpg | / |  | RoamTrail animation with sample data, music-free web version | 102 |
 | /assets/video/promo.mp4 | / |  | RoamTrail animation with sample data, music-free web version | 3508 |
-| /assets/video/roamtrail-full-walkthrough.jpg | /videos/, /videos/roamtrail-full-walkthrough/ |  | RoamTrail animation with sample data, music-free web version | 131 |
+| /assets/video/roamtrail-full-walkthrough.jpg | /videos/, /videos/roamtrail-full-walkthrough/ |  | RoamTrail animation with sample data, music-free web version | 88 |
 | /assets/video/roamtrail-full-walkthrough.mp4 | /videos/roamtrail-full-walkthrough/ |  | RoamTrail animation with sample data, music-free web version | 20504 |
 | /assets/video/roamtrail-full-walkthrough.srt | /videos/roamtrail-full-walkthrough/ |  | RoamTrail animation with sample data, music-free web version | 7 |
 | /assets/video/roamtrail-full-walkthrough.txt | /videos/roamtrail-full-walkthrough/ |  | RoamTrail animation with sample data, music-free web version | 4 |
 | /assets/video/roamtrail-full-walkthrough.vtt | /videos/roamtrail-full-walkthrough/ |  | RoamTrail animation with sample data, music-free web version | 7 |
-| /assets/video/roamtrail-workflow.jpg | /blog/roamtrail-workflow/, /videos/, /videos/roamtrail-workflow/ |  | RoamTrail animation with sample data, music-free web version | 130 |
+| /assets/video/roamtrail-workflow.jpg | /blog/roamtrail-workflow/, /videos/, /videos/roamtrail-workflow/ |  | RoamTrail animation with sample data, music-free web version | 97 |
 | /assets/video/roamtrail-workflow.mp4 | /blog/roamtrail-workflow/, /videos/roamtrail-workflow/ |  | RoamTrail animation with sample data, music-free web version | 2438 |
 | /assets/video/roamtrail-workflow.srt | /videos/roamtrail-workflow/ |  | RoamTrail animation with sample data, music-free web version | 1 |
 | /assets/video/roamtrail-workflow.txt | /videos/roamtrail-workflow/ |  | RoamTrail animation with sample data, music-free web version | 1 |
 | /assets/video/roamtrail-workflow.vtt | /videos/roamtrail-workflow/ |  | RoamTrail animation with sample data, music-free web version | 1 |
-| /assets/video/saved-trips.jpg | /blog/save-and-replay-trips/, /videos/, /videos/saved-trips/ |  | RoamTrail animation with sample data, music-free web version | 120 |
+| /assets/video/saved-trips.jpg | /blog/save-and-replay-trips/, /videos/, /videos/saved-trips/ |  | RoamTrail animation with sample data, music-free web version | 93 |
 | /assets/video/saved-trips.mp4 | /blog/save-and-replay-trips/, /videos/saved-trips/ |  | RoamTrail animation with sample data, music-free web version | 3833 |
 | /assets/video/saved-trips.srt | /videos/saved-trips/ |  | RoamTrail animation with sample data, music-free web version | 1 |
 | /assets/video/saved-trips.txt | /videos/saved-trips/ |  | RoamTrail animation with sample data, music-free web version | 1 |
 | /assets/video/saved-trips.vtt | /videos/saved-trips/ |  | RoamTrail animation with sample data, music-free web version | 1 |
-| /assets/video/settings.jpg | /blog/back-up-and-restore-roamtrail/, /blog/roamtrail-settings/, /videos/, /videos/settings/ |  | RoamTrail animation with sample data, music-free web version | 100 |
+| /assets/video/settings.jpg | /blog/back-up-and-restore-roamtrail/, /blog/roamtrail-settings/, /videos/, /videos/settings/ |  | RoamTrail animation with sample data, music-free web version | 85 |
 | /assets/video/settings.mp4 | /blog/back-up-and-restore-roamtrail/, /blog/roamtrail-settings/, /videos/settings/ |  | RoamTrail animation with sample data, music-free web version | 3331 |
 | /assets/video/settings.srt | /videos/settings/ |  | RoamTrail animation with sample data, music-free web version | 1 |
 | /assets/video/settings.txt | /videos/settings/ |  | RoamTrail animation with sample data, music-free web version | 1 |
 | /assets/video/settings.vtt | /videos/settings/ |  | RoamTrail animation with sample data, music-free web version | 1 |
-| /assets/video/short-city-coverage.jpg | /blog/how-city-coverage-works/, /videos/, /videos/short-city-coverage/ |  | RoamTrail animation with sample data, music-free web version | 190 |
+| /assets/video/short-city-coverage.jpg | /blog/how-city-coverage-works/, /videos/, /videos/short-city-coverage/ |  | RoamTrail animation with sample data, music-free web version | 170 |
 | /assets/video/short-city-coverage.mp4 | /blog/how-city-coverage-works/, /videos/short-city-coverage/ |  | RoamTrail animation with sample data, music-free web version | 3279 |
 | /assets/video/short-city-coverage.srt | /videos/short-city-coverage/ |  | RoamTrail animation with sample data, music-free web version | 1 |
 | /assets/video/short-city-coverage.txt | /videos/short-city-coverage/ |  | RoamTrail animation with sample data, music-free web version | 1 |
 | /assets/video/short-city-coverage.vtt | /videos/short-city-coverage/ |  | RoamTrail animation with sample data, music-free web version | 1 |
-| /assets/video/short-four-steps.jpg | /videos/, /videos/short-four-steps/ |  | RoamTrail animation with sample data, music-free web version | 181 |
+| /assets/video/short-four-steps.jpg | /videos/, /videos/short-four-steps/ |  | RoamTrail animation with sample data, music-free web version | 165 |
 | /assets/video/short-four-steps.mp4 | /videos/short-four-steps/ |  | RoamTrail animation with sample data, music-free web version | 4576 |
 | /assets/video/short-four-steps.srt | /videos/short-four-steps/ |  | RoamTrail animation with sample data, music-free web version | 1 |
 | /assets/video/short-four-steps.txt | /videos/short-four-steps/ |  | RoamTrail animation with sample data, music-free web version | 1 |
 | /assets/video/short-four-steps.vtt | /videos/short-four-steps/ |  | RoamTrail animation with sample data, music-free web version | 1 |
-| /assets/video/short-fuel-log.jpg | /blog/roamtrail-fuel-log/, /videos/, /videos/short-fuel-log/ |  | RoamTrail animation with sample data, music-free web version | 165 |
+| /assets/video/short-fuel-log.jpg | /blog/roamtrail-fuel-log/, /videos/, /videos/short-fuel-log/ |  | RoamTrail animation with sample data, music-free web version | 143 |
 | /assets/video/short-fuel-log.mp4 | /blog/roamtrail-fuel-log/, /videos/short-fuel-log/ |  | RoamTrail animation with sample data, music-free web version | 1943 |
 | /assets/video/short-fuel-log.srt | /videos/short-fuel-log/ |  | RoamTrail animation with sample data, music-free web version | 1 |
 | /assets/video/short-fuel-log.txt | /videos/short-fuel-log/ |  | RoamTrail animation with sample data, music-free web version | 1 |
 | /assets/video/short-fuel-log.vtt | /videos/short-fuel-log/ |  | RoamTrail animation with sample data, music-free web version | 1 |
-| /assets/video/short-key-features.jpg | /videos/, /videos/short-key-features/ |  | RoamTrail animation with sample data, music-free web version | 168 |
+| /assets/video/short-key-features.jpg | /videos/, /videos/short-key-features/ |  | RoamTrail animation with sample data, music-free web version | 147 |
 | /assets/video/short-key-features.mp4 | /videos/short-key-features/ |  | RoamTrail animation with sample data, music-free web version | 6429 |
 | /assets/video/short-key-features.srt | /videos/short-key-features/ |  | RoamTrail animation with sample data, music-free web version | 1 |
 | /assets/video/short-key-features.txt | /videos/short-key-features/ |  | RoamTrail animation with sample data, music-free web version | 1 |
 | /assets/video/short-key-features.vtt | /videos/short-key-features/ |  | RoamTrail animation with sample data, music-free web version | 1 |
-| /assets/video/short-live-map.jpg | /videos/, /videos/short-live-map/ |  | RoamTrail animation with sample data, music-free web version | 211 |
+| /assets/video/short-live-map.jpg | /videos/, /videos/short-live-map/ |  | RoamTrail animation with sample data, music-free web version | 188 |
 | /assets/video/short-live-map.mp4 | /videos/short-live-map/ |  | RoamTrail animation with sample data, music-free web version | 2282 |
 | /assets/video/short-live-map.srt | /videos/short-live-map/ |  | RoamTrail animation with sample data, music-free web version | 1 |
 | /assets/video/short-live-map.txt | /videos/short-live-map/ |  | RoamTrail animation with sample data, music-free web version | 1 |
 | /assets/video/short-live-map.vtt | /videos/short-live-map/ |  | RoamTrail animation with sample data, music-free web version | 1 |
-| /assets/video/short-map-styles.jpg | /videos/, /videos/short-map-styles/ |  | RoamTrail animation with sample data, music-free web version | 243 |
+| /assets/video/short-map-styles.jpg | /videos/, /videos/short-map-styles/ |  | RoamTrail animation with sample data, music-free web version | 209 |
 | /assets/video/short-map-styles.mp4 | /videos/short-map-styles/ |  | RoamTrail animation with sample data, music-free web version | 3016 |
 | /assets/video/short-map-styles.srt | /videos/short-map-styles/ |  | RoamTrail animation with sample data, music-free web version | 1 |
 | /assets/video/short-map-styles.txt | /videos/short-map-styles/ |  | RoamTrail animation with sample data, music-free web version | 1 |
 | /assets/video/short-map-styles.vtt | /videos/short-map-styles/ |  | RoamTrail animation with sample data, music-free web version | 1 |
-| /assets/video/short-most-used-roads.jpg | /videos/, /videos/short-most-used-roads/ |  | RoamTrail animation with sample data, music-free web version | 203 |
+| /assets/video/short-most-used-roads.jpg | /videos/, /videos/short-most-used-roads/ |  | RoamTrail animation with sample data, music-free web version | 176 |
 | /assets/video/short-most-used-roads.mp4 | /videos/short-most-used-roads/ |  | RoamTrail animation with sample data, music-free web version | 2043 |
 | /assets/video/short-most-used-roads.srt | /videos/short-most-used-roads/ |  | RoamTrail animation with sample data, music-free web version | 1 |
 | /assets/video/short-most-used-roads.txt | /videos/short-most-used-roads/ |  | RoamTrail animation with sample data, music-free web version | 1 |
 | /assets/video/short-most-used-roads.vtt | /videos/short-most-used-roads/ |  | RoamTrail animation with sample data, music-free web version | 1 |
-| /assets/video/short-trip-replay.jpg | /videos/, /videos/short-trip-replay/ |  | RoamTrail animation with sample data, music-free web version | 189 |
+| /assets/video/short-trip-replay.jpg | /videos/, /videos/short-trip-replay/ |  | RoamTrail animation with sample data, music-free web version | 161 |
 | /assets/video/short-trip-replay.mp4 | /videos/short-trip-replay/ |  | RoamTrail animation with sample data, music-free web version | 5412 |
 | /assets/video/short-trip-replay.srt | /videos/short-trip-replay/ |  | RoamTrail animation with sample data, music-free web version | 1 |
 | /assets/video/short-trip-replay.txt | /videos/short-trip-replay/ |  | RoamTrail animation with sample data, music-free web version | 1 |
 | /assets/video/short-trip-replay.vtt | /videos/short-trip-replay/ |  | RoamTrail animation with sample data, music-free web version | 1 |
-| /assets/video/short-what-is-roamtrail.jpg | /videos/, /videos/short-what-is-roamtrail/ |  | RoamTrail animation with sample data, music-free web version | 218 |
+| /assets/video/short-what-is-roamtrail.jpg | /videos/, /videos/short-what-is-roamtrail/ |  | RoamTrail animation with sample data, music-free web version | 188 |
 | /assets/video/short-what-is-roamtrail.mp4 | /videos/short-what-is-roamtrail/ |  | RoamTrail animation with sample data, music-free web version | 3194 |
 | /assets/video/short-what-is-roamtrail.srt | /videos/short-what-is-roamtrail/ |  | RoamTrail animation with sample data, music-free web version | 1 |
 | /assets/video/short-what-is-roamtrail.txt | /videos/short-what-is-roamtrail/ |  | RoamTrail animation with sample data, music-free web version | 1 |
 | /assets/video/short-what-is-roamtrail.vtt | /videos/short-what-is-roamtrail/ |  | RoamTrail animation with sample data, music-free web version | 1 |
-| /assets/video/support.jpg | /videos/, /videos/support/ |  | RoamTrail animation with sample data, music-free web version | 104 |
+| /assets/video/support.jpg | /videos/, /videos/support/ |  | RoamTrail animation with sample data, music-free web version | 85 |
 | /assets/video/support.mp4 | /videos/support/ |  | RoamTrail animation with sample data, music-free web version | 1904 |
 | /assets/video/support.srt | /videos/support/ |  | RoamTrail animation with sample data, music-free web version | 1 |
 | /assets/video/support.txt | /videos/support/ |  | RoamTrail animation with sample data, music-free web version | 1 |
 | /assets/video/support.vtt | /videos/support/ |  | RoamTrail animation with sample data, music-free web version | 1 |
-| /assets/video/use-cases.jpg | /blog/ways-to-use-roamtrail/, /videos/, /videos/use-cases/ |  | RoamTrail animation with sample data, music-free web version | 124 |
+| /assets/video/use-cases.jpg | /blog/ways-to-use-roamtrail/, /videos/, /videos/use-cases/ |  | RoamTrail animation with sample data, music-free web version | 96 |
 | /assets/video/use-cases.mp4 | /blog/ways-to-use-roamtrail/, /videos/use-cases/ |  | RoamTrail animation with sample data, music-free web version | 3464 |
 | /assets/video/use-cases.srt | /videos/use-cases/ |  | RoamTrail animation with sample data, music-free web version | 1 |
 | /assets/video/use-cases.txt | /videos/use-cases/ |  | RoamTrail animation with sample data, music-free web version | 1 |
@@ -239,7 +239,7 @@ All files are RoamTrail's own, all rights reserved. Fonts: Inter and Plus Jakart
 | /assets/video/vehicle-poster.webp | /blog/correct-a-journey-in-roamtrail/, /blog/roamtrail-key-features/ |  | RoamTrail animation with sample data, music-free web version | 27 |
 | /assets/video/vehicle-web.mp4 | /blog/correct-a-journey-in-roamtrail/, /blog/roamtrail-key-features/ |  | RoamTrail animation with sample data, music-free web version | 155 |
 | /assets/video/vehicle-web.webm | /blog/correct-a-journey-in-roamtrail/, /blog/roamtrail-key-features/ |  | RoamTrail animation with sample data, music-free web version | 166 |
-| /assets/video/what-is-roamtrail.jpg | /blog/what-is-roamtrail/, /videos/, /videos/what-is-roamtrail/ |  | RoamTrail animation with sample data, music-free web version | 125 |
+| /assets/video/what-is-roamtrail.jpg | /blog/what-is-roamtrail/, /videos/, /videos/what-is-roamtrail/ |  | RoamTrail animation with sample data, music-free web version | 100 |
 | /assets/video/what-is-roamtrail.mp4 | /blog/what-is-roamtrail/, /videos/what-is-roamtrail/ |  | RoamTrail animation with sample data, music-free web version | 2043 |
 | /assets/video/what-is-roamtrail.srt | /videos/what-is-roamtrail/ |  | RoamTrail animation with sample data, music-free web version | 1 |
 | /assets/video/what-is-roamtrail.txt | /videos/what-is-roamtrail/ |  | RoamTrail animation with sample data, music-free web version | 1 |

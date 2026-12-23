@@ -5,7 +5,7 @@ date: '2026-12-02'
 order: 15
 tags: ['walking', 'public transport', 'passenger']
 cover: /assets/images/blog/roamtrail-without-a-car-cover.jpg
-coverAlt: 'RoamTrail list of ways to travel and a day in the Timeline, beside the title Using RoamTrail without a car.'
+coverAlt: 'RoamTrail list of ways to travel, beside the title Using RoamTrail without a car.'
 docs: /docs/journeys-and-vehicles/
 ---
 

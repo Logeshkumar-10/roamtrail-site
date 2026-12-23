@@ -5,7 +5,7 @@ date: '2026-12-02'
 order: 12
 tags: ['privacy', 'your data', 'privacy zones']
 cover: /assets/images/blog/roamtrail-privacy-and-your-data-cover.jpg
-coverAlt: 'RoamTrail storage and backup settings, beside the title Where your travel history is kept.'
+coverAlt: 'RoamTrail storage settings, beside the title Where your travel history is kept.'
 docs: /docs/privacy/
 ---
 

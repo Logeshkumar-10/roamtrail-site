@@ -5,7 +5,7 @@ date: '2026-12-02'
 order: 2
 tags: ['how it works', 'workflow', 'Android']
 cover: /assets/images/blog/roamtrail-workflow-cover.jpg
-coverAlt: 'RoamTrail map with cleared paths and location access screen, beside the title How RoamTrail works in 4 steps.'
+coverAlt: 'RoamTrail location access screen with its three steps, beside the title How RoamTrail works in 4 steps.'
 docs: /docs/getting-started/
 ---
 

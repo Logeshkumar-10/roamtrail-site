@@ -5,7 +5,7 @@ date: '2026-12-02'
 order: 9
 tags: ['journeys', 'vehicles', 'timeline']
 cover: /assets/images/blog/correct-a-journey-in-roamtrail-cover.jpg
-coverAlt: 'RoamTrail journey edit choices and a day in the Timeline, beside the title How to correct a journey.'
+coverAlt: 'RoamTrail journey edit choices, beside the title How to correct a journey.'
 docs: /docs/journeys-and-vehicles/
 ---
 

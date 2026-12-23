@@ -5,7 +5,7 @@ date: '2026-12-04'
 order: 17
 tags: ['contact', 'support', 'documentation']
 cover: /assets/images/blog/how-to-contact-roamtrail-cover.jpg
-coverAlt: 'RoamTrail Home screen and Settings list, beside the title How to contact RoamTrail.'
+coverAlt: 'RoamTrail Home screen, beside the title How to contact RoamTrail.'
 docs: /docs/
 ---
 
