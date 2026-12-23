@@ -1,5 +1,5 @@
 ---
-title: 'What Is RoamTrail? In 30 Seconds'
+title: 'What is RoamTrail? In 30 seconds'
 description: 'RoamTrail in 30 seconds: a free Android travel tracker whose fog map clears as you travel.'
 date: '2026-12-01'
 category: 'Overview'
@@ -11,8 +11,8 @@ thumbnail: /assets/video/short-what-is-roamtrail.jpg
 captions: /assets/video/short-what-is-roamtrail.srt
 transcript: /assets/video/short-what-is-roamtrail.txt
 chapters:
-  - { at: 0, title: 'What Is RoamTrail? In 30 Seconds' }
-  - { at: 27, title: 'Get The App' }
+  - { at: 0, title: 'What is RoamTrail? In 30 seconds' }
+  - { at: 27, title: 'Get the app' }
 takeaways:
   - 'Your map clears as you travel.'
   - 'You can see how much of a city you have covered.'

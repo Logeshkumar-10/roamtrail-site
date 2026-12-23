@@ -1,5 +1,5 @@
 ---
-title: 'Map Styles And Options'
+title: 'Map styles and options'
 description: 'Make the map yours: 11 styles, three ways to turn it, and the width of your cleared path.'
 date: '2026-12-01'
 category: 'Features'
@@ -12,8 +12,8 @@ captions: /assets/video/map-options.srt
 transcript: /assets/video/map-options.txt
 chapters:
   - { at: 0, title: 'Intro' }
-  - { at: 3, title: 'Map Options' }
-  - { at: 32, title: 'Get The App' }
+  - { at: 3, title: 'Map options' }
+  - { at: 32, title: 'Get the app' }
 takeaways:
   - 'There are 11 styles, including Custom with your own colours.'
   - 'Turn it North-up, Heading-up or Free.'

@@ -63,14 +63,14 @@ All files are RoamTrail's own, all rights reserved. Fonts: Inter and Plus Jakart
 | /assets/images/docs/map-vehicle-picker-light.webp | /blog/roamtrail-without-a-car/, /docs/journeys-and-vehicles/ | List of vehicles to choose as active. | Guide picture with sample data | 52 |
 | /assets/images/docs/note-add-dark.webp | /docs/notes/ | Text field with a speak button. | Guide picture with sample data | 32 |
 | /assets/images/docs/note-add-light.webp | /docs/notes/ | Text field with a speak button. | Guide picture with sample data | 34 |
-| /assets/images/docs/notifications-dark.webp | /docs/notifications/ | Switches for each notification. | Guide picture with sample data | 20 |
+| /assets/images/docs/notifications-dark.webp | /docs/notifications/ | Switches for each notification. | Guide picture with sample data | 19 |
 | /assets/images/docs/notifications-light.webp | /docs/notifications/ | Switches for each notification. | Guide picture with sample data | 22 |
 | /assets/images/docs/profile-dark.webp | /docs/profile/ | Name and date of birth fields. | Guide picture with sample data | 24 |
 | /assets/images/docs/profile-light.webp | /docs/profile/ | Name and date of birth fields. | Guide picture with sample data | 25 |
 | /assets/images/docs/settings-dark.webp | /blog/roamtrail-settings/, /docs/settings/ | Settings list in groups. | Guide picture with sample data | 32 |
 | /assets/images/docs/settings-light.webp | /blog/roamtrail-settings/, /docs/settings/ | Settings list in groups. | Guide picture with sample data | 37 |
 | /assets/images/docs/sign-in-light.webp | /docs/backup-and-restore/ | Buttons to sign in with Microsoft or Google. | Guide picture with sample data | 25 |
-| /assets/images/docs/start-light.webp | /blog/getting-started-with-roamtrail/, /docs/getting-started/ | Location permission steps and a Start tracking button. | Guide picture with sample data | 59 |
+| /assets/images/docs/start-light.webp | /blog/getting-started-with-roamtrail/, /docs/getting-started/ | Location permission steps and a Start tracking button. | Guide picture with sample data | 60 |
 | /assets/images/docs/storage-dark.webp | /docs/storage-and-history/ | Storage page with export and delete options. | Guide picture with sample data | 54 |
 | /assets/images/docs/storage-light.webp | /docs/storage-and-history/ | Storage page with export and delete options. | Guide picture with sample data | 61 |
 | /assets/images/docs/timeline-all-dark.webp | /docs/timeline-and-trips/ | Timeline with totals and a map of all journeys. | Guide picture with sample data | 46 |
@@ -97,7 +97,7 @@ All files are RoamTrail's own, all rights reserved. Fonts: Inter and Plus Jakart
 | /assets/images/docs/welcome-light.webp | /docs/getting-started/ | RoamTrail welcome screen with a Get started button. | Guide picture with sample data | 46 |
 | /assets/images/docs/zone-pick-dark.webp | /docs/home-and-privacy-zones/ | Map with a pin for a new zone. | Guide picture with sample data | 48 |
 | /assets/images/docs/zone-pick-light.webp | /docs/home-and-privacy-zones/ | Map with a pin for a new zone. | Guide picture with sample data | 48 |
-| /assets/images/docs/zones-dark.webp | /blog/roamtrail-privacy-and-your-data/, /docs/home-and-privacy-zones/ | Home and never record zones. | Guide picture with sample data | 36 |
+| /assets/images/docs/zones-dark.webp | /blog/roamtrail-privacy-and-your-data/, /docs/home-and-privacy-zones/ | Home and never record zones. | Guide picture with sample data | 37 |
 | /assets/images/docs/zones-light.webp | /blog/roamtrail-privacy-and-your-data/, /docs/home-and-privacy-zones/ | Home and never record zones. | Guide picture with sample data | 39 |
 | /assets/images/logeshkumar-sivakumar.webp | /, /about/ | Logeshkumar Sivakumar, creator of RoamTrail. | Owner's photograph, backdrop removed, used with permission | 29 |
 | /assets/images/screens/city-dark.webp | /, /features/ | City page with coverage ring and road figures. | App screenshot with sample data | 40 |
@@ -317,24 +317,24 @@ The primary keyword and target question of each page are in docs/KEYWORDS.md.
 | /terms/ | Terms of Use \| RoamTrail | The Terms of Use for RoamTrail, the Android travel tracker made by Logeshkumar Sivakumar, including who may use it. | Terms of Use |  |
 | /use-cases/ | Ways to use RoamTrail | Ideas for using RoamTrail to explore your city, see your usual routes and look back on trips, for yourself and organisations. | Use cases | Can I keep a trip separately? |
 | /videos/ | Videos \| RoamTrail | RoamTrail videos with captions and transcripts: a full walkthrough and short clips about setup, the fog map, trips and fuel. | Videos |  |
-| /videos/app-resources/ | Guides And App Download \| RoamTrail | Read the RoamTrail guides and download the free Android app at roamtrail.in. A short video showing where to find both. | Guides And App Download |  |
-| /videos/getting-started/ | How To Set Up RoamTrail \| RoamTrail | Four setup screens, then you are ready to record. What each one asks, and why. | How To Set Up RoamTrail |  |
-| /videos/how-it-works/ | How Trip Recording Works \| RoamTrail | What runs while you travel: a small notification, recording with the screen locked, and you on the map. | How Trip Recording Works |  |
-| /videos/key-features/ | RoamTrail Key Features \| RoamTrail | City coverage, vehicles, fuel mileage, most used roads and journey fixes in under a minute. | RoamTrail Key Features |  |
-| /videos/map-options/ | Map Styles And Options \| RoamTrail | Make the map yours: 11 styles, three ways to turn it, and the width of your cleared path. | Map Styles And Options |  |
-| /videos/roamtrail-full-walkthrough/ | RoamTrail Full App Walkthrough \| RoamTrail | The whole app in five minutes: setup, the fog map, city coverage, the timeline, trips, settings and help. | RoamTrail Full App Walkthrough |  |
-| /videos/roamtrail-workflow/ | How RoamTrail Works In 4 Steps \| RoamTrail | Four steps, in order: set up once, tap Start tracking, travel, and look back on your map. | How RoamTrail Works In 4 Steps |  |
-| /videos/saved-trips/ | Timeline And Saved Trips \| RoamTrail | Zoom from all time to one day, save a holiday as a trip, then replay the route. | Timeline And Saved Trips |  |
-| /videos/settings/ | RoamTrail Settings Tour \| RoamTrail | A tour of every Settings group: vehicles, zones, display, backup and your data. | RoamTrail Settings Tour |  |
-| /videos/short-city-coverage/ | City Coverage: See How Much You Have Travelled \| RoamTrail | How much of your city have you covered? See it as a share of its roads and railway lines. | City Coverage: See How Much You Have Travelled |  |
-| /videos/short-four-steps/ | How To Start RoamTrail In 4 Steps \| RoamTrail | Your travel map in four steps, in 35 seconds: set up RoamTrail, start tracking, travel and look back on your map. | How To Start RoamTrail In 4 Steps |  |
-| /videos/short-fuel-log/ | Fuel Log: Track Mileage And Cost \| RoamTrail | Log a fill, scan the receipt on your phone, and see mileage and cost per kilometre. | Fuel Log: Track Mileage And Cost |  |
-| /videos/short-key-features/ | 5 RoamTrail Features In 40 Seconds \| RoamTrail | Five features in 40 seconds: coverage, most used roads, trip replay, fuel and map styles. | 5 RoamTrail Features In 40 Seconds |  |
-| /videos/short-live-map/ | Live Map: See Where You Are Now \| RoamTrail | See yourself move on the map, in your vehicle's own icon and colour. | Live Map: See Where You Are Now |  |
-| /videos/short-map-styles/ | Map Styles: Choose From 11 Map Colours \| RoamTrail | Eleven map styles and three ways to turn the map in RoamTrail, the free Android travel tracker. | Map Styles: Choose From 11 Map Colours |  |
-| /videos/short-most-used-roads/ | Most Used Roads: See Where You Travel Most \| RoamTrail | Turn on the RoamTrail heat layer and the roads you drive most often turn darker on your map. | Most Used Roads: See Where You Travel Most |  |
-| /videos/short-trip-replay/ | Trip Replay: Watch A Saved Trip Again \| RoamTrail | Replay a saved trip in full screen, with distance, time and speed. | Trip Replay: Watch A Saved Trip Again |  |
-| /videos/short-what-is-roamtrail/ | What Is RoamTrail? In 30 Seconds \| RoamTrail | RoamTrail in 30 seconds: a free Android travel tracker whose fog map clears as you travel. | What Is RoamTrail? In 30 Seconds |  |
-| /videos/support/ | Help And Support \| RoamTrail | Where to get help with RoamTrail: the user guides, the support page and email, in one short video. | Help And Support |  |
-| /videos/use-cases/ | Ways To Use RoamTrail \| RoamTrail | Explore your city, check a street, look back on a trip and watch fuel costs. | Ways To Use RoamTrail |  |
-| /videos/what-is-roamtrail/ | What Is RoamTrail? \| RoamTrail | A free Android app that clears your map as you travel, and keeps your history on your phone. | What Is RoamTrail? |  |
+| /videos/app-resources/ | Guides and app download, video \| RoamTrail | Read the RoamTrail guides and download the free Android app at roamtrail.in. A short video showing where to find both. | Guides and app download |  |
+| /videos/getting-started/ | How to set up RoamTrail, video \| RoamTrail | Four setup screens, then you are ready to record. What each one asks, and why. | How to set up RoamTrail |  |
+| /videos/how-it-works/ | How trip recording works, video \| RoamTrail | What runs while you travel: a small notification, recording with the screen locked, and you on the map. | How trip recording works |  |
+| /videos/key-features/ | RoamTrail key features, video \| RoamTrail | City coverage, vehicles, fuel mileage, most used roads and journey fixes in under a minute. | RoamTrail key features |  |
+| /videos/map-options/ | Map styles and options, video \| RoamTrail | Make the map yours: 11 styles, three ways to turn it, and the width of your cleared path. | Map styles and options |  |
+| /videos/roamtrail-full-walkthrough/ | RoamTrail full app walkthrough, video \| RoamTrail | The whole app in five minutes: setup, the fog map, city coverage, the timeline, trips, settings and help. | RoamTrail full app walkthrough |  |
+| /videos/roamtrail-workflow/ | How RoamTrail works in 4 steps, video \| RoamTrail | Four steps, in order: set up once, tap Start tracking, travel, and look back on your map. | How RoamTrail works in 4 steps |  |
+| /videos/saved-trips/ | Timeline and saved trips, video \| RoamTrail | Zoom from all time to one day, save a holiday as a trip, then replay the route. | Timeline and saved trips |  |
+| /videos/settings/ | RoamTrail settings tour, video \| RoamTrail | A tour of every Settings group: vehicles, zones, display, backup and your data. | RoamTrail settings tour |  |
+| /videos/short-city-coverage/ | City coverage: see how much you have travelled, video \| RoamTrail | How much of your city have you covered? See it as a share of its roads and railway lines. | City coverage: see how much you have travelled |  |
+| /videos/short-four-steps/ | How to start RoamTrail in 4 steps, video \| RoamTrail | Your travel map in four steps, in 35 seconds: set up RoamTrail, start tracking, travel and look back on your map. | How to start RoamTrail in 4 steps |  |
+| /videos/short-fuel-log/ | Fuel log: track mileage and cost, video \| RoamTrail | Log a fill, scan the receipt on your phone, and see mileage and cost per kilometre. | Fuel log: track mileage and cost |  |
+| /videos/short-key-features/ | 5 RoamTrail features in 40 seconds, video \| RoamTrail | Five features in 40 seconds: coverage, most used roads, trip replay, fuel and map styles. | 5 RoamTrail features in 40 seconds |  |
+| /videos/short-live-map/ | Live map: see where you are now, video \| RoamTrail | See yourself move on the map, in your vehicle's own icon and colour. | Live map: see where you are now |  |
+| /videos/short-map-styles/ | Map styles: choose from 11 map colours, video \| RoamTrail | Eleven map styles and three ways to turn the map in RoamTrail, the free Android travel tracker. | Map styles: choose from 11 map colours |  |
+| /videos/short-most-used-roads/ | Most used roads: see where you travel most, video \| RoamTrail | Turn on the RoamTrail heat layer and the roads you drive most often turn darker on your map. | Most used roads: see where you travel most |  |
+| /videos/short-trip-replay/ | Trip replay: watch a saved trip again, video \| RoamTrail | Replay a saved trip in full screen, with distance, time and speed. | Trip replay: watch a saved trip again |  |
+| /videos/short-what-is-roamtrail/ | What is RoamTrail? In 30 seconds, video \| RoamTrail | RoamTrail in 30 seconds: a free Android travel tracker whose fog map clears as you travel. | What is RoamTrail? In 30 seconds |  |
+| /videos/support/ | Help and support, video \| RoamTrail | Where to get help with RoamTrail: the user guides, the support page and email, in one short video. | Help and support |  |
+| /videos/use-cases/ | Ways to use RoamTrail, video \| RoamTrail | Explore your city, check a street, look back on a trip and watch fuel costs. | Ways to use RoamTrail |  |
+| /videos/what-is-roamtrail/ | What is RoamTrail?, video \| RoamTrail | A free Android app that clears your map as you travel, and keeps your history on your phone. | What is RoamTrail? |  |

@@ -1,5 +1,5 @@
 ---
-title: 'Fuel Log: Track Mileage And Cost'
+title: 'Fuel log: track mileage and cost'
 description: 'Log a fill, scan the receipt on your phone, and see mileage and cost per kilometre.'
 date: '2026-12-01'
 category: 'Features'
@@ -11,8 +11,8 @@ thumbnail: /assets/video/short-fuel-log.jpg
 captions: /assets/video/short-fuel-log.srt
 transcript: /assets/video/short-fuel-log.txt
 chapters:
-  - { at: 0, title: 'Fuel Log: Track Mileage And Cost' }
-  - { at: 27, title: 'Get The App' }
+  - { at: 0, title: 'Fuel log: track mileage and cost' }
+  - { at: 27, title: 'Get the app' }
 takeaways:
   - 'The receipt is read on your phone and the photo is not kept.'
   - 'You see mileage and cost per kilometre between fills.'

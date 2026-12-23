@@ -1,5 +1,5 @@
 ---
-title: 'Trip Replay: Watch A Saved Trip Again'
+title: 'Trip replay: watch a saved trip again'
 description: 'Replay a saved trip in full screen, with distance, time and speed.'
 date: '2026-12-01'
 category: 'Features'
@@ -11,8 +11,8 @@ thumbnail: /assets/video/short-trip-replay.jpg
 captions: /assets/video/short-trip-replay.srt
 transcript: /assets/video/short-trip-replay.txt
 chapters:
-  - { at: 0, title: 'Trip Replay: Watch A Saved Trip Again' }
-  - { at: 27, title: 'Get The App' }
+  - { at: 0, title: 'Trip replay: watch a saved trip again' }
+  - { at: 27, title: 'Get the app' }
 takeaways:
   - 'Save a trip before you leave, or create it later.'
   - 'Replay shows distance, time and speed, and you can drag to any moment.'

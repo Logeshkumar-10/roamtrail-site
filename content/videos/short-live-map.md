@@ -1,5 +1,5 @@
 ---
-title: 'Live Map: See Where You Are Now'
+title: 'Live map: see where you are now'
 description: 'See yourself move on the map, in your vehicle''s own icon and colour.'
 date: '2026-12-01'
 category: 'Features'
@@ -11,8 +11,8 @@ thumbnail: /assets/video/short-live-map.jpg
 captions: /assets/video/short-live-map.srt
 transcript: /assets/video/short-live-map.txt
 chapters:
-  - { at: 0, title: 'Live Map: See Where You Are Now' }
-  - { at: 27, title: 'Get The App' }
+  - { at: 0, title: 'Live map: see where you are now' }
+  - { at: 27, title: 'Get the app' }
 takeaways:
   - 'The marker shows the vehicle you picked.'
   - 'A small pointer shows your heading in North-up or Free.'

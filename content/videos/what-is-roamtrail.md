@@ -1,5 +1,5 @@
 ---
-title: 'What Is RoamTrail?'
+title: 'What is RoamTrail?'
 description: 'A free Android app that clears your map as you travel, and keeps your history on your phone.'
 date: '2026-12-01'
 category: 'Overview'
@@ -12,8 +12,8 @@ captions: /assets/video/what-is-roamtrail.srt
 transcript: /assets/video/what-is-roamtrail.txt
 chapters:
   - { at: 0, title: 'Intro' }
-  - { at: 3, title: 'What Is RoamTrail?' }
-  - { at: 24, title: 'Get The App' }
+  - { at: 3, title: 'What is RoamTrail?' }
+  - { at: 24, title: 'Get the app' }
 takeaways:
   - 'It is free, for Android, for people aged 18 and over.'
   - 'The fog clears along every path you travel, on roads, trails and grounds.'
