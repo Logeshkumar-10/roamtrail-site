@@ -1,11 +1,11 @@
 ---
-title: 'How RoamTrail city coverage works'
+title: 'How city coverage works'
 description: 'The coverage percentage is the length of a city''s roads and railway lines you have travelled. What counts, and why the number can look wrong.'
 date: '2026-12-02'
 order: 7
 tags: ['city coverage', 'OpenStreetMap', 'percentage']
 cover: /assets/images/blog/how-city-coverage-works-cover.jpg
-coverAlt: 'RoamTrail map with a drawn city boundary, beside the title How RoamTrail city coverage works.'
+coverAlt: 'RoamTrail city page with a coverage ring and Home screen, beside the title How city coverage works.'
 docs: /docs/coverage/
 ---
 

@@ -33,4 +33,4 @@ The screens show sample data.
 
 Read more: [Map](/docs/map/).
 
-Related post: [Ways to use RoamTrail](/blog/ways-to-use-roamtrail/).
+Related post: [4 ways to use RoamTrail](/blog/ways-to-use-roamtrail/).

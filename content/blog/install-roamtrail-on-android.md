@@ -5,7 +5,7 @@ date: '2026-12-02'
 order: 3
 tags: ['install', 'APK', 'Android']
 cover: /assets/images/blog/install-roamtrail-on-android-cover.jpg
-coverAlt: 'RoamTrail first start screen with two choices, beside the title How to install RoamTrail on Android.'
+coverAlt: 'RoamTrail welcome screen and first start choices, beside the title How to install RoamTrail on Android.'
 docs: /docs/install-and-update/
 ---
 
@@ -73,4 +73,4 @@ Yes, and for people aged 18 or older.
 
 ## Next steps
 
-After installing, follow [Getting started with RoamTrail](/blog/getting-started-with-roamtrail/), or go to the [download page](/download/). Did the file install on your first try?
+After installing, follow [How to set up RoamTrail](/blog/getting-started-with-roamtrail/), or go to the [download page](/download/). Did the file install on your first try?

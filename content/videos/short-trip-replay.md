@@ -1,5 +1,5 @@
 ---
-title: 'Replay Your Trip'
+title: 'Trip Replay: Watch A Saved Trip Again'
 description: 'Replay a saved trip in full screen, with distance, time and speed.'
 date: '2026-12-01'
 category: 'Features'
@@ -11,7 +11,7 @@ thumbnail: /assets/video/short-trip-replay.jpg
 captions: /assets/video/short-trip-replay.srt
 transcript: /assets/video/short-trip-replay.txt
 chapters:
-  - { at: 0, title: 'Replay Your Trip' }
+  - { at: 0, title: 'Trip Replay: Watch A Saved Trip Again' }
   - { at: 27, title: 'Get The App' }
 takeaways:
   - 'Save a trip before you leave, or create it later.'
@@ -32,4 +32,4 @@ The screens show sample data.
 
 Read more: [Saved trips and replay](/docs/saved-trips-and-replay/).
 
-Related post: [Save a trip and replay it in RoamTrail](/blog/save-and-replay-trips/).
+Related post: [How to save and replay a trip](/blog/save-and-replay-trips/).

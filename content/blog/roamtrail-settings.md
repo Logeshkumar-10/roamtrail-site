@@ -1,11 +1,11 @@
 ---
-title: 'A tour of RoamTrail Settings'
+title: 'RoamTrail settings explained'
 description: 'Every group in RoamTrail Settings in plain language: vehicles, tracking, cities, privacy zones, display, notifications, backup and your data.'
 date: '2026-12-02'
 order: 14
 tags: ['settings', 'privacy zones', 'backup']
 cover: /assets/images/blog/roamtrail-settings-cover.jpg
-coverAlt: 'RoamTrail Settings list in groups, beside the title A tour of RoamTrail Settings.'
+coverAlt: 'RoamTrail Settings list and display settings, beside the title RoamTrail settings explained.'
 docs: /docs/settings/
 ---
 
@@ -82,4 +82,4 @@ In **Settings** > **Storage**, choose **Delete my data**. See [How to delete you
 
 Read the full [Settings guide](/docs/settings/) and the [privacy page](/privacy-and-data/). Which setting will you change first?
 
-Related posts: [Where RoamTrail keeps your travel history](/blog/roamtrail-privacy-and-your-data/), [Back up and restore RoamTrail](/blog/back-up-and-restore-roamtrail/), [Keep RoamTrail recording](/blog/keep-roamtrail-recording/).
+Related posts: [Where your travel history is kept](/blog/roamtrail-privacy-and-your-data/), [Back up and restore RoamTrail](/blog/back-up-and-restore-roamtrail/), [Keep RoamTrail recording](/blog/keep-roamtrail-recording/).

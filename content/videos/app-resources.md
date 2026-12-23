@@ -1,5 +1,5 @@
 ---
-title: 'Documentation And Download'
+title: 'Guides And App Download'
 description: 'Read the RoamTrail guides and download the free Android app at roamtrail.in. A short video showing where to find both.'
 date: '2026-12-01'
 category: 'Getting started'
@@ -12,7 +12,7 @@ captions: /assets/video/app-resources.srt
 transcript: /assets/video/app-resources.txt
 chapters:
   - { at: 0, title: 'Intro' }
-  - { at: 3, title: 'Documentation And Download' }
+  - { at: 3, title: 'Guides And App Download' }
   - { at: 10, title: 'Get The App' }
 takeaways:
   - 'Documentation and downloads are at roamtrail.in.'

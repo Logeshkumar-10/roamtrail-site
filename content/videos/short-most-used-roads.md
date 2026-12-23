@@ -1,5 +1,5 @@
 ---
-title: 'Your Most Used Roads'
+title: 'Most Used Roads: See Where You Travel Most'
 description: 'Turn on the RoamTrail heat layer and the roads you drive most often turn darker on your map.'
 date: '2026-12-01'
 category: 'Features'
@@ -11,7 +11,7 @@ thumbnail: /assets/video/short-most-used-roads.jpg
 captions: /assets/video/short-most-used-roads.srt
 transcript: /assets/video/short-most-used-roads.txt
 chapters:
-  - { at: 0, title: 'Your Most Used Roads' }
+  - { at: 0, title: 'Most Used Roads: See Where You Travel Most' }
   - { at: 27, title: 'Get The App' }
 takeaways:
   - 'Darker roads were driven more often.'
@@ -32,4 +32,4 @@ The screens show sample data.
 
 Read more: [Map](/docs/map/).
 
-Related post: [RoamTrail map styles and options](/blog/roamtrail-map-options/).
+Related post: [Map styles and options](/blog/roamtrail-map-options/).

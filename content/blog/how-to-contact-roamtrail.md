@@ -1,11 +1,11 @@
 ---
-title: 'How to contact RoamTrail and find help'
+title: 'How to contact RoamTrail'
 description: 'Every way to reach RoamTrail: email, feedback, YouTube, LinkedIn and Instagram, plus where to look for help first.'
 date: '2026-12-04'
 order: 17
 tags: ['contact', 'support', 'documentation']
 cover: /assets/images/blog/how-to-contact-roamtrail-cover.jpg
-coverAlt: 'RoamTrail About screen, beside the title How to contact RoamTrail.'
+coverAlt: 'RoamTrail Home screen and Settings list, beside the title How to contact RoamTrail.'
 docs: /docs/
 ---
 

@@ -5,7 +5,7 @@ date: '2026-12-02'
 order: 6
 tags: ['features', 'city coverage', 'fuel log']
 cover: /assets/images/blog/roamtrail-key-features-cover.jpg
-coverAlt: 'RoamTrail city page with a coverage ring, beside the title RoamTrail key features.'
+coverAlt: 'RoamTrail city page with a coverage ring and trip replay, beside the title RoamTrail key features.'
 docs: /docs/coverage/
 ---
 

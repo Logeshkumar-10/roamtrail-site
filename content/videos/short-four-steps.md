@@ -1,5 +1,5 @@
 ---
-title: 'Your Travel Map In Four Steps'
+title: 'How To Start RoamTrail In 4 Steps'
 description: 'Your travel map in four steps, in 35 seconds: set up RoamTrail, start tracking, travel and look back on your map.'
 date: '2026-12-01'
 category: 'Getting started'
@@ -11,7 +11,7 @@ thumbnail: /assets/video/short-four-steps.jpg
 captions: /assets/video/short-four-steps.srt
 transcript: /assets/video/short-four-steps.txt
 chapters:
-  - { at: 0, title: 'Your Travel Map In Four Steps' }
+  - { at: 0, title: 'How To Start RoamTrail In 4 Steps' }
   - { at: 32, title: 'Get The App' }
 takeaways:
   - 'Set up once, in four short screens.'
@@ -32,4 +32,4 @@ The screens show sample data.
 
 Read more: [Getting started](/docs/getting-started/).
 
-Related post: [RoamTrail in four steps](/blog/roamtrail-workflow/).
+Related post: [How RoamTrail works in 4 steps](/blog/roamtrail-workflow/).

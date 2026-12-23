@@ -1,5 +1,5 @@
 ---
-title: 'More Than A Line On A Map'
+title: '5 RoamTrail Features In 40 Seconds'
 description: 'Five features in 40 seconds: coverage, most used roads, trip replay, fuel and map styles.'
 date: '2026-12-01'
 category: 'Features'
@@ -11,7 +11,7 @@ thumbnail: /assets/video/short-key-features.jpg
 captions: /assets/video/short-key-features.srt
 transcript: /assets/video/short-key-features.txt
 chapters:
-  - { at: 0, title: 'More Than A Line On A Map' }
+  - { at: 0, title: '5 RoamTrail Features In 40 Seconds' }
   - { at: 37, title: 'Get The App' }
 takeaways:
   - 'City coverage, most used roads, trip replay, fuel log and map styles.'

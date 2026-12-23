@@ -1,5 +1,5 @@
 ---
-title: 'See Yourself Live On The Map'
+title: 'Live Map: See Where You Are Now'
 description: 'See yourself move on the map, in your vehicle''s own icon and colour.'
 date: '2026-12-01'
 category: 'Features'
@@ -11,7 +11,7 @@ thumbnail: /assets/video/short-live-map.jpg
 captions: /assets/video/short-live-map.srt
 transcript: /assets/video/short-live-map.txt
 chapters:
-  - { at: 0, title: 'See Yourself Live On The Map' }
+  - { at: 0, title: 'Live Map: See Where You Are Now' }
   - { at: 27, title: 'Get The App' }
 takeaways:
   - 'The marker shows the vehicle you picked.'
@@ -32,4 +32,4 @@ The screens show sample data.
 
 Read more: [Map](/docs/map/).
 
-Related post: [RoamTrail map styles and options](/blog/roamtrail-map-options/).
+Related post: [Map styles and options](/blog/roamtrail-map-options/).

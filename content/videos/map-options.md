@@ -33,4 +33,4 @@ The screens show sample data.
 
 Read more: [Map settings](/docs/map-settings/).
 
-Related post: [RoamTrail map styles and options](/blog/roamtrail-map-options/).
+Related post: [Map styles and options](/blog/roamtrail-map-options/).

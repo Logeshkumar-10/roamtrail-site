@@ -1,5 +1,5 @@
 ---
-title: 'How Recording Works'
+title: 'How Trip Recording Works'
 description: 'What runs while you travel: a small notification, recording with the screen locked, and you on the map.'
 date: '2026-12-01'
 category: 'Overview'
@@ -33,4 +33,4 @@ The screens show sample data.
 
 Read more: [Tracking](/docs/tracking/).
 
-Related post: [How to keep RoamTrail recording with the screen locked](/blog/keep-roamtrail-recording/).
+Related post: [Keep recording with the screen locked](/blog/keep-roamtrail-recording/).

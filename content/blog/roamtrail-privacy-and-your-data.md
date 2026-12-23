@@ -1,11 +1,11 @@
 ---
-title: 'Where RoamTrail keeps your travel history'
+title: 'Where your travel history is kept'
 description: 'Your travel history stays on your phone, and in your own cloud drive only if you turn on backup. What leaves the phone, and how to export or delete it.'
 date: '2026-12-02'
 order: 12
 tags: ['privacy', 'your data', 'privacy zones']
 cover: /assets/images/blog/roamtrail-privacy-and-your-data-cover.jpg
-coverAlt: 'RoamTrail privacy screen inside the app, beside the title Where RoamTrail keeps your travel history.'
+coverAlt: 'RoamTrail storage and backup settings, beside the title Where your travel history is kept.'
 docs: /docs/privacy/
 ---
 

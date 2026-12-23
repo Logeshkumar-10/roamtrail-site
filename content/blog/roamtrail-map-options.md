@@ -1,11 +1,11 @@
 ---
-title: 'RoamTrail map styles and options'
+title: 'Map styles and options'
 description: 'Choose from 11 map styles, turn the map three ways, set how wide your cleared path is, and see your most used roads in RoamTrail.'
 date: '2026-12-02'
 order: 11
 tags: ['map styles', 'map settings', 'heat layer']
 cover: /assets/images/blog/roamtrail-map-options-cover.jpg
-coverAlt: 'RoamTrail map settings with style, orientation and brush width, beside the title Map styles and options.'
+coverAlt: 'RoamTrail map in the Neon Coast style and map settings, beside the title Map styles and options.'
 docs: /docs/map-settings/
 ---
 
@@ -96,4 +96,4 @@ The map data is from OpenStreetMap contributors and the tiles are from OpenFreeM
 
 Read the full [map settings guide](/docs/map-settings/), then [try it on your phone](/download/). Which style will you start with?
 
-Related posts: [How city coverage works](/blog/how-city-coverage-works/), [Ways to use RoamTrail](/blog/ways-to-use-roamtrail/).
+Related posts: [How city coverage works](/blog/how-city-coverage-works/), [4 ways to use RoamTrail](/blog/ways-to-use-roamtrail/).
