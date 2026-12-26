@@ -146,7 +146,7 @@ const groups = [
         <div class="foot-top">
           <div>
             <a class="brand" href="/"><img src="/assets/icons/roamtrail-logo.svg" alt="" width="30" height="30" />{site.name}</a>
-            <p>A free travel tracker for Android that clears a fog of war map where you go.</p>
+            <p>A free travel tracker for Android that clears a fog map where you go.</p>
             <ul class="follow" aria-label="RoamTrail on social media">{profiles.map(([href, text]) => <li><a href={href} rel="me noopener" aria-label={text} title={text}><Icon name={`brand-${text.toLowerCase()}`} size={26} /></a></li>)}</ul>
             <a class="playbadge" href={play('footer')}><img src="/assets/images/google-play-badge.png" alt="Get it on Google Play" width="148" height="44" loading="lazy" /></a>
           </div>
