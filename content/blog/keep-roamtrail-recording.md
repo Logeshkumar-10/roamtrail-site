@@ -2,6 +2,7 @@
 title: 'Keep recording with the screen locked'
 description: 'Allow location all the time and turn off battery limits for RoamTrail, with extra switches for Samsung, Xiaomi, OnePlus, Oppo and Vivo phones.'
 date: '2026-12-02'
+updated: '2026-12-26'
 order: 5
 tags: ['battery', 'permissions', 'background recording']
 cover: /assets/images/blog/keep-roamtrail-recording-cover.jpg
@@ -9,7 +10,7 @@ coverAlt: 'RoamTrail tracking settings with the battery buttons, beside the titl
 docs: /docs/permissions-and-battery/
 ---
 
-**RoamTrail records with the screen locked only if location is set to Allow all the time and your phone does not stop the app to save battery.** Some phone brands close background apps. You may need to turn that off for RoamTrail.
+**RoamTrail records with the screen locked only if location is set to Allow all the time, with precise location on, and your phone does not stop the app to save battery.** Some phone brands close background apps. You may need to turn that off for RoamTrail.
 
 <video class="wide" controls preload="none" playsinline poster="/assets/video/how-it-works.jpg" aria-label="Video: while it records, RoamTrail shows a small notification and keeps working with the screen locked.">
   <source src="/assets/video/how-it-works.mp4" type="video/mp4">
@@ -28,7 +29,7 @@ Open the [video page](/videos/how-it-works/) for chapters, captions, a transcrip
 | Camera | To scan a fuel receipt or read a note from a photo | Only when you use the camera |
 | Microphone | To speak a note, in English | Only when you tap **Speak** |
 
-If you refuse location, the app still opens, but it cannot record.
+If you refuse location, or allow only approximate location, the app still opens, but it cannot record.
 
 ## How do I allow location all the time later?
 
@@ -36,6 +37,9 @@ If you refuse location, the app still opens, but it cannot record.
 2. Tap **RoamTrail**.
 3. Tap **Permissions**, then **Location**.
 4. Choose **All the time**.
+5. Turn on **Use precise location**. Approximate location is too rough to draw your trips.
+
+If location still needs a change, RoamTrail says so on Home and in **Settings** > **Tracking**. Tap **Open app settings** there to skip the first steps.
 
 ## How do I stop my phone ending the recording?
 
