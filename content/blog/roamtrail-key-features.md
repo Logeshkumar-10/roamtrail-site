@@ -83,7 +83,7 @@ These are possible uses, not claims about current users. RoamTrail is built for 
 
 | User group | Need | How RoamTrail helps | What you gain |
 | --- | --- | --- | --- |
-| Travellers and commuters | Know how much of a city they have seen | City coverage, fog of war map and trip replay | A reason to try new roads, and memories to replay |
+| Travellers and commuters | Know how much of a city they have seen | City coverage, fog map and trip replay | A reason to try new roads, and memories to replay |
 | Vehicle owners and families | Know what each vehicle costs | Vehicles, fuel log, mileage and cost per kilometre | Clear running costs |
 | Delivery and field-service riders | Review their own days on the road | Timeline by day with vehicle, distance and time | A personal record of each day |
 | Survey and sales field workers | Check which streets they have covered | City coverage and a GPX or GeoJSON export | Their own coverage, in a file they keep |

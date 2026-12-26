@@ -29,7 +29,7 @@ Some phone makers stop background apps to save battery. If a trip is missing, ch
 
 Open the app and choose what you want to see:
 
-- **Map:** the fog of war map, cleared along every path you travelled.
+- **Map:** the fog, cleared along every path you travelled.
 - **Timeline:** your journeys by all time, year, month or day, with distance and time for each vehicle.
 - **Trips:** save a holiday as a trip and replay the route.
 - **City coverage:** how much of a city's roads and railway lines you have covered.

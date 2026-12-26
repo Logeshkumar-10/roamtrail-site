@@ -4,7 +4,7 @@ Guides use the question headings on each page; their search title and descriptio
 
 | Page | Target question | Primary keyword |
 | --- | --- | --- |
-| / | Where have I been, on a map? | see everywhere you have been on a map, fog of war travel tracker |
+| / | Where have I been, on a map? | see everywhere you have been on a map, fog map travel tracker |
 | /overview/ | Who is RoamTrail for? | personal travel tracker |
 | /features/ | What can RoamTrail do? | travel tracker features |
 | /how-it-works/ | How does RoamTrail work? | how fog map tracking works |
@@ -14,7 +14,7 @@ Guides use the question headings on each page; their search title and descriptio
 | /support/ | How do I get help? | RoamTrail support |
 | /blog/ | What can I read about RoamTrail? | RoamTrail blog |
 | /blog/see-everywhere-you-have-been-on-a-map/ | How do I see everywhere I have been on a map? | see everywhere you have been on a map |
-| /blog/how-the-fog-map-works/ | How does the fog map work? | fog of war travel map |
+| /blog/how-the-fog-map-works/ | How does the fog map work? | fog map |
 | /blog/how-the-timeline-works/ | How does the RoamTrail Timeline work? | travel history timeline |
 | /blog/what-roamtrail-does-not-do/ | What are the limits of RoamTrail? | RoamTrail limitations |
 | /blog/what-is-roamtrail/ | What is RoamTrail? | what is RoamTrail |

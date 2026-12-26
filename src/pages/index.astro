@@ -47,12 +47,12 @@ const schema = {
   url: site.url,
   operatingSystem: 'Android',
   applicationCategory: 'TravelApplication',
-  description: 'A free Android travel tracker that clears a fog of war map along the path you travel and shows how much of a city you have covered.',
+  description: 'A free Android travel tracker that clears a fog map along the path you travel and shows how much of a city you have covered.',
   image: `${site.url}/assets/images/social/roamtrail-home.jpg`,
   screenshot: ['map-mint-breeze', 'city', 'timeline-day', 'fuel'].map((name) => `${site.url}/assets/images/screens/${name}-light.webp`),
   installUrl: 'https://play.google.com/store/apps/details?id=com.logesh.roamtrail',
   sameAs: 'https://play.google.com/store/apps/details?id=com.logesh.roamtrail',
-  featureList: ['Fog of war map', 'City coverage percentage', 'Timeline and trip replay', 'Fuel log', 'Backup to your own OneDrive or Google Drive'],
+  featureList: ['Fog map', 'City coverage percentage', 'Timeline and trip replay', 'Fuel log', 'Backup to your own OneDrive or Google Drive'],
   inLanguage: ['en', 'ta', 'hi'],
   offers: { '@type': 'Offer', price: '0', priceCurrency: 'INR' },
   author,
@@ -60,10 +60,10 @@ const schema = {
 };
 ---
 
-<Base title="RoamTrail: See everywhere you have been on a map" description="See everywhere you have been on a fog of war map, and how much of your city you have covered. Free on Google Play, and your history stays on your phone." {schema}>
+<Base title="RoamTrail: See everywhere you have been on a map" description="See everywhere you have been on a map that clears as you go, and how much of your city you have covered. Free on Google Play. Your history stays on your phone." {schema}>
   <section class="panel hero">
     <h1>See everywhere you have been.</h1>
-    <p class="lead">RoamTrail is a free Android travel tracker. Its fog of war map starts covered, clears along the path you travel, and shows how much of your city you have covered. Back up to your own drive and bring your history back on a new phone.</p>
+    <p class="lead">RoamTrail is a free Android travel tracker. Its fog map starts covered, clears along the path you travel, and shows how much of your city you have covered. Back up to your own drive and bring your history back on a new phone.</p>
     <div class="actions">
       <a class="btn sun" href={play('home_top')}><Icon name="brand-google-play" size={20} />Get it on Google Play</a>
       <a class="btn ghost" href="/overview/">What is RoamTrail?</a>

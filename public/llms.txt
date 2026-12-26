@@ -1,6 +1,6 @@
 # RoamTrail
 
-> RoamTrail is a free Android travel tracker. It clears a fog of war map along the path you travel and shows how much of a city you have covered. History stays on your phone and, only if you sign in for backup, in your own OneDrive or Google Drive.
+> RoamTrail is a free Android travel tracker. It clears a fog map along the path you travel and shows how much of a city you have covered. History stays on your phone and, only if you sign in for backup, in your own OneDrive or Google Drive.
 
 ## Pages
 
