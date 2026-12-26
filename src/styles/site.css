@@ -211,6 +211,7 @@ li:nth-child(3n) > .icon { background: var(--sky); }
 .steps li { margin-bottom: 0.75rem; }
 .about { display: flex; gap: 2rem; align-items: flex-start; }
 .about img { width: 200px; height: 200px; border-radius: 50%; background: var(--portrait); flex: none; }
+.about h2:not(:first-child) { margin-top: 1.75rem; }
 .player { aspect-ratio: 16 / 9; width: 100%; border: 0; border-radius: var(--radius); background: var(--muted); }
 .card-page { padding-top: 0; }
 .tablewrap { overflow-x: auto; }

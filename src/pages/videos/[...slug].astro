@@ -61,7 +61,7 @@ const schema = v && {
 };
 ---
 
-<Base title={v ? branded(`${v.title} (video)`) : 'RoamTrail videos: setup, fog map and trip replay'} description={about ?? 'RoamTrail videos with captions and transcripts: a full walkthrough and short clips about setup, the fog map, trips and fuel.'} {crumbs} image={v?.thumbnail} imageAlt={v && `${v.title}, RoamTrail video`} {schema}>
+<Base title={v ? branded(`${v.title} (${clock(v.seconds)} video)`) : 'RoamTrail videos: setup, fog map and trip replay'} description={about ?? 'RoamTrail videos with captions and transcripts: a full walkthrough and short clips about setup, the fog map, trips and fuel.'} {crumbs} image={v?.thumbnail} imageAlt={v && `${v.title}, RoamTrail video`} {schema} list={video ? undefined : videos.map((x) => [`/videos/${x.id}/`, x.data.title])}>
   <Head title={v ? v.title : 'RoamTrail videos'} lead={v ? v.description : 'Short walkthroughs of RoamTrail, with captions and transcripts.'} byline={false} />
   {video && v && Content ? (
     <article class="wrap reading sheet video-page">

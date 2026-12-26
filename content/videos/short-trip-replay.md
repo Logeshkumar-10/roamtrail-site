@@ -1,6 +1,6 @@
 ---
 title: 'Trip replay: watch a saved trip again'
-description: 'Replay a saved trip in full screen, with distance, time and speed.'
+description: 'Replay a saved trip on the map in full screen, with distance, time and speed.'
 date: '2026-12-01'
 category: 'Features'
 short: true

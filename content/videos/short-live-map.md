@@ -1,6 +1,6 @@
 ---
 title: 'Live map: see where you are now'
-description: 'See yourself move on the map, in your vehicle''s own icon and colour.'
+description: 'See yourself move on the RoamTrail map, in your vehicle''s own icon and colour.'
 date: '2026-12-01'
 category: 'Features'
 short: true

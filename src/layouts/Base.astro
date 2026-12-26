@@ -17,12 +17,14 @@ interface Props {
   description: string;
   crumbs?: [string, string][];
   schema?: object;
+  /** Address and name of each item, for a page that is a list. */
+  list?: [string, string][];
   noindex?: boolean;
   image?: string;
   imageAlt?: string;
   article?: { published: string; modified: string };
 }
-const { title, description, crumbs = [], schema, noindex, image: cover, imageAlt = 'RoamTrail: a travel map that clears as you go.', article } = Astro.props;
+const { title, description, crumbs = [], schema, list, noindex, image: cover, imageAlt = 'RoamTrail: a travel map that clears as you go.', article } = Astro.props;
 // Videos and Blog join Resources once there is something to show.
 const resources = [
   ...resourcesNav,
@@ -44,6 +46,9 @@ const breadcrumbSchema = trail.length > 0 && {
     item: new URL(href, site.url).href,
   })),
 };
+// Pages with no article, video or app of their own say what kind of page they are.
+const kind = { '/about/': 'AboutPage', '/contact/': 'ContactPage', '/blog/': 'CollectionPage', '/videos/': 'CollectionPage', '/docs/': 'CollectionPage', '/resources/': 'CollectionPage' }[path] ?? 'WebPage';
+const data = noindex ? undefined : (schema ?? { '@context': 'https://schema.org', '@type': kind, name: title, description, url: canonical, inLanguage: 'en', isPartOf: { '@type': 'WebSite', name: site.name, url: `${site.url}/` }, publisher, ...(list && { mainEntity: { '@type': 'ItemList', itemListElement: list.map(([href, name], i) => ({ '@type': 'ListItem', position: i + 1, name, url: new URL(href, site.url).href })) } }) });
 const groups = [
   ['Product', productNav],
   ['Resources', resources],
@@ -87,7 +92,7 @@ const groups = [
     <meta name="twitter:card" content="summary_large_image" />
     {/* Google takes the site name in search results from this, on the home page. */}
     {path === '/' && <script is:inline type="application/ld+json" set:html={JSON.stringify({ '@context': 'https://schema.org', '@type': 'WebSite', name: site.name, url: new URL('/', site.url).href, publisher })} />}
-    {schema && <script is:inline type="application/ld+json" set:html={JSON.stringify(schema)} />}
+    {data && <script is:inline type="application/ld+json" set:html={JSON.stringify(data)} />}
     {breadcrumbSchema && <script is:inline type="application/ld+json" set:html={JSON.stringify(breadcrumbSchema)} />}
   </head>
   <body data-area={area}>
