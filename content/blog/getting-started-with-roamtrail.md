@@ -1,5 +1,6 @@
 ---
 title: 'How to set up RoamTrail'
+searchTitle: 'How to set up RoamTrail on Android'
 description: 'Set up RoamTrail in four screens, allow location, tap Start tracking and see your first cleared path.'
 date: '2026-12-02'
 updated: '2026-12-26'

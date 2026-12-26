@@ -1,5 +1,6 @@
 ---
 title: 'How to contact RoamTrail'
+searchTitle: 'How to contact RoamTrail for help'
 description: 'Every way to reach RoamTrail: email, feedback, YouTube, LinkedIn and Instagram, plus where to look for help first.'
 date: '2026-12-04'
 order: 17

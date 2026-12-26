@@ -1,5 +1,6 @@
 ---
 title: 'Using RoamTrail without a car'
+searchTitle: 'Travel tracker for walking, buses and trains'
 description: 'You do not need a vehicle to use RoamTrail. Skip the vehicle step, and record walks, bus and metro rides. An example day, and what each ride adds.'
 date: '2026-12-02'
 updated: '2026-12-26'

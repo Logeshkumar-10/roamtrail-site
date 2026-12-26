@@ -1,5 +1,6 @@
 ---
 title: 'RoamTrail key features'
+searchTitle: 'RoamTrail key features: map, coverage and trips'
 description: 'City coverage, journey types, vehicles, fuel mileage, most used roads and trip replay: what RoamTrail does and how each feature helps.'
 date: '2026-12-02'
 order: 6

@@ -1,15 +1,19 @@
 # RoamTrail
 
-> RoamTrail is a free Android travel tracker. It clears a fog map along the path you travel and shows how much of a city you have covered. History stays on your phone and, only if you sign in for backup, in your own OneDrive or Google Drive.
+> RoamTrail is a free Android travel tracker. It clears a fog of war map along the path you travel and shows how much of a city you have covered. History stays on your phone and, only if you sign in for backup, in your own OneDrive or Google Drive.
 
 ## Pages
 
 - [Overview](https://roamtrail.in/overview/): what RoamTrail is
+- [Ways to use RoamTrail](https://roamtrail.in/use-cases/): explore a city, check a street, replay a trip
 - [Features](https://roamtrail.in/features/): fog map, city coverage, timeline, fuel log, backup
 - [How it works](https://roamtrail.in/how-it-works/): setup and daily use
 - [Install and update](https://roamtrail.in/docs/install-and-update/): how to get the app
 - [RoamTrail is now on Google Play](https://roamtrail.in/blog/roamtrail-now-on-google-play/): the launch, with key facts
 - [Google Play](https://play.google.com/store/apps/details?id=com.logesh.roamtrail): the app itself
+- [How the fog map works](https://roamtrail.in/blog/how-the-fog-map-works/): what clears the fog and what does not
+- [How city coverage works](https://roamtrail.in/blog/how-city-coverage-works/): what the percentage counts
+- [What RoamTrail does not do](https://roamtrail.in/blog/what-roamtrail-does-not-do/): limits, in plain words
 - [Documentation](https://roamtrail.in/docs/): user guides
 - [Questions and answers](https://roamtrail.in/docs/faq/)
 - [Privacy Policy](https://roamtrail.in/privacy/)

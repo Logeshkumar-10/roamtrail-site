@@ -1,6 +1,7 @@
 ---
 title: 'What is RoamTrail?'
-description: 'RoamTrail is a free Android travel tracker on Google Play. It clears a fog map along the path you travel and shows how much of a city you have covered.'
+searchTitle: 'What is RoamTrail? A fog of war travel map app'
+description: 'RoamTrail is a free Android travel tracker on Google Play. It clears a fog of war map as you travel and shows how much of a city you have covered.'
 date: '2026-12-02'
 updated: '2026-12-26'
 order: 1
@@ -10,7 +11,7 @@ coverAlt: 'RoamTrail map with cleared paths, beside the title What is RoamTrail.
 docs: /docs/getting-started/
 ---
 
-**RoamTrail is a free travel tracker for Android, available on Google Play.** It records where you go once you tap Start tracking. The map starts covered in fog, and the fog clears along your path. Your history stays on your phone.
+**RoamTrail is a free travel tracker for Android, [available on Google Play](/blog/roamtrail-now-on-google-play/).** It records where you go once you tap Start tracking. The map starts covered in fog, like the fog of war in a game, and clears along your path. Your history stays on your phone.
 
 <video controls muted loop playsinline preload="none" poster="/assets/video/fog-poster.webp" aria-label="Animation: the fog on a map clears along a travelled path. Sample data.">
   <source src="/assets/video/fog-web.webm" type="video/webm">

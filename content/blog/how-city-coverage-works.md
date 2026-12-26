@@ -1,5 +1,6 @@
 ---
 title: 'How city coverage works'
+searchTitle: 'How much of my city have I travelled?'
 description: 'The coverage percentage is the length of a city''s roads and railway lines you have travelled. How to add a city, what counts, and why the number can look wrong.'
 date: '2026-12-02'
 updated: '2026-12-26'

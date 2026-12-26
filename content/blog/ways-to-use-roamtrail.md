@@ -1,5 +1,6 @@
 ---
 title: '4 ways to use RoamTrail'
+searchTitle: '4 ways to use a travel tracker app'
 description: 'Explore your city one road at a time, check a street, look back on a trip and watch fuel costs: practical ways to use RoamTrail.'
 date: '2026-12-02'
 order: 16

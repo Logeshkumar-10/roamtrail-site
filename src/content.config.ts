@@ -5,12 +5,13 @@ import { z } from 'astro/zod';
 const md = (base: string) => glob({ pattern: '*.md', base });
 const docs = defineCollection({
   loader: md('./content/docs'),
-  schema: z.object({ title: z.string(), description: z.string(), author: z.string() }),
+  schema: z.object({ title: z.string(), description: z.string(), updated: z.string(), author: z.string() }),
 });
 const blog = defineCollection({
   loader: md('./content/blog'),
   schema: z.object({
     title: z.string(),
+    searchTitle: z.string().optional(), // for search results, when the heading is too short to say enough
     description: z.string(),
     date: z.string(),
     updated: z.string().optional(),

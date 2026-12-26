@@ -1,6 +1,7 @@
 ---
 title: 'How the fog map works'
-description: 'Your RoamTrail map starts covered in fog, and each journey clears a path. What clears it, what does not, and how to check whether you know a street.'
+searchTitle: 'How a fog of war travel map works'
+description: 'A fog of war map starts covered, and each journey clears a path. What clears it, what does not, and how to check whether you know a street.'
 date: '2026-12-26'
 order: 6.5
 tags: ['fog map', 'live map', 'explore your city']
@@ -9,7 +10,7 @@ coverAlt: 'RoamTrail map with cleared paths through the fog, beside the title Ho
 docs: /docs/map/
 ---
 
-**Your RoamTrail map starts covered in fog. When you travel with recording on, the fog clears along your path and stays cleared.** Over time the clear parts show where you have been, and the covered parts show what is left to explore.
+**RoamTrail uses a fog of war map: it starts covered in fog. When you travel with recording on, the fog clears along your path and stays cleared.** Over time the clear parts show where you have been, and the covered parts show what is left to explore.
 
 <video controls muted loop playsinline preload="none" poster="/assets/video/fog-poster.webp" aria-label="Animation: the fog on a map clears along a travelled path. Sample data.">
   <source src="/assets/video/fog-web.webm" type="video/webm">

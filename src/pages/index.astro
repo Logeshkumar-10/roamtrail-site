@@ -2,7 +2,7 @@
 import Base from '../layouts/Base.astro';
 import Shot from '../components/Shot.astro';
 import Icon from '../components/Icon.astro';
-import { play, site, profiles } from '../data/site';
+import { author, play, publisher, site } from '../data/site';
 
 const features = [
   { title: 'City coverage', a: 'Add a city, town or village by name. RoamTrail shows the share of its roads and railway lines you have travelled. The figure is an estimate and depends on how complete OpenStreetMap is.', shot: 'city', alt: 'City page with a coverage ring, distance covered and most travelled roads.', link: ['/blog/how-city-coverage-works/', 'How coverage works'] },
@@ -43,20 +43,27 @@ const faq = [
 const schema = {
   '@context': 'https://schema.org',
   '@type': 'SoftwareApplication',
-  sameAs: profiles.map(([href]) => href),
   name: site.name,
   url: site.url,
   operatingSystem: 'Android',
   applicationCategory: 'TravelApplication',
+  description: 'A free Android travel tracker that clears a fog of war map along the path you travel and shows how much of a city you have covered.',
+  image: `${site.url}/assets/images/social/roamtrail-home.jpg`,
+  screenshot: ['map-mint-breeze', 'city', 'timeline-day', 'fuel'].map((name) => `${site.url}/assets/images/screens/${name}-light.webp`),
+  installUrl: 'https://play.google.com/store/apps/details?id=com.logesh.roamtrail',
+  sameAs: 'https://play.google.com/store/apps/details?id=com.logesh.roamtrail',
+  featureList: ['Fog of war map', 'City coverage percentage', 'Timeline and trip replay', 'Fuel log', 'Backup to your own OneDrive or Google Drive'],
+  inLanguage: ['en', 'ta', 'hi'],
   offers: { '@type': 'Offer', price: '0', priceCurrency: 'INR' },
-  author: { '@type': 'Person', name: site.author, url: site.portfolio },
+  author,
+  publisher,
 };
 ---
 
-<Base title="RoamTrail: fog map travel tracker for Android" description="See where you have been on a fog map and how much of your city you have covered. Free, for Android." {schema}>
+<Base title="RoamTrail: See everywhere you have been on a map" description="See everywhere you have been on a fog of war map, and how much of your city you have covered. Free on Google Play, and your history stays on your phone." {schema}>
   <section class="panel hero">
     <h1>See everywhere you have been.</h1>
-    <p class="lead">RoamTrail is a free Android travel tracker. Your map starts under fog, clears along the path you travel, and shows how much of your city you have covered. Back up to your own drive and bring your history back on a new phone.</p>
+    <p class="lead">RoamTrail is a free Android travel tracker. Its fog of war map starts covered, clears along the path you travel, and shows how much of your city you have covered. Back up to your own drive and bring your history back on a new phone.</p>
     <div class="actions">
       <a class="btn sun" href={play('home_top')}><Icon name="brand-google-play" size={20} />Get it on Google Play</a>
       <a class="btn ghost" href="/overview/">What is RoamTrail?</a>
@@ -137,6 +144,7 @@ const schema = {
     <ul class="uses">
       {uses.map(([name, text], i) => (<li><Icon name={['building-community', 'route', 'player-play', 'walk', 'search', 'gas-station'][i]} /><strong>{name}</strong><span>{text}</span></li>))}
     </ul>
+    <p><a class="more" href="/use-cases/">More ways to use RoamTrail</a></p>
   </section>
 
   <section class="wrap section center">

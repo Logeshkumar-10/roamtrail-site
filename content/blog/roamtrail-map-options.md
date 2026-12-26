@@ -1,5 +1,6 @@
 ---
 title: 'Map styles and options'
+searchTitle: 'RoamTrail map styles, colours and heat layer'
 description: 'Choose from 11 map styles, turn the map three ways, set how wide your cleared path is, and see your most used roads in RoamTrail.'
 date: '2026-12-02'
 updated: '2026-12-26'

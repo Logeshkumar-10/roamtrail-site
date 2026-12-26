@@ -1,10 +1,11 @@
 ---
 // The videos are files on this site, played only when the visitor taps play.
+import { readFileSync } from 'node:fs';
 import { getCollection, render } from 'astro:content';
 import Base from '../../layouts/Base.astro';
 import Head from '../../components/Head.astro';
 import Next from '../../components/Next.astro';
-import { play, site } from '../../data/site';
+import { author, branded, play, publisher, site } from '../../data/site';
 
 export async function getStaticPaths() {
   const videos = (await getCollection('videos')).sort((a, b) => a.data.order - b.data.order);
@@ -23,18 +24,52 @@ if (video) crumbs.push([`/videos/${video.id}/`, video.data.title]);
 const categories = [...new Set(videos.map((x) => x.data.category))];
 const groups = [['Videos', videos.filter((x) => !x.data.short)], ['Shorts', videos.filter((x) => x.data.short)]] as const;
 const abs = (path: string) => new URL(path, site.url).href;
+// The transcript file has one line per caption. A line with no full stop is a caption heading and starts a paragraph.
+const captions = v ? readFileSync(`public${v.transcript}`, 'utf8').split('\n').map((l) => l.trim()).filter(Boolean) : [];
+const heading = (l: string) => !/[.?!:,]$/.test(l) && !/roamtrail\.in$/i.test(l);
+const lines = captions.map((l) => (/[.?!:,]$/.test(l) ? l : `${l}.`));
+const transcript: { head?: string; text: string[] }[] = [];
+for (const [i, l] of captions.entries()) {
+  const last = transcript.at(-1);
+  if (heading(l)) transcript.push({ head: lines[i], text: [] });
+  else if (!last || last.text.length === 6) transcript.push({ text: [lines[i]] });
+  else last.text.push(lines[i]);
+}
+
+// The next three of the same kind, so every video is linked from others.
+const kin = videos.filter((x) => x.data.short === v?.short);
+const at = kin.findIndex((x) => x.id === video?.id);
+const more = video ? [1, 2, 3].map((n) => kin[(at + n) % kin.length]) : [];
+const about = v && `${v.description} A ${clock(v.seconds)} video with captions and transcript.`;
+const page = video && abs(`/videos/${video.id}/`);
+const schema = v && {
+  '@context': 'https://schema.org',
+  '@type': 'VideoObject',
+  name: v.title,
+  description: v.description,
+  thumbnailUrl: abs(v.thumbnail),
+  uploadDate: `${v.date}T00:00:00+05:30`,
+  duration: `PT${v.seconds}S`,
+  contentUrl: abs(v.file),
+  transcript: lines.join(' '),
+  inLanguage: 'en',
+  author,
+  publisher,
+  ...(v.chapters.length > 2 && {
+    hasPart: v.chapters.map((c, i) => ({ '@type': 'Clip', name: c.title, startOffset: c.at, endOffset: v.chapters[i + 1]?.at ?? v.seconds, url: `${page}?t=${c.at}` })),
+  }),
+};
 ---
 
-<Base title={v ? `${v.title}, video | RoamTrail` : 'Videos | RoamTrail'} description={v ? v.description : 'RoamTrail videos with captions and transcripts: a full walkthrough and short clips about setup, the fog map, trips and fuel.'} {crumbs} image={v?.thumbnail}
-  schema={v && { '@context': 'https://schema.org', '@type': 'VideoObject', name: v.title, description: v.description, thumbnailUrl: abs(v.thumbnail), uploadDate: v.date, duration: `PT${v.seconds}S`, contentUrl: abs(v.file), author: { '@type': 'Person', name: site.author, url: site.portfolio } }}>
-  <Head title={v ? v.title : 'Videos'} lead={v ? v.description : 'Short walkthroughs of RoamTrail, with captions and transcripts.'} byline={false} />
+<Base title={v ? branded(`${v.title} (video)`) : 'RoamTrail videos: setup, fog map and trip replay'} description={about ?? 'RoamTrail videos with captions and transcripts: a full walkthrough and short clips about setup, the fog map, trips and fuel.'} {crumbs} image={v?.thumbnail} imageAlt={v && `${v.title}, RoamTrail video`} {schema}>
+  <Head title={v ? v.title : 'RoamTrail videos'} lead={v ? v.description : 'Short walkthroughs of RoamTrail, with captions and transcripts.'} byline={false} />
   {video && v && Content ? (
     <article class="wrap reading sheet video-page">
       <video class:list={['player', { vertical: v.short }]} id="player" controls controlslist="nodownload" oncontextmenu="return false" preload="none" playsinline poster={v.thumbnail}>
         <source src={v.file} type="video/mp4" />
         <track kind="captions" src={v.captions.replace(/\.srt$/, '.vtt')} srclang="en" label="English" />
       </video>
-      <p>Read the <a href={v.transcript} download>transcript</a> or download the <a href={v.captions} download>captions (SRT)</a>.</p>
+      <p>Read the <a href="#transcript">transcript</a> below, or download the <a href={v.transcript} download>transcript (TXT)</a> or <a href={v.captions} download>captions (SRT)</a>.</p>
       {v.chapters.length > 2 && (
         <>
           <h2>Chapters</h2>
@@ -45,6 +80,10 @@ const abs = (path: string) => new URL(path, site.url).href;
       <ul>{v.takeaways.map((t) => <li>{t}</li>)}</ul>
       <h2>About this video</h2>
       <Content />
+      <h2 id="transcript">Transcript</h2>
+      {transcript.map((t) => <p>{t.head && <strong>{t.head} </strong>}{t.text.join(' ')}</p>)}
+      <h2>More videos</h2>
+      <ul>{more.map((x) => <li><a href={`/videos/${x.id}/`}>{x.data.title}</a></li>)}</ul>
       <h2>Credits</h2>
       <ul>{v.credits.map((c) => <li>{c}</li>)}</ul>
       <p class="fine">Credits for the whole site are on the <a href="/credits/">Credits page</a>.</p>
@@ -56,9 +95,9 @@ const abs = (path: string) => new URL(path, site.url).href;
       {groups.map(([name, list]) => list.length > 0 && (
         <section>
           <h2>{name}</h2>
-          <ul class:list={['cards', name === 'Shorts' ? 'shorts' : 'three']}>{list.map((x) => (
+          <ul class:list={['cards', name === 'Shorts' ? 'shorts' : 'three']}>{list.map((x, i) => (
             <li data-category={x.data.category} data-short={x.data.short ? '' : undefined}>
-              <img src={x.data.thumbnail} alt="" loading="lazy" />
+              <img src={`/assets/images/thumbs/videos-${x.id}.webp`} alt="" width={x.data.short ? 400 : 720} height={x.data.short ? 711 : 405} loading={i < 3 && !x.data.short ? 'eager' : 'lazy'} />
               <h3><a href={`/videos/${x.id}/`}>{x.data.title}</a></h3>
               <p>{x.data.description}</p>
               <p>{x.data.category}, {clock(x.data.seconds)}</p>
@@ -71,6 +110,9 @@ const abs = (path: string) => new URL(path, site.url).href;
   <Next related={[[v?.docs ?? '/docs/', 'Related guide'], [v?.blog ?? play('explore'), v?.blog ? 'Related post' : 'Get it on Google Play']]} />
   <script>
     const player = document.querySelector<HTMLVideoElement>('#player');
+    // Search results can link to a chapter with ?t=seconds. It starts there once the visitor taps play.
+    const from = Number(new URLSearchParams(location.search).get('t'));
+    if (player && from > 0) player.currentTime = from;
     document.querySelectorAll<HTMLButtonElement>('[data-at]').forEach((b) => b.addEventListener('click', () => {
       if (!player) return;
       player.currentTime = Number(b.dataset.at);

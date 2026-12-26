@@ -1,5 +1,6 @@
 ---
 title: 'How to save and replay a trip'
+searchTitle: 'How to save and replay a road trip on a map'
 description: 'Save a holiday as a trip, start it before you leave or create it later from past dates, then replay the route on the map.'
 date: '2026-12-02'
 updated: '2026-12-26'

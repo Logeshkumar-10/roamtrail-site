@@ -1,5 +1,6 @@
 ---
 title: 'How to correct a journey'
+searchTitle: 'How to correct a journey in RoamTrail'
 description: 'RoamTrail guesses whether a journey was walking, driving, train or metro, or a flight. Here is how to fix a wrong guess for one journey or a whole day.'
 date: '2026-12-02'
 order: 9

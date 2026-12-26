@@ -13,7 +13,7 @@ const items = [
 ];
 ---
 
-<Base title="RoamTrail resources" description="RoamTrail resources: user guides, short videos with transcripts and blog posts about installing and using the Android app." crumbs={[['/resources/', 'Resources']]}>
+<Base title="RoamTrail resources: guides, videos and blog" description="RoamTrail resources: user guides, short videos with transcripts and blog posts about installing and using the Android app." crumbs={[['/resources/', 'Resources']]}>
   <Head title="Resources" lead="Everything that helps you learn RoamTrail." />
   <section class="wrap">
     <ul class="cards">{items.map(([href, name, text]) => (<li><Icon name={href === '/docs/' ? 'book' : href === '/videos/' ? 'video' : 'news'} /><h2><a href={href}>{name}</a></h2><p>{text}</p></li>))}</ul>

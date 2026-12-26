@@ -1,5 +1,6 @@
 ---
 title: 'Where your travel history is kept'
+searchTitle: 'Private travel tracker: where history is kept'
 description: 'Your travel history stays on your phone, and in your own cloud drive only if you turn on backup. What leaves the phone, and how to export or delete it.'
 date: '2026-12-02'
 updated: '2026-12-26'

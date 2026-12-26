@@ -1,5 +1,6 @@
 ---
 title: 'How the Timeline works'
+searchTitle: 'How the travel Timeline works'
 description: 'The RoamTrail Timeline keeps every journey by day, month, year or all time. How to find a day, filter by vehicle, and see one journey on the map.'
 date: '2026-12-26'
 order: 7.5
