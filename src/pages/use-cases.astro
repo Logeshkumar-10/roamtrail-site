@@ -2,6 +2,7 @@
 import Base from '../layouts/Base.astro';
 import Head from '../components/Head.astro';
 import Faq from '../components/Faq.astro';
+import { play } from '../data/site';
 import Next from '../components/Next.astro';
 import Icon from '../components/Icon.astro';
 import Email from '../components/Email.astro';
@@ -45,7 +46,7 @@ const icons = ['building-community', 'route', 'player-play', 'walk', 'search', '
     <Email subject="RoamTrail for an organisation" label="Ask about organisation use" />
   </section>
   <Faq items={[['Can I keep a trip separately?', 'Yes. Start and end a trip, or create one from past dates. Journeys in a saved trip keep full detail.']]} />
-  <Next next={['/privacy-and-data/', 'Privacy and data']} related={[['/download/', 'Download RoamTrail'], ['/features/', 'Features']]} />
+  <Next next={['/privacy-and-data/', 'Privacy and data']} related={[[play('explore'), 'Get it on Google Play'], ['/features/', 'Features']]} />
 </Base>
 <style>
   h3 { font-size: 1.1875rem; }

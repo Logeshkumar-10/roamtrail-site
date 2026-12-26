@@ -2,6 +2,7 @@
 import Base from '../layouts/Base.astro';
 import Head from '../components/Head.astro';
 import Faq from '../components/Faq.astro';
+import { play } from '../data/site';
 import Next from '../components/Next.astro';
 import Shot from '../components/Shot.astro';
 import Icon from '../components/Icon.astro';
@@ -66,5 +67,5 @@ const flow = [
     ['Do I need an account?', 'No. An account is needed only if you turn on backup, with Microsoft or Google.'],
     ['Does it work without a car?', 'Yes. You can skip the vehicle step during setup, or choose Passenger or Walking.'],
   ]} />
-  <Next next={['/features/', 'See the features']} related={[['/download/', 'Download RoamTrail'], ['/docs/getting-started/', 'Getting started guide']]} />
+  <Next next={['/features/', 'See the features']} related={[[play('explore'), 'Get it on Google Play'], ['/docs/getting-started/', 'Getting started guide']]} />
 </Base>

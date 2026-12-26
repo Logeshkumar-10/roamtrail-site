@@ -13,7 +13,7 @@ docs: /docs/getting-started/
 
 ## Before you start
 
-You need an Android phone with Android 7.0 or newer and a 64-bit ARM processor, which most recent phones have. You must be 18 or older. You install it from the [download page](/download/). The steps, and what to do if your phone asks to allow the install, are in [Install and update](/docs/install-and-update/).
+You need an Android phone with Android 7.0 or newer and a 64-bit ARM processor, which most recent phones have. You must be 18 or older. You install it from [Google Play](https://play.google.com/store/apps/details?id=com.logesh.roamtrail&utm_source=site_blog&utm_campaign=roamtrail_site). The steps, and what to do if your phone asks to allow the install, are in [Install and update](/docs/install-and-update/).
 
 ## What are the four setup screens?
 
@@ -81,7 +81,7 @@ Check that location is set to **Allow all the time** and that Home says it is re
 
 ### Will I lose my trips when I update?
 
-No, if you install the new file over the old one without uninstalling.
+No. Update in Google Play and your trips stay.
 
 ### Can I change my choices later?
 
@@ -89,6 +89,6 @@ Yes. The language, vehicle, map and tracking choices all live in Settings. See t
 
 ## Next steps
 
-[Download RoamTrail](/download/) and follow the [full getting started guide](/docs/getting-started/). Which vehicle will you add first?
+Get RoamTrail on [Google Play](https://play.google.com/store/apps/details?id=com.logesh.roamtrail&utm_source=site_blog&utm_campaign=roamtrail_site) and follow the [full getting started guide](/docs/getting-started/). Which vehicle will you add first?
 
 Related posts: [Install RoamTrail on Android](/blog/install-roamtrail-on-android/), [Keep RoamTrail recording](/blog/keep-roamtrail-recording/), [Using RoamTrail without a car](/blog/roamtrail-without-a-car/).

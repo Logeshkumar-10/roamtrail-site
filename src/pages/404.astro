@@ -1,10 +1,11 @@
 ---
 import Base from '../layouts/Base.astro';
 import Head from '../components/Head.astro';
+import { play } from '../data/site';
 import Next from '../components/Next.astro';
 ---
 
 <Base title="Page not found | RoamTrail" description="This page does not exist." noindex>
   <Head title="Page not found" lead="There is nothing at this address. Try one of these." byline={false} />
-  <Next next={['/', 'Go to Home']} related={[['/docs/', 'Documentation'], ['/download/', 'Download'], ['/support/', 'Support']]} />
+  <Next next={['/', 'Go to Home']} related={[['/docs/', 'Documentation'], [play('explore'), 'Get it on Google Play'], ['/support/', 'Support']]} />
 </Base>

@@ -3,6 +3,7 @@ import Base from '../layouts/Base.astro';
 import Head from '../components/Head.astro';
 import Blocks from '../components/Blocks.astro';
 import Faq from '../components/Faq.astro';
+import { play } from '../data/site';
 import Next from '../components/Next.astro';
 ---
 
@@ -20,5 +21,5 @@ import Next from '../components/Next.astro';
     ['Does it recognise train rides?', 'It guesses driving, walking, or train and metro from how you move, and you can correct it. The guess can be wrong.'],
     ['Does it give directions?', 'No. RoamTrail records where you have been. It does not guide you.'],
   ]} />
-  <Next next={['/how-it-works/', 'How it works']} related={[['/docs/', 'Documentation'], ['/download/', 'Download RoamTrail']]} />
+  <Next next={['/how-it-works/', 'How it works']} related={[['/docs/', 'Documentation'], [play('explore'), 'Get it on Google Play']]} />
 </Base>

@@ -1,45 +1,39 @@
 ---
 title: 'Install and update RoamTrail'
-description: 'Download the RoamTrail APK, allow the install on Android, and update without losing your trips.'
-updated: '13 December 2026'
+description: 'Get RoamTrail from Google Play, keep it up to date, and move over from an earlier file install.'
+updated: '26 December 2026'
 author: 'Logeshkumar Sivakumar'
 ---
 
 # Install and update RoamTrail
 
-Download one file (an APK) from the [releases page](https://github.com/Logeshkumar-10/roamtrail-releases/releases) and open it on your phone. You need Android 7.0 or newer and a 64-bit ARM phone, which most recent phones are. The download is about 61 MB.
+RoamTrail is free on Google Play. You need Android 7.0 or newer and a 64-bit ARM phone, which most recent phones are.
+
+<p class="actions"><a class="btn" href="https://play.google.com/store/apps/details?id=com.logesh.roamtrail&utm_source=site_guides&utm_campaign=roamtrail_site">Get it on Google Play</a></p>
 
 ## Install the app
 
-An APK is the file that installs an Android app. Your phone asks for your permission before it installs one from a browser.
+1. On your Android phone, tap the button above, or search for RoamTrail in Google Play.
+2. Tap **Install**.
+3. Open RoamTrail and follow [Getting started](/docs/getting-started/).
 
-1. On your Android phone, open the [releases page](https://github.com/Logeshkumar-10/roamtrail-releases/releases) and download `RoamTrail-<version>.apk`. Use Wi-Fi if your mobile data is limited.
-2. Open the downloaded file.
-3. If Android says it can't install from this source, open the settings it offers and turn on **install unknown apps** for your browser or file manager. On Android 7.1 or older, this is **Unknown sources** under **Settings** > **Security**.
-4. Open the file again and install it.
-5. Your phone may warn you or offer to scan the app, because it was installed from a file. Choose **Scan app** and follow the result. Only install a file from the releases page above.
-6. Afterwards, turn **install unknown apps** off again.
+RoamTrail asks for each permission only when a feature needs it. See [Permissions and battery settings](/docs/permissions-and-battery/).
 
 ## Update the app
 
-An update is a newer version of the app, with new features or fixes. A file you install yourself doesn't update itself, so you get new versions yourself.
+An update is a newer version of the app, with new features or fixes. Update RoamTrail in Google Play, like your other apps. Your trips and settings stay.
 
-Download the newer APK and install it over the old one. Your trips and settings stay. Don't uninstall first, because that removes your data from the phone.
+## If you installed RoamTrail from a file
 
-## Check the download
+Earlier versions were installed from a downloaded file (an APK). To move to Google Play:
 
-A checksum is a fingerprint of a file. If yours matches the one on the release page, the file arrived complete and unchanged. This step is optional.
-
-Each release page shows a SHA-256 checksum for its file. On Windows, run this in PowerShell in the folder with the file, and compare the result:
-
-```powershell
-Get-FileHash .\RoamTrail-<version>.apk -Algorithm SHA256
-```
+1. Back up first: open **Settings** > **Backup**, sign in and tap **Back up now**. Wait until the backup shows as done.
+2. Open RoamTrail in Google Play and tap **Update** or **Install**.
+3. If Google Play can't install it over your version, uninstall RoamTrail, then install it from Google Play. **Uninstalling removes your data from the phone**, so do this only after the backup is done.
+4. If you uninstalled, choose **Restore my backup** when the app opens, and sign in with the same account.
 
 ## If something goes wrong
 
-- **"App not installed":** check you have free space, Android 7.0 or newer and a 64-bit ARM phone, then download the file again.
-- **"Package appears to be invalid":** the download may be damaged. Delete it and download it again. If it fails again, try another browser.
-- **"Restricted by Advanced Protection":** your phone has Advanced Protection turned on, which blocks installing apps from a file. This is your own security setting. If you choose to turn it off to install or update, turn it on again afterwards.
-- **Your phone offers only to stop the install:** don't force it. Check that the file came from the releases page, and tell us using the contact on that page.
+- **You can't find RoamTrail in Google Play:** use the button above. Google Play may say the app isn't available for your phone or country.
+- **The install stops:** check you have free space and a working connection, then try again.
 

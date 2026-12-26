@@ -2,6 +2,7 @@
 import Base from '../layouts/Base.astro';
 import Head from '../components/Head.astro';
 import Faq from '../components/Faq.astro';
+import { play } from '../data/site';
 import Next from '../components/Next.astro';
 import Icon from '../components/Icon.astro';
 
@@ -64,5 +65,5 @@ const stays = [
     ['What Google data is used?', 'Only the hidden app folder for your backup, if you choose Google.'],
     ['How do I delete it?', 'In the app, open Settings, Storage, then Delete my data. The delete page explains the rest.'],
   ]} />
-  <Next next={['/download/', 'Download RoamTrail']} related={[['/privacy/', 'Privacy Policy'], ['/delete-data/', 'How to delete your data']]} />
+  <Next next={[play('explore'), 'Get it on Google Play']} related={[['/privacy/', 'Privacy Policy'], ['/delete-data/', 'How to delete your data']]} />
 </Base>

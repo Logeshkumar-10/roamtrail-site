@@ -1,67 +1,49 @@
 ---
 title: 'How to install RoamTrail on Android'
-description: 'Download the RoamTrail APK, allow the install, answer the security warning, and fix "App not installed" if it appears.'
+description: 'Install RoamTrail from Google Play, keep it up to date, and move over safely if you first installed it from a file.'
 date: '2026-12-02'
 order: 3
-tags: ['install', 'APK', 'Android']
+tags: ['install', 'Google Play', 'Android']
 cover: /assets/images/blog/install-roamtrail-on-android-cover.jpg
 coverAlt: 'RoamTrail first start choices, new or restore, beside the title How to install RoamTrail on Android.'
 docs: /docs/install-and-update/
 ---
 
-**To install RoamTrail, download one file (an APK) from the releases page and open it on your phone.** Android asks for your permission before it installs a file from your browser. You need Android 7.0 or newer and a 64-bit ARM phone, which most recent phones are. The download is about 61 MB.
+**To install RoamTrail, open it in Google Play on your Android phone and tap Install.** It is free, and for people aged 18 or older. You need Android 7.0 or newer and a 64-bit ARM phone, which most recent phones are.
 
-<video class="wide" controls preload="none" playsinline poster="/assets/video/app-resources.jpg" aria-label="Video: where to read the guides and download RoamTrail at roamtrail.in.">
-  <source src="/assets/video/app-resources.mp4" type="video/mp4">
-</video>
-
-_Guides and download, at roamtrail.in. About 30 seconds, with music._
-
-Open the [video page](/videos/app-resources/) for chapters, captions, a transcript and credits.
+<p class="actions"><a class="btn" href="https://play.google.com/store/apps/details?id=com.logesh.roamtrail&utm_source=site_blog&utm_campaign=roamtrail_site">Get it on Google Play</a></p>
 
 ## How do I install it?
 
-1. On your phone, open the [download page](/download/) and download `RoamTrail-<version>.apk`. Use Wi-Fi if your mobile data is limited.
-2. Open the downloaded file.
-3. If Android says it cannot install from this source, open the settings it offers and turn on **install unknown apps** for your browser or file manager. On Android 7.1 or older this is **Unknown sources** under **Settings** > **Security**.
-4. Open the file again and install it.
-5. If your phone warns you or offers to scan the app, choose **Scan app** and follow the result.
-6. Afterwards, turn **install unknown apps** off again.
-
-Only install a file from the official releases page.
-
-## Why does my phone warn me?
-
-You installed it from a file, so your phone treats it as an unknown source. If it offers only to stop the install, do not force it. Check that the file came from the releases page, and use the contact on that page.
+1. On your phone, tap the button above, or search for RoamTrail in Google Play.
+2. Tap **Install**.
+3. Open RoamTrail and follow the four setup screens. Nothing is recorded until you tap **Start tracking**.
 
 ## How do I update RoamTrail?
 
-A file you install yourself does not update itself, so you get new versions yourself. Download the newer APK and install it over the old one. Your trips and settings stay. **Do not uninstall first**, because that removes your data from the phone.
+Update it in Google Play, like your other apps. Your trips and settings stay.
+
+## What if I installed it from a file?
+
+Earlier versions were installed from a downloaded file (an APK). **Back up before you change anything**, because uninstalling removes your data from the phone.
+
+1. Open **Settings** > **Backup**, sign in and tap **Back up now**. Wait until the backup shows as done.
+2. Open RoamTrail in Google Play and tap **Update** or **Install**.
+3. If Google Play cannot install it over your version, uninstall RoamTrail and install it from Google Play.
+4. If you uninstalled, choose **Restore my backup** when the app opens, and sign in with the same account.
+
+More in [How to back up and restore RoamTrail](/blog/back-up-and-restore-roamtrail/).
 
 ## What if the install fails?
 
-- **"App not installed":** check you have free space, Android 7.0 or newer and a 64-bit ARM phone. Then download the file again.
-- **"App not installed as package appears to be invalid":** the download may be damaged. A file can have the right size and still be incomplete. Delete it and download it again. If it fails again, try another browser or another network.
-
-## How can I check that the file arrived whole?
-
-Each release page shows a **SHA-256 checksum**, a fingerprint of the file. If yours matches, the file arrived complete and unchanged. On Windows, run this in PowerShell in the folder with the file:
-
-```powershell
-Get-FileHash .\RoamTrail-<version>.apk -Algorithm SHA256
-```
-
-This step is optional.
+- **You cannot find RoamTrail:** use the button above. Google Play may say the app is not available for your phone or country.
+- **The install stops:** check you have free space and a working connection, then try again.
 
 ## Questions people ask
 
-### Where do I get the file?
-
-From the official releases page, linked on the [download page](/download/). See [Install and update](/docs/install-and-update/).
-
 ### Will I lose my trips when I update?
 
-No, if you install the new file over the old one without uninstalling.
+No. An update in Google Play keeps your trips and settings.
 
 ### Does it work on my phone?
 
@@ -73,4 +55,4 @@ Yes, and for people aged 18 or older.
 
 ## Next steps
 
-After installing, follow [How to set up RoamTrail](/blog/getting-started-with-roamtrail/), or go to the [download page](/download/). Did the file install on your first try?
+After installing, follow [How to set up RoamTrail](/blog/getting-started-with-roamtrail/). The full guide is [Install and update](/docs/install-and-update/). Which vehicle will you add first?

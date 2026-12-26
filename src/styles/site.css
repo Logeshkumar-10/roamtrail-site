@@ -255,6 +255,9 @@ article.wrap.sheet { max-width: 52rem; margin-bottom: 2.5rem; }
 .foot ul { list-style: none; padding: 0; margin: 0; }
 .foot ul.follow { display: flex; flex-wrap: wrap; column-gap: 0.25rem; margin: 0.5rem 0 0 -9px; }
 .foot .follow a { min-width: 44px; justify-content: center; }
+/* Google asks for clear space of a quarter of the badge height. */
+.foot .playbadge { display: inline-block; margin: 0.75rem 0 11px; }
+.foot .playbadge img { display: block; }
 .foot li a { display: inline-flex; align-items: center; min-height: 44px; }
 .foot-end { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.5rem 2rem; margin-top: 2.5rem; padding-top: 1.25rem; border-top: 1px solid var(--veil-line); font-size: 0.875rem; }
 .foot-end p { margin: 0; }

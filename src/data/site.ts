@@ -5,8 +5,11 @@ export const site = {
   author: 'Logeshkumar Sivakumar',
   email: 'elogu2001@outlook.com',
   portfolio: 'https://logeshkumar-10.github.io/',
-  releases: 'https://github.com/Logeshkumar-10/roamtrail-releases/releases',
 };
+
+// The Google Play listing. `source` says which part of the site was tapped: Play Console shows it as "UTM source".
+export const play = (source: 'header' | 'home_top' | 'home_end' | 'footer' | 'explore' | 'videos' | 'beta') =>
+  `https://play.google.com/store/apps/details?id=com.logesh.roamtrail&utm_source=site_${source}&utm_campaign=roamtrail_site`;
 
 // RoamTrail's own accounts: shown in the footer and on Contact, and named in the home page's structured data.
 export const profiles = [
@@ -31,7 +34,7 @@ export const resourcesNav = [
 ];
 
 export const footerGroups = [
-  ['Product', [['/overview/', 'Overview'], ['/features/', 'Features'], ['/how-it-works/', 'How it works'], ['/use-cases/', 'Use cases'], ['/download/', 'Download']]],
+  ['Product', [['/overview/', 'Overview'], ['/features/', 'Features'], ['/how-it-works/', 'How it works'], ['/use-cases/', 'Use cases']]],
   ['Resources', [['/docs/', 'Documentation'], ['/docs/faq/', 'Questions and answers'], ['/docs/what-changed/', 'Release notes'], ['/credits/', 'Credits']]],
   ['Support', [['/support/', 'Support'], ['/contact/', 'Contact'], ['/feedback/', 'Feedback'], ['/about/', 'About']]],
   ['Legal', [['/privacy/', 'Privacy Policy'], ['/terms/', 'Terms of Use'], ['/delete-data/', 'Delete your data']]],

@@ -3,7 +3,7 @@ import Base from '../layouts/Base.astro';
 import Head from '../components/Head.astro';
 import Next from '../components/Next.astro';
 import { legal } from '../lib/legal';
-import { site } from '../data/site';
+import { play, site } from '../data/site';
 
 const text = await legal('TERMS');
 // The published "Last updated" line belongs with the title, not alone at the top of the card.
@@ -18,5 +18,5 @@ const html = dated ? text.replace(dated[0], '') : text;
   <article class="wrap reading sheet">
     <Fragment set:html={html} />
   </article>
-  <Next related={[['/privacy/', 'Privacy Policy'], ['/download/', 'Download RoamTrail']]} />
+  <Next related={[['/privacy/', 'Privacy Policy'], [play('explore'), 'Get it on Google Play']]} />
 </Base>

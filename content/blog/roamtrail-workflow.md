@@ -84,6 +84,6 @@ A journey appears after you stop for a short while, or when you stop tracking. I
 
 ## Next steps
 
-Try it: [download RoamTrail](/download/) and start with [Getting started](/blog/getting-started-with-roamtrail/). What is the first trip you want to see on your map?
+Try it: get RoamTrail on [Google Play](https://play.google.com/store/apps/details?id=com.logesh.roamtrail&utm_source=site_blog&utm_campaign=roamtrail_site) and start with [Getting started](/blog/getting-started-with-roamtrail/). What is the first trip you want to see on your map?
 
 Related posts: [Keep RoamTrail recording](/blog/keep-roamtrail-recording/), [Save a trip and replay it](/blog/save-and-replay-trips/), [Back up and restore RoamTrail](/blog/back-up-and-restore-roamtrail/).

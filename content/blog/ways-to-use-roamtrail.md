@@ -71,4 +71,4 @@ Yes, for people aged 18 or older, on Android.
 
 ## Next steps
 
-Read [What is RoamTrail?](/blog/what-is-roamtrail/) or [download the app](/download/). Which of these will you try first?
+Read [What is RoamTrail?](/blog/what-is-roamtrail/) or get the app on [Google Play](https://play.google.com/store/apps/details?id=com.logesh.roamtrail&utm_source=site_blog&utm_campaign=roamtrail_site). Which of these will you try first?

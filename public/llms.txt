@@ -7,7 +7,8 @@
 - [Overview](https://roamtrail.in/overview/): what RoamTrail is
 - [Features](https://roamtrail.in/features/): fog map, city coverage, timeline, fuel log, backup
 - [How it works](https://roamtrail.in/how-it-works/): setup and daily use
-- [Download](https://roamtrail.in/download/): latest APK, checksum and install steps
+- [Install and update](https://roamtrail.in/docs/install-and-update/): how to get the app
+- [Google Play](https://play.google.com/store/apps/details?id=com.logesh.roamtrail): the app itself
 - [Documentation](https://roamtrail.in/docs/): user guides
 - [Questions and answers](https://roamtrail.in/docs/faq/)
 - [Privacy Policy](https://roamtrail.in/privacy/)

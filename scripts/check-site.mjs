@@ -6,7 +6,7 @@ import { join } from 'node:path';
 const walk = (dir) => readdirSync(dir, { withFileTypes: true }).flatMap((e) => (e.isDirectory() ? walk(join(dir, e.name)) : [join(dir, e.name)]));
 const files = walk('dist').map((f) => f.replaceAll('\\', '/').slice(5));
 const routeOf = (f) => '/' + f.replace(/index\.html$/, '');
-const pages = new Map(files.filter((f) => f.endsWith('.html')).map((f) => [routeOf(f), readFileSync(join('dist', f), 'utf8')]));
+const pages = new Map(files.filter((f) => f.endsWith('.html')).map((f) => [routeOf(f), readFileSync(join('dist', f), 'utf8')]).filter(([, html]) => !html.includes('http-equiv="refresh"'))); // a redirect is not a page
 const problems = [];
 const fail = (route, text) => problems.push(`${route}: ${text}`);
 
@@ -89,7 +89,7 @@ if (process.argv.includes('--records')) {
   const parent = (r) => (r === '/' || r === '/404.html' ? '' : r.replace(/[^/]+\/$/, ''));
   const inbound = (r) => routes.filter((f) => f !== r && info.get(f).links.has(r));
   const some = (list) => (list.length > 6 ? `${list.slice(0, 6).join(', ')} and ${list.length - 6} more` : list.join(', '));
-  const top = ['/overview/', '/resources/', '/download/', '/support/', '/privacy/', '/about/', '/contact/', '/credits/'];
+  const top = ['/overview/', '/resources/', '/support/', '/privacy/', '/about/', '/contact/', '/credits/'];
   writeFileSync('docs/SITE_MAP.md', `# Site map
 
 Written by \`scripts/check-site.mjs --records\`. Do not edit by hand.
@@ -113,6 +113,7 @@ ${routes.map((r) => `| ${r} | ${parent(r)} | ${depth.get(r) ?? ''} | ${some(inbo
     [/images\/blog\//, 'Blog cover made from a sample data screenshot'],
     [/assets\/video\//, 'RoamTrail animation with sample data, music-free web version'],
     [/icons\//, 'RoamTrail logo'],
+    [/google-play-badge/, 'Official Google Play badge by Google, cropped to its edge'],
   ];
   const html = [...pages.values()].join('\n');
   const assets = walk('public/assets').map((f) => f.replaceAll('\\', '/').slice(6)).map((path) => {
@@ -123,7 +124,7 @@ ${routes.map((r) => `| ${r} | ${parent(r)} | ${depth.get(r) ?? ''} | ${some(inbo
   writeFileSync('ASSETS.md', `# Assets and page search record
 
 Written by \`scripts/check-site.mjs --records\`. Do not edit by hand.
-All files are RoamTrail's own, all rights reserved. Fonts: Inter and Plus Jakarta Sans, SIL OFL 1.1, from the Fontsource packages. Map data in screenshots © OpenStreetMap contributors, tiles © OpenMapTiles.
+All files are RoamTrail's own, all rights reserved, except the Google Play badge. Fonts: Inter and Plus Jakarta Sans, SIL OFL 1.1, from the Fontsource packages. Map data in screenshots © OpenStreetMap contributors, tiles © OpenMapTiles.
 
 ## Files
 
