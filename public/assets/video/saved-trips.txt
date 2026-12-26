@@ -12,5 +12,5 @@ Save A Trip
 Group journeys, such as a holiday, before you leave or from past dates.
 Replay In Full Screen
 Distance covered, speed and time change as your vehicle marker moves.
-Visit us at roamtrail.in
-Documentation, support and the app download are on our website.
+RoamTrail is now on Google Play
+Guides and support at RoamTrail.in

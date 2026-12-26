@@ -6,5 +6,5 @@ Set The Cleared Path Width
 For walking and driving, on new tracks.
 Most Used Roads
 Turn on the heat layer. Darker roads are the ones you drove more often.
-Visit us at roamtrail.in
-Documentation, support and the app download are on our website.
+RoamTrail is now on Google Play
+Guides and support at RoamTrail.in

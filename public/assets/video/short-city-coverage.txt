@@ -4,5 +4,5 @@ Draw any shape
 Add as many corners as you like. Only roads inside count.
 Check it as you go
 The figure depends on how complete OpenStreetMap is.
-Visit us at roamtrail.in
-Documentation, support and the app download are on our website.
+RoamTrail is now on Google Play
+Guides and support at RoamTrail.in

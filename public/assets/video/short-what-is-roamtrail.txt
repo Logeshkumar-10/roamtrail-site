@@ -6,5 +6,5 @@ See city coverage
 The share of a city's roads and rail you covered.
 History stays on your phone
 Backup to your own drive is optional.
-Visit us at roamtrail.in
-Documentation, support and the app download are on our website.
+RoamTrail is now on Google Play
+Guides and support at RoamTrail.in

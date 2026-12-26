@@ -30,5 +30,5 @@ Export trips as GPX or GeoJSON, or delete your data, under Storage.
 
 7
 00:00:50,500 --> 00:00:53,500
-Visit us at roamtrail.in
-Documentation, support and the app download are on our website.
+RoamTrail is now on Google Play
+Guides and support at RoamTrail.in

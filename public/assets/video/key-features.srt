@@ -30,5 +30,5 @@ The journey type is a guess. Change the vehicle or way of travel.
 
 7
 00:00:52,000 --> 00:00:55,000
-Visit us at roamtrail.in
-Documentation, support and the app download are on our website.
+RoamTrail is now on Google Play
+Guides and support at RoamTrail.in
