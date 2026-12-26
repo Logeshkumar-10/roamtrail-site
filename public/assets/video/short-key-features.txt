@@ -10,5 +10,5 @@ Fuel costs
 Mileage and cost per kilometre from your fills.
 11 map styles
 Pick your colours, or make your own.
-Visit us at roamtrail.in
-Documentation, support and the app download are on our website.
+RoamTrail is now on Google Play
+Guides and support at RoamTrail.in

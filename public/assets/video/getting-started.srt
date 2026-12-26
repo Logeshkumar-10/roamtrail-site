@@ -25,5 +25,5 @@ You confirm your age and accept the terms when you tap Get started.
 
 6
 00:00:42,500 --> 00:00:45,500
-Visit us at roamtrail.in
-Documentation, support and the app download are on our website.
+RoamTrail is now on Google Play
+Guides and support at RoamTrail.in

@@ -6,5 +6,5 @@ A Small Notification Shows
 While RoamTrail records, you can always see that it is on.
 GPS Accuracy Varies
 A weak signal can leave gaps or make your path wander.
-Visit us at roamtrail.in
-Documentation, support and the app download are on our website.
+RoamTrail is now on Google Play
+Guides and support at RoamTrail.in

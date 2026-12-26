@@ -1,10 +1,10 @@
 ---
-title: 'Guides and app download'
-description: 'Read the RoamTrail guides and download the free Android app at roamtrail.in. A short video showing where to find both.'
+title: 'Guides and Google Play'
+description: 'Read the RoamTrail guides and get the free Android app on Google Play. A short video showing where to find both.'
 date: '2026-12-01'
 category: 'Getting started'
 short: false
-seconds: 13
+seconds: 27
 order: 12
 file: /assets/video/app-resources.mp4
 thumbnail: /assets/video/app-resources.jpg
@@ -12,12 +12,12 @@ captions: /assets/video/app-resources.srt
 transcript: /assets/video/app-resources.txt
 chapters:
   - { at: 0, title: 'Intro' }
-  - { at: 3, title: 'Guides and app download' }
-  - { at: 10, title: 'Get the app' }
+  - { at: 3, title: 'Guides and Google Play' }
+  - { at: 24, title: 'Get the app' }
 takeaways:
-  - 'Documentation and downloads are at roamtrail.in.'
-  - 'Install the downloaded file from your phone.'
-  - 'Your phone may ask you to allow the install.'
+  - 'Documentation is at roamtrail.in.'
+  - 'The app is free on Google Play.'
+  - 'It is for 64-bit ARM phones, ages 18 and over.'
 docs: /docs/install-and-update/
 blog: /blog/install-roamtrail-on-android/
 credits:
@@ -27,7 +27,7 @@ credits:
 
 **What you will see.** The documentation on roamtrail.in and where to get the app.
 
-**What you gain.** You know where the guides and the download are.
+**What you gain.** You know where the guides are and where to get the app.
 
 The screens show sample data.
 

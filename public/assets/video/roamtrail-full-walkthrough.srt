@@ -275,5 +275,17 @@ Ready to try it?
 Visit us on our website to read the documentation.
 
 70
-00:04:58,506 --> 00:04:59,765
+00:04:58,635 --> 00:05:00,469
+Then get the app on Google Play.
+
+71
+00:05:00,819 --> 00:05:01,645
+It's free.
+
+72
+00:05:03,635 --> 00:05:05,799
+Install it, set it up, and start tracking.
+
+73
+00:05:06,149 --> 00:05:07,407
 See you on the road.
