@@ -5,9 +5,9 @@ import Icon from '../components/Icon.astro';
 import { play, site, profiles } from '../data/site';
 
 const features = [
-  { title: 'City coverage', a: 'Add a city, town or village by name. RoamTrail shows the share of its roads and railway lines you have travelled. The figure is an estimate and depends on how complete OpenStreetMap is.', shot: 'city', alt: 'City page with a coverage ring, distance covered and most travelled roads.', link: ['/docs/coverage/', 'How coverage works'] },
-  { title: 'Timeline and trips', a: 'The Timeline shows journeys by day, month, year or all time, with the route on a map, replay and saved trips. RoamTrail guesses driving, walking or train, and you can correct it.', shot: 'timeline-day', alt: 'Timeline for one day with its route, a note and journeys.', link: ['/docs/timeline-and-trips/', 'How the Timeline works'] },
-  { title: 'Fuel log', a: 'Record fills for each vehicle and see mileage and cost per kilometre. You can read a receipt with the camera on your phone and check the values before saving. The photo is not kept.', shot: 'fuel', alt: 'Fuel log with recent fills, litres, spend and mileage.', link: ['/docs/fuel-log/', 'How the fuel log works'] },
+  { title: 'City coverage', a: 'Add a city, town or village by name. RoamTrail shows the share of its roads and railway lines you have travelled. The figure is an estimate and depends on how complete OpenStreetMap is.', shot: 'city', alt: 'City page with a coverage ring, distance covered and most travelled roads.', link: ['/blog/how-city-coverage-works/', 'How coverage works'] },
+  { title: 'Timeline and trips', a: 'The Timeline shows journeys by day, month, year or all time, with the route on a map, replay and saved trips. RoamTrail guesses driving, walking or train, and you can correct it.', shot: 'timeline-day', alt: 'Timeline for one day with its route, a note and journeys.', link: ['/blog/how-the-timeline-works/', 'How the Timeline works'] },
+  { title: 'Fuel log', a: 'Record fills for each vehicle and see mileage and cost per kilometre. You can read a receipt with the camera on your phone and check the values before saving. The photo is not kept.', shot: 'fuel', alt: 'Fuel log with recent fills, litres, spend and mileage.', link: ['/blog/roamtrail-fuel-log/', 'How the fuel log works'] },
 ];
 const mapDetails = [
   ['Clears anywhere you go', 'The fog lifts along your path on roads, grounds and trails.'],
@@ -94,7 +94,7 @@ const schema = {
           <dl class="details">
             {mapDetails.map(([name, text]) => (<div><dt>{name}</dt><dd>{text}</dd></div>))}
           </dl>
-          <a class="more" href="/docs/map/">How the map works</a>
+          <a class="more" href="/blog/how-the-fog-map-works/">How the fog map works</a>
         </div>
         <Shot name="heat" alt="Map with roads coloured by how often they were driven, with a colour legend." />
       </article>
@@ -127,7 +127,7 @@ const schema = {
       <dl class="details">
         {replayDetails.map(([name, text]) => (<div><dt>{name}</dt><dd>{text}</dd></div>))}
       </dl>
-      <p><a class="more" href="/docs/saved-trips-and-replay/">How trips and replay work</a></p>
+      <p><a class="more" href="/blog/save-and-replay-trips/">How trips and replay work</a></p>
     </div>
     <Shot name="replay-full" alt="A card with date, time and vehicle over the map, and a bar showing 4.3 of 7.2 kilometres at 32 kilometres per hour." />
   </section>
@@ -159,7 +159,7 @@ const schema = {
     </dl>
     <div class="center">
       <p>Microsoft and Google accounts can both back up.</p>
-      <p><a class="more" href="/docs/backup-and-restore/">How backup and restore work</a></p>
+      <p><a class="more" href="/blog/back-up-and-restore-roamtrail/">How backup and restore work</a></p>
     </div>
   </section>
 
@@ -182,17 +182,17 @@ const schema = {
     <h2>Common questions</h2>
     <div class="faq">
       {faq.map(([q, a]) => (<><h3>{q}</h3><p>{a}</p></>))}
-      <p><a class="more" href="/docs/faq/">More questions and answers</a></p>
+      <p><a class="more" href="/blog/what-is-roamtrail/">More about RoamTrail</a></p>
     </div>
   </section>
 
   <section class="panel closing" data-related>
     <div>
       <h2>Ready to look around?</h2>
-      <p class="lead">Read the guides, or get the app.</p>
+      <p class="lead">Read the blog, or get the app.</p>
       <div class="actions">
         <a class="btn sun" href={play('home_end')}><Icon name="brand-google-play" size={20} />Get it on Google Play</a>
-        <a class="btn ghost" href="/docs/">Read the guides</a>
+        <a class="btn ghost" href="/blog/">Read the blog</a>
       </div>
     </div>
     <div class="creator">

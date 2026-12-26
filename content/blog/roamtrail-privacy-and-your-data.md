@@ -2,6 +2,7 @@
 title: 'Where your travel history is kept'
 description: 'Your travel history stays on your phone, and in your own cloud drive only if you turn on backup. What leaves the phone, and how to export or delete it.'
 date: '2026-12-02'
+updated: '2026-12-26'
 order: 12
 tags: ['privacy', 'your data', 'privacy zones']
 cover: /assets/images/blog/roamtrail-privacy-and-your-data-cover.jpg
@@ -33,14 +34,34 @@ Some features need the internet. This table lists what each sends, and when.
 
 ## How can I protect places that matter to me?
 
-A **home zone** shows no most-used-roads colour inside it, and you choose its size and whether the fog stays cleared. A **never record zone** saves nothing while you are inside. Points already saved are not deleted. Add one from **Settings** > **Home and privacy zones**, with **Use last position** or **Pick on map**.
+With a zone, a circle you place on the map. There are two kinds:
+
+| | Home zone | Never-record zone |
+| --- | --- | --- |
+| Are journeys recorded inside? | Yes | No, nothing is saved while you are inside |
+| Heat colour on roads | Not shown inside | Nothing new to show |
+| Fog | You choose whether it stays cleared | Does not clear inside |
+| Good for | Your own home, which would otherwise stand out on the map | A place you want no record of at all |
+
+A never-record zone works from the moment you add it. Points already saved are not deleted.
+
+To add one, open **Settings** > **Home and privacy zones**, then tap **Use last position** or **Pick on map**. You can change its name and size later, or remove it.
 
 <picture>
   <source media="not all" data-dark srcset="/assets/images/docs/zones-dark.webp">
   <img src="/assets/images/docs/zones-light.webp" alt="Home and never record zones." width="320">
 </picture>
 
-_Home and privacy zones. Sample data._
+_Home and privacy zones. Sample data. In the picture: (1) homes, (2) never-record zones._
+
+<video class="wide" controls preload="none" playsinline poster="/assets/video/settings.jpg" aria-label="Video: a tour of RoamTrail Settings, including home and never record zones, backup, export and delete.">
+  <source src="/assets/video/settings.mp4" type="video/mp4">
+  <track kind="captions" src="/assets/video/settings.vtt" srclang="en" label="English">
+</video>
+
+_A tour of Settings, including privacy zones. About 55 seconds, with music._
+
+Open the [video page](/videos/settings/) for chapters, captions, a transcript and credits.
 
 ## What are my choices?
 

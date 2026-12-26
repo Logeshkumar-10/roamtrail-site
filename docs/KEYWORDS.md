@@ -13,6 +13,9 @@ Guides use the question headings on each page; their keyword is the page title.
 | /resources/ | Where can I learn RoamTrail? | RoamTrail guides |
 | /support/ | How do I get help? | RoamTrail support |
 | /blog/ | What can I read about RoamTrail? | RoamTrail blog |
+| /blog/how-the-fog-map-works/ | How does the fog map work? | fog map travel tracker |
+| /blog/how-the-timeline-works/ | How does the RoamTrail Timeline work? | travel history timeline |
+| /blog/what-roamtrail-does-not-do/ | What are the limits of RoamTrail? | RoamTrail limitations |
 | /blog/what-is-roamtrail/ | What is RoamTrail? | what is RoamTrail |
 | /blog/roamtrail-workflow/ | How does RoamTrail work, step by step? | RoamTrail workflow |
 | /blog/getting-started-with-roamtrail/ | How do I set up RoamTrail? | getting started with RoamTrail |

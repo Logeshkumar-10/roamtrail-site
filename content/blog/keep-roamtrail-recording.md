@@ -14,6 +14,7 @@ docs: /docs/permissions-and-battery/
 
 <video class="wide" controls preload="none" playsinline poster="/assets/video/how-it-works.jpg" aria-label="Video: while it records, RoamTrail shows a small notification and keeps working with the screen locked.">
   <source src="/assets/video/how-it-works.mp4" type="video/mp4">
+  <track kind="captions" src="/assets/video/how-it-works.vtt" srclang="en" label="English">
 </video>
 
 _How trip recording works. About 40 seconds, with music._
@@ -48,6 +49,13 @@ Battery saving closes apps running in the background. It saves power, but it can
 1. In RoamTrail, open **Settings** > **Tracking**.
 2. Tap **Open battery settings** or **Open app settings**.
 3. Let RoamTrail run in the background without limits. The option may be called **Unrestricted** or **Don't optimise**.
+
+<picture>
+  <source media="not all" data-dark srcset="/assets/images/docs/tracking-dark.webp">
+  <img src="/assets/images/docs/tracking-light.webp" alt="Tracking status, permissions and battery help." width="320">
+</picture>
+
+_Settings, Tracking. Sample data. In the picture: (1) Start tracking, (2) battery help, (3) check past journeys._
 
 ## Are there extra switches on my phone brand?
 

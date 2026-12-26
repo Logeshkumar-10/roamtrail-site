@@ -58,6 +58,7 @@ _One day in the Timeline. Sample data._
 
 <video class="wide" controls preload="none" playsinline poster="/assets/video/roamtrail-workflow.jpg" aria-label="Video: the four steps. Set up, start tracking, travel, look back.">
   <source src="/assets/video/roamtrail-workflow.mp4" type="video/mp4">
+  <track kind="captions" src="/assets/video/roamtrail-workflow.vtt" srclang="en" label="English">
 </video>
 
 _How RoamTrail works in 4 steps. About 35 seconds, with music._

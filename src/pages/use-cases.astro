@@ -8,12 +8,12 @@ import Icon from '../components/Icon.astro';
 import Email from '../components/Email.astro';
 
 const ideas = [
-  ['Explore your own city', 'Add your city and pick a road you have not taken yet.', '/docs/cities-and-travel-mode/'],
-  ['See your usual routes', 'Turn on the heat layer to spot the roads you drive most.', '/docs/map/'],
-  ['Look back on a trip', 'Save a trip, then replay its route from the Timeline.', '/docs/saved-trips-and-replay/'],
-  ['Remember your walks', 'Walking clears fog too, even away from roads.', '/docs/coverage/'],
-  ['Check a street', 'See on your map whether you have already been down it.', '/docs/map/'],
-  ['Watch your fuel costs', 'Log fills for your own vehicle and see the cost per kilometre.', '/docs/fuel-log/'],
+  ['Explore your own city', 'Add your city and pick a road you have not taken yet.', '/blog/how-city-coverage-works/'],
+  ['See your usual routes', 'Turn on the heat layer to spot the roads you drive most.', '/blog/roamtrail-map-options/#what-is-the-heat-layer'],
+  ['Look back on a trip', 'Save a trip, then replay its route from the Timeline.', '/blog/save-and-replay-trips/'],
+  ['Remember your walks', 'Walking clears fog too, even away from roads.', '/blog/roamtrail-without-a-car/'],
+  ['Check a street', 'See on your map whether you have already been down it.', '/blog/how-the-fog-map-works/#how-do-i-check-whether-i-have-been-down-a-street'],
+  ['Watch your fuel costs', 'Log fills for your own vehicle and see the cost per kilometre.', '/blog/roamtrail-fuel-log/'],
 ];
 // Ideas only. The current terms cover personal, non-commercial use, and the page says so.
 const teams = [
@@ -30,7 +30,7 @@ const icons = ['building-community', 'route', 'player-play', 'walk', 'search', '
   <section class="wrap section">
     <h2>For yourself</h2>
     <ul class="cards three">
-      {ideas.map(([name, text, href], i) => (<li><Icon name={icons[i]} /><h3>{name}</h3><p>{text}</p><a href={href} aria-label={`Read the guide: ${name}`}>Read the guide</a></li>))}
+      {ideas.map(([name, text, href], i) => (<li><Icon name={icons[i]} /><h3>{name}</h3><p>{text}</p><a href={href} aria-label={`Read more: ${name}`}>Read more</a></li>))}
     </ul>
   </section>
 

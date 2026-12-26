@@ -95,6 +95,7 @@ These are possible uses, not claims about current users. RoamTrail is built for 
 
 <video class="wide" controls preload="none" playsinline poster="/assets/video/key-features.jpg" aria-label="Video: city coverage, vehicles, fuel mileage, most used roads and correcting a journey.">
   <source src="/assets/video/key-features.mp4" type="video/mp4">
+  <track kind="captions" src="/assets/video/key-features.vtt" srclang="en" label="English">
 </video>
 
 _Key features. About 55 seconds, with music._

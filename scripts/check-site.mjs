@@ -19,6 +19,7 @@ const internal = (route, href) => {
   return url.hostname === 'roamtrail.in' && url.protocol === 'https:' ? url : null;
 };
 
+const BLOG_FIRST = ['/', '/features/', '/overview/', '/how-it-works/', '/use-cases/'];
 const info = new Map();
 for (const [route, html] of pages) {
   const links = new Set();
@@ -46,6 +47,8 @@ for (const [route, html] of pages) {
   if (!special && !html.includes('aria-label="Breadcrumb"')) fail(route, 'no breadcrumb');
   const related = html.match(/<(aside|section)[^>]*data-related[\s\S]*?<\/\1>/)?.[0];
   if (!related || !hrefs(related).length) fail(route, 'no related links');
+  // The main pages explain through the blog; the blog leads on to the guides. The top menu and footer sit outside <main>.
+  if (BLOG_FIRST.includes(route) && hrefs(html.match(/<main[\s\S]*<\/main>/)[0]).some((h) => h.startsWith('/docs/'))) fail(route, 'links to Documentation: link to a blog post instead');
   info.set(route, { title, description, h1: one(html, /<h1[^>]*>([\s\S]*?)<\/h1>/), links, faq: [...html.matchAll(/<h[23][^>]*>([^<]*\?)<\/h[23]>/g)].map((m) => decode(m[1])) });
 }
 
