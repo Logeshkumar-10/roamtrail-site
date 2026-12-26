@@ -35,5 +35,5 @@ const day = (d: string) => new Date(d).toLocaleDateString('en-GB', { day: 'numer
   ) : (
     <section class="wrap"><ul class="cards three">{posts.map((p) => <li><img class="cover" src={p.data.cover} alt={p.data.coverAlt} width="1200" height="627" loading="lazy" /><h2><a href={`/blog/${p.id}/`}>{p.data.title}</a></h2><p>{p.data.description}</p></li>)}</ul></section>
   )}
-  <Next related={[[post?.data.docs ?? '/docs/', 'Related guide'], [play('explore'), 'Get it on Google Play']]} />
+  <Next next={[post?.data.docs ?? '/docs/', post ? 'Read the full guide' : 'Read the guides']} related={[[play('explore'), 'Get it on Google Play']]} />
 </Base>

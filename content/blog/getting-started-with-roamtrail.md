@@ -64,6 +64,7 @@ These are possible uses, not claims about current users.
 
 <video class="wide" controls preload="none" playsinline poster="/assets/video/getting-started.jpg" aria-label="Video: the four setup screens, from language to allowing location all the time.">
   <source src="/assets/video/getting-started.mp4" type="video/mp4">
+  <track kind="captions" src="/assets/video/getting-started.vtt" srclang="en" label="English">
 </video>
 
 _How to set up RoamTrail. About 45 seconds, with music._

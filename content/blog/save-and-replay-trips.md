@@ -2,6 +2,7 @@
 title: 'How to save and replay a trip'
 description: 'Save a holiday as a trip, start it before you leave or create it later from past dates, then replay the route on the map.'
 date: '2026-12-02'
+updated: '2026-12-26'
 order: 8
 tags: ['trips', 'replay', 'timeline']
 cover: /assets/images/blog/save-and-replay-trips-cover.jpg
@@ -13,11 +14,26 @@ docs: /docs/saved-trips-and-replay/
 
 <video class="wide" controls preload="none" playsinline poster="/assets/video/saved-trips.jpg" aria-label="Video: the Timeline shows all time, year, month or day; a trip is saved and its route is replayed. Sample data.">
   <source src="/assets/video/saved-trips.mp4" type="video/mp4">
+  <track kind="captions" src="/assets/video/saved-trips.vtt" srclang="en" label="English">
 </video>
 
 _Timeline and saved trips. About 40 seconds, with music. Sample data._
 
 Open the [video page](/videos/saved-trips/) for chapters, captions, a transcript and credits.
+
+## Journey or trip: what is the difference?
+
+A journey is one drive or walk, and RoamTrail records it for you. A trip is a group of journeys that you save, such as a holiday. Trips are optional.
+
+A made-up example: a long weekend by the sea.
+
+| When | What you do | What happens |
+| --- | --- | --- |
+| Friday evening, before you leave | Tap **Start trip** and name it "Weekend by the sea" | Every journey from now on joins the trip |
+| Saturday and Sunday | Nothing | Drives and walks are added by themselves |
+| Sunday, at the hotel | Tap **Open and replay** | You see the trip so far, while it is still running |
+| Monday, back home | Tap **End trip** and confirm | The trip is saved with its dates, journeys and distance |
+| Any time later | Tap **Open and replay**, then play | The marker travels the whole weekend again |
 
 ## How do I start a trip?
 
@@ -27,7 +43,7 @@ Start it before you leave. Journeys from then until you end it join the trip.
 2. Tap **Start trip**, enter a **Trip name**, and tap **Start trip** again.
 3. When you are back, tap **End trip** on the **Saved trips** tab or on Home, then confirm.
 
-While a trip is running, you cannot start or create another one.
+While a trip is running, you cannot start or create another one. You can tap **Open and replay** to see it so far.
 
 ## What if I forgot to start one?
 
@@ -39,7 +55,7 @@ Make one afterwards. Journeys on the days you choose are added.
 4. To use only part of those days, change the **Start time** and **End time**.
 5. Tap **Create trip**.
 
-Older days that only have a simplified route cannot be used.
+A journey is added if it starts between those times. Older days that only have a simplified route cannot be used, so save a trip you care about within 3 months, or [keep full detail for longer](/docs/storage-and-history/).
 
 ## How do I replay a route?
 
@@ -47,7 +63,7 @@ Older days that only have a simplified route cannot be used.
 2. Drag the bar to any moment. Marks show where each journey starts.
 3. Tap the speed to change it.
 
-The bar shows the distance so far out of the whole route, with the time and speed. **Full screen** puts the date and vehicle on a card over the map, and you can capture it with your phone's screen recorder.
+The bar shows the distance so far out of the whole route, with the time and the speed recorded at that moment. On a trip of several days it shows the date and time instead of the speed. **Full screen** puts the date and vehicle on a card over the map, and you can capture it with your phone's screen recorder.
 
 <picture>
   <source media="not all" data-dark srcset="/assets/images/docs/trip-replay-dark.webp">

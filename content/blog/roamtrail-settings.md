@@ -55,6 +55,7 @@ Version, credits, open-source licences, the privacy policy, the terms, and a sho
 
 <video class="wide" controls preload="none" playsinline poster="/assets/video/settings.jpg" aria-label="Video: a tour of RoamTrail Settings.">
   <source src="/assets/video/settings.mp4" type="video/mp4">
+  <track kind="captions" src="/assets/video/settings.vtt" srclang="en" label="English">
 </video>
 
 _A tour of Settings. About 55 seconds, with music._

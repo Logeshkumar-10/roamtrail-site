@@ -18,7 +18,7 @@ takeaways:
   - 'A small pointer shows your heading in North-up or Free.'
   - 'Looking at the map records nothing. Only Start tracking does.'
 docs: /docs/map/
-blog: /blog/roamtrail-map-options/
+blog: /blog/how-the-fog-map-works/
 credits:
   - 'Music: track 557576 by gr0za on Pixabay (Pixabay Content License).'
   - 'Map data © OpenStreetMap contributors (ODbL). Map tiles by OpenFreeMap © OpenMapTiles.'
@@ -32,4 +32,4 @@ The screens show sample data.
 
 Read more: [Map](/docs/map/).
 
-Related post: [Map styles and options](/blog/roamtrail-map-options/).
+Related post: [How the fog map works](/blog/how-the-fog-map-works/).

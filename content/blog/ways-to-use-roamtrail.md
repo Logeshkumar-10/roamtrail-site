@@ -13,6 +13,7 @@ docs: /docs/map/
 
 <video class="wide" controls preload="none" playsinline poster="/assets/video/use-cases.jpg" aria-label="Video: explore your city, check a street, look back on a trip and watch fuel costs. Sample data.">
   <source src="/assets/video/use-cases.mp4" type="video/mp4">
+  <track kind="captions" src="/assets/video/use-cases.vtt" srclang="en" label="English">
 </video>
 
 _Ways to use RoamTrail. About 35 seconds, with music._

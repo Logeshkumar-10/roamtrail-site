@@ -2,6 +2,7 @@
 title: 'Map styles and options'
 description: 'Choose from 11 map styles, turn the map three ways, set how wide your cleared path is, and see your most used roads in RoamTrail.'
 date: '2026-12-02'
+updated: '2026-12-26'
 order: 11
 tags: ['map styles', 'map settings', 'heat layer']
 cover: /assets/images/blog/roamtrail-map-options-cover.jpg
@@ -49,7 +50,24 @@ _Map settings. Sample data._
 
 ## What is the heat layer?
 
-It colours roads by how often you drove them, so your most used roads stand out. Darker roads are the ones you drove more often. In **Map settings**, switch on **Show how often I drove (heat)** and choose how it counts. Walking and train rides add no heat, and neither do your home zones.
+It colours roads by how often you drove them, so your most used roads stand out. Darker roads are the ones you drove more often. Walking and train rides add no heat, and neither do your home zones.
+
+To switch it on, tap **Map settings** on the Map and turn on **Show how often I drove (heat)**. Then choose what to **Count by**:
+
+| Count by | What it counts | Good for |
+| --- | --- | --- |
+| Journeys | How many separate journeys used the road | Your regular routes |
+| Days | On how many different days you drove it | Habits, such as the way to work |
+| Passes | Every time you went along it, even twice in one journey | Roads you go up and down often |
+
+<picture>
+  <source media="not all" data-dark srcset="/assets/images/docs/heat-dark.webp">
+  <img src="/assets/images/docs/heat-light.webp" alt="Map with roads coloured by how often they were driven." width="320">
+</picture>
+
+_The heat layer. Sample data. In the picture: (1) colour legend._
+
+The legend shows how many times each colour stands for. Say you drive to work and back by the same road, five days a week. The road soon turns dark. If a parallel road stays pale or under fog, you have found one to try. The [fog map](/blog/how-the-fog-map-works/) shows where you have been, and the heat layer shows how often.
 
 <video controls muted loop playsinline preload="none" poster="/assets/video/frequent-poster.webp" aria-label="Animation: repeated journeys make often driven roads darker. Sample data.">
   <source src="/assets/video/frequent-web.webm" type="video/webm">
@@ -62,12 +80,14 @@ _Often driven roads get darker. Sample data._
 
 - **Read your map at a glance.** Pick the style that is easiest on your eyes, in light or dark.
 - **See what matters to you.** A wide brush for long drives, a narrow one for walks.
+- **Keep your bearings.** North-up suits looking back at home. Heading-up suits a quick look while someone else drives.
 - **Find your habits.** The heat layer shows the roads you use most, and the ones you do not.
 
 ## Can I see it in action?
 
 <video class="wide" controls preload="none" playsinline poster="/assets/video/map-options.jpg" aria-label="Video: eleven map styles, three ways to turn the map and the width of the cleared path.">
   <source src="/assets/video/map-options.mp4" type="video/mp4">
+  <track kind="captions" src="/assets/video/map-options.vtt" srclang="en" label="English">
 </video>
 
 _Map styles and options. About 35 seconds, with music._

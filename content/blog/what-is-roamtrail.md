@@ -63,6 +63,7 @@ These are possible uses, not claims about who uses the app today. RoamTrail is a
 
 <video class="wide" controls preload="none" playsinline poster="/assets/video/what-is-roamtrail.jpg" aria-label="Video: what RoamTrail is. A free travel tracker for Android whose map fog clears as you go.">
   <source src="/assets/video/what-is-roamtrail.mp4" type="video/mp4">
+  <track kind="captions" src="/assets/video/what-is-roamtrail.vtt" srclang="en" label="English">
 </video>
 
 _What is RoamTrail. About 30 seconds, with music._
