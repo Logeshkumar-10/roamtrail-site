@@ -93,4 +93,4 @@ No. A receipt or note photo is read on the phone and not kept, and a spoken note
 
 Read [Getting started](/docs/getting-started/) or get RoamTrail on [Google Play](https://play.google.com/store/apps/details?id=com.logesh.roamtrail&utm_source=site_blog&utm_campaign=roamtrail_site). Which road in your city would you try first?
 
-Related posts: [How to install RoamTrail on Android](/blog/install-roamtrail-on-android/), [Where your travel history is kept](/blog/roamtrail-privacy-and-your-data/), [4 ways to use RoamTrail](/blog/ways-to-use-roamtrail/).
+Related posts: [How to see everywhere you have been on a map](/blog/see-everywhere-you-have-been-on-a-map/), [How to install RoamTrail on Android](/blog/install-roamtrail-on-android/), [Where your travel history is kept](/blog/roamtrail-privacy-and-your-data/), [4 ways to use RoamTrail](/blog/ways-to-use-roamtrail/).

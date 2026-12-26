@@ -13,6 +13,7 @@ Guides use the question headings on each page; their search title and descriptio
 | /resources/ | Where can I learn RoamTrail? | RoamTrail guides |
 | /support/ | How do I get help? | RoamTrail support |
 | /blog/ | What can I read about RoamTrail? | RoamTrail blog |
+| /blog/see-everywhere-you-have-been-on-a-map/ | How do I see everywhere I have been on a map? | see everywhere you have been on a map |
 | /blog/how-the-fog-map-works/ | How does the fog map work? | fog of war travel map |
 | /blog/how-the-timeline-works/ | How does the RoamTrail Timeline work? | travel history timeline |
 | /blog/what-roamtrail-does-not-do/ | What are the limits of RoamTrail? | RoamTrail limitations |

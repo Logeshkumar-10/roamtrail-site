@@ -79,7 +79,7 @@ Open the [video page](/videos/short-live-map/) for chapters, captions, a transcr
 
 _The Map screen. Sample data. In the picture: (1) your vehicle, tap to change it, (2) Map settings, (3) go to your location._
 
-A covered street means no recording there, which is not always the same as never having been there. Travel from before you installed the app, or while recording was off, is not on the map.
+A covered street means no recording there, which is not always the same as never having been there. Travel from before you installed the app, or while recording was off, is not on the map. [How to see everywhere you have been on a map](/blog/see-everywhere-you-have-been-on-a-map/) shows how to build a complete picture from today.
 
 ## What is the difference between fog and city coverage?
 
