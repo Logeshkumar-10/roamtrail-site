@@ -1,5 +1,6 @@
 ---
 title: 'Keep recording with the screen locked'
+searchTitle: 'Keep RoamTrail recording with the screen locked'
 description: 'Allow location all the time and turn off battery limits for RoamTrail, with extra switches for Samsung, Xiaomi, OnePlus, Oppo and Vivo phones.'
 date: '2026-12-02'
 updated: '2026-12-26'

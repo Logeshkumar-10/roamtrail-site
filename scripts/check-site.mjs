@@ -34,11 +34,16 @@ for (const [route, html] of pages) {
   }
   for (const m of html.matchAll(/(?:src|srcset)="(\/[^"\s]+)"/g)) if (!existsSync(join('dist', m[1]))) fail(route, `missing file ${m[1]}`);
 
+  for (const m of html.matchAll(/\s(?:src|srcset|poster)="([^"]*)"/g)) if (!/^(\/|https:\/\/)/.test(m[1])) fail(route, `file address does not start with / ${m[1]}`);
+
   const title = one(html, /<title>([\s\S]*?)<\/title>/);
   const description = one(html, /<meta name="description" content="([^"]*)"/);
   const h1 = html.match(/<h1[\s>]/g)?.length ?? 0;
   if (!title) fail(route, 'no title');
   if (!description) fail(route, 'no description');
+  // Search results cut longer text; very short text says too little.
+  if (!html.includes('content="noindex"') && (title.length < 20 || title.length > 65)) fail(route, `title is ${title.length} characters: ${title}`);
+  if (!html.includes('content="noindex"') && (description.length < 100 || description.length > 160)) fail(route, `description is ${description.length} characters`);
   if (h1 !== 1) fail(route, `${h1} H1 headings`);
   if (!html.includes('rel="canonical"')) fail(route, 'no canonical');
   for (const img of html.match(/<img\s[^>]*>/g) ?? []) if (!/\salt(=|\s|>)/.test(img)) fail(route, `image without alt ${img.slice(0, 80)}`);
@@ -110,6 +115,7 @@ ${routes.map((r) => `| ${r} | ${parent(r)} | ${depth.get(r) ?? ''} | ${some(inbo
 
   const sources = [
     [/screens\//, 'App screenshot with sample data'],
+    [/images\/thumbs\//, 'Smaller copy of a blog cover or video thumbnail'],
     [/images\/docs\//, 'Guide picture with sample data'],
     [/logeshkumar/, "Owner's photograph, backdrop removed, used with permission"],
     [/social\//, 'Link preview made from a sample data screenshot'],

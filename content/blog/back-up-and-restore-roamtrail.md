@@ -1,5 +1,6 @@
 ---
 title: 'How to back up and restore'
+searchTitle: 'How to back up and restore RoamTrail'
 description: 'Back up your RoamTrail history to your own OneDrive or Google Drive, choose how often, and restore it on a new phone.'
 date: '2026-12-02'
 updated: '2026-12-26'

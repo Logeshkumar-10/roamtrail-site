@@ -2,7 +2,8 @@
 import { getCollection, getEntry, render } from 'astro:content';
 import { marked } from 'marked';
 import Base from '../../layouts/Base.astro';
-import { play } from '../../data/site';
+import { author, branded, play, publisher, site } from '../../data/site';
+import { guides } from '../../data/search';
 import Next from '../../components/Next.astro';
 import { lastChanged } from '../../data/updated';
 
@@ -41,11 +42,22 @@ const next = list[at + 1];
 const [, lead = '', ...help] = intro.trim().split(/\n\n+/);
 const crumbs: [string, string][] = [['/resources/', 'Resources'], ['/docs/', 'Documentation']];
 if (!home) crumbs.push([`/docs/${id}/`, doc.data.title]);
-const name = home ? 'RoamTrail documentation' : doc.data.title;
-const title = `${name}${name.includes('RoamTrail') ? '' : ' | RoamTrail'}`;
+if (!guides[id]) throw new Error(`No search title for the guide "${id}": add it to src/data/search.ts`);
+const [title, description] = guides[id];
+const schema = !home && {
+  '@context': 'https://schema.org',
+  '@type': 'TechArticle',
+  headline: doc.data.title,
+  description,
+  dateModified: new Date(`${doc.data.updated} UTC`).toISOString().slice(0, 10),
+  mainEntityOfPage: new URL(`/docs/${id}/`, site.url).href,
+  inLanguage: 'en',
+  author,
+  publisher,
+};
 ---
 
-<Base title={title} description={doc.data.description} {crumbs}>
+<Base title={branded(title)} {description} {crumbs} schema={schema || undefined}>
   <div class="wrap doc">
     <nav aria-label="Guides">
       <details class="guides">

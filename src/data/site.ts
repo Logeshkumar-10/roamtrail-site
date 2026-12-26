@@ -19,6 +19,20 @@ export const profiles = [
 ] as const;
 
 // Address, name, icon.
+// Search titles name the app once, and leave it out when the title would be cut.
+export const branded = (title: string) => (title.includes('RoamTrail') || title.length > 53 ? title : `${title} | RoamTrail`);
+
+// Who publishes the site, for structured data.
+export const publisher = {
+  '@type': 'Organization',
+  '@id': `${site.url}/#publisher`,
+  name: site.name,
+  url: `${site.url}/`,
+  logo: { '@type': 'ImageObject', url: `${site.url}/apple-touch-icon.png` },
+  sameAs: profiles.map(([href]) => href),
+};
+export const author = { '@type': 'Person', name: site.author, url: site.portfolio };
+
 export const productNav = [
   ['/overview/', 'Overview', 'info-circle'],
   ['/features/', 'Features', 'layout-grid'],

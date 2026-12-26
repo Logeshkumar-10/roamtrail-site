@@ -1,10 +1,10 @@
 # Target question and primary keyword per page
 
-Guides use the question headings on each page; their keyword is the page title.
+Guides use the question headings on each page; their search title and description are in src/data/search.ts.
 
 | Page | Target question | Primary keyword |
 | --- | --- | --- |
-| / | What is RoamTrail? | fog of war travel tracker |
+| / | Where have I been, on a map? | see everywhere you have been on a map, fog of war travel tracker |
 | /overview/ | Who is RoamTrail for? | personal travel tracker |
 | /features/ | What can RoamTrail do? | travel tracker features |
 | /how-it-works/ | How does RoamTrail work? | how fog map tracking works |
@@ -13,7 +13,7 @@ Guides use the question headings on each page; their keyword is the page title.
 | /resources/ | Where can I learn RoamTrail? | RoamTrail guides |
 | /support/ | How do I get help? | RoamTrail support |
 | /blog/ | What can I read about RoamTrail? | RoamTrail blog |
-| /blog/how-the-fog-map-works/ | How does the fog map work? | fog map travel tracker |
+| /blog/how-the-fog-map-works/ | How does the fog map work? | fog of war travel map |
 | /blog/how-the-timeline-works/ | How does the RoamTrail Timeline work? | travel history timeline |
 | /blog/what-roamtrail-does-not-do/ | What are the limits of RoamTrail? | RoamTrail limitations |
 | /blog/what-is-roamtrail/ | What is RoamTrail? | what is RoamTrail |
@@ -24,7 +24,7 @@ Guides use the question headings on each page; their keyword is the page title.
 | /blog/roamtrail-key-features/ | What can RoamTrail do? | RoamTrail key features |
 | /blog/install-roamtrail-on-android/ | How do I install RoamTrail on Android? | install RoamTrail |
 | /blog/keep-roamtrail-recording/ | How do I keep RoamTrail recording with the screen locked? | RoamTrail background recording battery |
-| /blog/how-city-coverage-works/ | How does the RoamTrail coverage percentage work? | city coverage percentage tracker |
+| /blog/how-city-coverage-works/ | How does the RoamTrail coverage percentage work? | how much of my city have I travelled |
 | /blog/save-and-replay-trips/ | How do I save and replay a trip? | save and replay trips map |
 | /blog/correct-a-journey-in-roamtrail/ | How do I correct a wrong journey type? | correct journey type RoamTrail |
 | /blog/roamtrail-fuel-log/ | How do I see my mileage and cost per kilometre? | fuel log mileage cost per km app |

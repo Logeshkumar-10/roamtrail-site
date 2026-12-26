@@ -233,6 +233,8 @@ article.wrap.sheet { max-width: 52rem; margin-bottom: 2.5rem; }
 .sheet strong { font-weight: 500; }
 .sheet picture, .sheet #body > img, .sheet #body > p > img { display: flex; justify-content: center; margin-top: 1.25rem; padding: 1.25rem; background: var(--bg); border-radius: 20px; }
 .sheet img, .sheet picture img { width: auto; max-width: 170px; margin: 0 auto; border-radius: 18px; }
+/* A wide picture, not a phone screen. */
+.sheet img[src$="/play-install.webp"] { max-width: min(340px, 100%); }
 .sheet #body > img { width: 100%; max-width: 66ch; max-height: 360px; object-fit: contain; }
 /* Pictures, wide clips, tables and captions share the full width, so their edges and centres line up. */
 .sheet > :is(picture, .wide, table, .tablewrap, p:has(> em:only-child)), .sheet #body > :is(picture, .wide, table, .tablewrap, p:has(> em:only-child)) { max-width: none; }

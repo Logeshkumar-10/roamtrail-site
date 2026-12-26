@@ -8,12 +8,12 @@ import Icon from '../components/Icon.astro';
 import Email from '../components/Email.astro';
 
 const ideas = [
-  ['Explore your own city', 'Add your city and pick a road you have not taken yet.', '/blog/how-city-coverage-works/'],
-  ['See your usual routes', 'Turn on the heat layer to spot the roads you drive most.', '/blog/roamtrail-map-options/#what-is-the-heat-layer'],
-  ['Look back on a trip', 'Save a trip, then replay its route from the Timeline.', '/blog/save-and-replay-trips/'],
-  ['Remember your walks', 'Walking clears fog too, even away from roads.', '/blog/roamtrail-without-a-car/'],
-  ['Check a street', 'See on your map whether you have already been down it.', '/blog/how-the-fog-map-works/#how-do-i-check-whether-i-have-been-down-a-street'],
-  ['Watch your fuel costs', 'Log fills for your own vehicle and see the cost per kilometre.', '/blog/roamtrail-fuel-log/'],
+  ['Explore your own city', 'Add your city and pick a road you have not taken yet.', '/blog/how-city-coverage-works/', 'How city coverage works'],
+  ['See your usual routes', 'Turn on the heat layer to spot the roads you drive most.', '/blog/roamtrail-map-options/#what-is-the-heat-layer', 'What the heat layer shows'],
+  ['Look back on a trip', 'Save a trip, then replay its route from the Timeline.', '/blog/save-and-replay-trips/', 'How to save and replay a trip'],
+  ['Remember your walks', 'Walking clears fog too, even away from roads.', '/blog/roamtrail-without-a-car/', 'Using RoamTrail on foot'],
+  ['Check a street', 'See on your map whether you have already been down it.', '/blog/how-the-fog-map-works/#how-do-i-check-whether-i-have-been-down-a-street', 'How to check a street'],
+  ['Watch your fuel costs', 'Log fills for your own vehicle and see the cost per kilometre.', '/blog/roamtrail-fuel-log/', 'How the fuel log works'],
 ];
 // Ideas only. The current terms cover personal, non-commercial use, and the page says so.
 const teams = [
@@ -25,12 +25,12 @@ const teams = [
 const icons = ['building-community', 'route', 'player-play', 'walk', 'search', 'gas-station'];
 ---
 
-<Base title="Ways to use RoamTrail" description="Ideas for using RoamTrail to explore your city, see your usual routes and look back on trips, for yourself and organisations." crumbs={[['/overview/', 'Overview'], ['/use-cases/', 'Use cases']]}>
-  <Head title="Use cases" lead="Ideas for using RoamTrail, for yourself and for organisations. They are not claims about how people use it today." />
+<Base title="Ways to use RoamTrail to explore your city" description="Ideas for using RoamTrail: explore your city road by road, check a street, see your usual routes, replay a trip, remember walks and watch fuel costs." crumbs={[['/overview/', 'Overview'], ['/use-cases/', 'Use cases']]}>
+  <Head title="Ways to use RoamTrail" lead="Ideas for using RoamTrail, for yourself and for organisations. They are not claims about how people use it today." />
   <section class="wrap section">
     <h2>For yourself</h2>
     <ul class="cards three">
-      {ideas.map(([name, text, href], i) => (<li><Icon name={icons[i]} /><h3>{name}</h3><p>{text}</p><a href={href} aria-label={`Read more: ${name}`}>Read more</a></li>))}
+      {ideas.map(([name, text, href, link], i) => (<li><Icon name={icons[i]} /><h3>{name}</h3><p>{text}</p><a href={href}>{link}</a></li>))}
     </ul>
   </section>
 

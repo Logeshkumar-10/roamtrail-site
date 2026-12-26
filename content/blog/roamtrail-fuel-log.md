@@ -1,5 +1,6 @@
 ---
 title: 'Fuel log: mileage and cost'
+searchTitle: 'Fuel log app: mileage and cost per km'
 description: 'Log each fill, scan a receipt on your phone, and see fuel consumption and cost per kilometre for each vehicle in RoamTrail.'
 date: '2026-12-02'
 updated: '2026-12-26'
