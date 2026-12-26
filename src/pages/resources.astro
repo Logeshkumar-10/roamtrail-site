@@ -1,6 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
 import Head from '../components/Head.astro';
+import { play } from '../data/site';
 import Next from '../components/Next.astro';
 import Icon from '../components/Icon.astro';
 import { has } from '../lib/has';
@@ -17,5 +18,5 @@ const items = [
   <section class="wrap">
     <ul class="cards">{items.map(([href, name, text]) => (<li><Icon name={href === '/docs/' ? 'book' : href === '/videos/' ? 'video' : 'news'} /><h2><a href={href}>{name}</a></h2><p>{text}</p></li>))}</ul>
   </section>
-  <Next next={['/docs/', 'Open the documentation']} related={[['/support/', 'Support'], ['/download/', 'Download RoamTrail']]} />
+  <Next next={['/docs/', 'Open the documentation']} related={[['/support/', 'Support'], [play('explore'), 'Get it on Google Play']]} />
 </Base>

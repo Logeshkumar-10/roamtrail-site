@@ -2,7 +2,7 @@
 import Base from '../layouts/Base.astro';
 import Shot from '../components/Shot.astro';
 import Icon from '../components/Icon.astro';
-import { site, profiles } from '../data/site';
+import { play, site, profiles } from '../data/site';
 
 const features = [
   { title: 'City coverage', a: 'Add a city, town or village by name. RoamTrail shows the share of its roads and railway lines you have travelled. The figure is an estimate and depends on how complete OpenStreetMap is.', shot: 'city', alt: 'City page with a coverage ring, distance covered and most travelled roads.', link: ['/docs/coverage/', 'How coverage works'] },
@@ -37,7 +37,7 @@ const backupDetails = [
 ];
 const faq = [
   ['Is RoamTrail free?', 'Yes, it is free of charge. It is for people aged 18 or older.'],
-  ['How do I install it?', 'You download the app file from the releases page and install it on an Android phone.'],
+  ['How do I install it?', 'Open RoamTrail in Google Play on your Android phone and tap Install.'],
   ['Where is my travel history kept?', 'On your phone. If you turn on backup, a copy goes to your own OneDrive or Google Drive, and you can restore it on a new phone.'],
 ];
 const schema = {
@@ -58,7 +58,7 @@ const schema = {
     <h1>See everywhere you have been.</h1>
     <p class="lead">RoamTrail is a free Android travel tracker. Your map starts under fog, clears along the path you travel, and shows how much of your city you have covered. Back up to your own drive and bring your history back on a new phone.</p>
     <div class="actions">
-      <a class="btn sun" href="/download/">Download for Android</a>
+      <a class="btn sun" href={play('home_top')}><Icon name="brand-google-play" size={20} />Get it on Google Play</a>
       <a class="btn ghost" href="/overview/">What is RoamTrail?</a>
     </div>
     <p class="fine">Free. <a href="/privacy/">Privacy Policy</a></p>
@@ -189,9 +189,9 @@ const schema = {
   <section class="panel closing" data-related>
     <div>
       <h2>Ready to look around?</h2>
-      <p class="lead">Read the guides, or go straight to the download.</p>
+      <p class="lead">Read the guides, or get the app.</p>
       <div class="actions">
-        <a class="btn sun" href="/download/">Download RoamTrail</a>
+        <a class="btn sun" href={play('home_end')}><Icon name="brand-google-play" size={20} />Get it on Google Play</a>
         <a class="btn ghost" href="/docs/">Read the guides</a>
       </div>
     </div>

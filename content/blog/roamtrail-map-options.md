@@ -94,6 +94,6 @@ The map data is from OpenStreetMap contributors and the tiles are from OpenFreeM
 
 ## Next steps
 
-Read the full [map settings guide](/docs/map-settings/), then [try it on your phone](/download/). Which style will you start with?
+Read the full [map settings guide](/docs/map-settings/), then [try it on your phone](https://play.google.com/store/apps/details?id=com.logesh.roamtrail&utm_source=site_blog&utm_campaign=roamtrail_site). Which style will you start with?
 
 Related posts: [How city coverage works](/blog/how-city-coverage-works/), [4 ways to use RoamTrail](/blog/ways-to-use-roamtrail/).

@@ -1,20 +1,20 @@
 # Assets and page search record
 
 Written by `scripts/check-site.mjs --records`. Do not edit by hand.
-All files are RoamTrail's own, all rights reserved. Fonts: Inter and Plus Jakarta Sans, SIL OFL 1.1, from the Fontsource packages. Map data in screenshots © OpenStreetMap contributors, tiles © OpenMapTiles.
+All files are RoamTrail's own, all rights reserved, except the Google Play badge. Fonts: Inter and Plus Jakarta Sans, SIL OFL 1.1, from the Fontsource packages. Map data in screenshots © OpenStreetMap contributors, tiles © OpenMapTiles.
 
 ## Files
 
 | File | Used on | Alt text | Source | Size (KB) |
 | --- | --- | --- | --- | --- |
-| /assets/icons/favicon-96.png | /, /404.html, /about/, /beta/, /blog/, /blog/back-up-and-restore-roamtrail/ and 81 more |  | RoamTrail logo | 6 |
-| /assets/icons/roamtrail-logo.svg | /, /404.html, /about/, /beta/, /blog/, /blog/back-up-and-restore-roamtrail/ and 81 more |  | RoamTrail logo | 2 |
+| /assets/icons/favicon-96.png | /, /404.html, /about/, /beta/, /blog/, /blog/back-up-and-restore-roamtrail/ and 80 more |  | RoamTrail logo | 6 |
+| /assets/icons/roamtrail-logo.svg | /, /404.html, /about/, /beta/, /blog/, /blog/back-up-and-restore-roamtrail/ and 80 more |  | RoamTrail logo | 2 |
 | /assets/images/blog/back-up-and-restore-roamtrail-cover.jpg | /blog/, /blog/back-up-and-restore-roamtrail/ | RoamTrail backup page with sign in choices, beside the title How to back up and restore. | Blog cover made from a sample data screenshot | 73 |
 | /assets/images/blog/correct-a-journey-in-roamtrail-cover.jpg | /blog/, /blog/correct-a-journey-in-roamtrail/ | RoamTrail journey edit choices, beside the title How to correct a journey. | Blog cover made from a sample data screenshot | 69 |
 | /assets/images/blog/getting-started-with-roamtrail-cover.jpg | /blog/, /blog/getting-started-with-roamtrail/ | RoamTrail welcome screen, beside the title How to set up RoamTrail. | Blog cover made from a sample data screenshot | 68 |
 | /assets/images/blog/how-city-coverage-works-cover.jpg | /blog/, /blog/how-city-coverage-works/ | RoamTrail city page with a coverage ring, beside the title How city coverage works. | Blog cover made from a sample data screenshot | 80 |
 | /assets/images/blog/how-to-contact-roamtrail-cover.jpg | /blog/, /blog/how-to-contact-roamtrail/ | RoamTrail Home screen, beside the title How to contact RoamTrail. | Blog cover made from a sample data screenshot | 68 |
-| /assets/images/blog/install-roamtrail-on-android-cover.jpg | /blog/, /blog/install-roamtrail-on-android/ | RoamTrail first start choices, new or restore, beside the title How to install RoamTrail on Android. | Blog cover made from a sample data screenshot | 63 |
+| /assets/images/blog/install-roamtrail-on-android-cover.jpg | /blog/, /blog/install-roamtrail-on-android/ | RoamTrail first start choices, new or restore, beside the title How to install RoamTrail on Android. | Blog cover made from a sample data screenshot | 62 |
 | /assets/images/blog/keep-roamtrail-recording-cover.jpg | /blog/, /blog/keep-roamtrail-recording/ | RoamTrail tracking settings with the battery buttons, beside the title Keep recording with the screen locked. | Blog cover made from a sample data screenshot | 86 |
 | /assets/images/blog/roamtrail-fuel-log-cover.jpg | /blog/, /blog/roamtrail-fuel-log/ | RoamTrail fuel log totals, beside the title Fuel log: mileage and cost. | Blog cover made from a sample data screenshot | 71 |
 | /assets/images/blog/roamtrail-key-features-cover.jpg | /blog/, /blog/roamtrail-key-features/ | RoamTrail city page with a coverage ring, beside the title RoamTrail key features. | Blog cover made from a sample data screenshot | 76 |
@@ -99,6 +99,7 @@ All files are RoamTrail's own, all rights reserved. Fonts: Inter and Plus Jakart
 | /assets/images/docs/zone-pick-light.webp | /docs/home-and-privacy-zones/ | Map with a pin for a new zone. | Guide picture with sample data | 48 |
 | /assets/images/docs/zones-dark.webp | /blog/roamtrail-privacy-and-your-data/, /docs/home-and-privacy-zones/ | Home and never record zones. | Guide picture with sample data | 37 |
 | /assets/images/docs/zones-light.webp | /blog/roamtrail-privacy-and-your-data/, /docs/home-and-privacy-zones/ | Home and never record zones. | Guide picture with sample data | 39 |
+| /assets/images/google-play-badge.png | /, /404.html, /about/, /beta/, /blog/, /blog/back-up-and-restore-roamtrail/ and 80 more | Get it on Google Play | Official Google Play badge by Google, cropped to its edge | 12 |
 | /assets/images/logeshkumar-sivakumar.webp | /, /about/ | Logeshkumar Sivakumar, creator of RoamTrail. | Owner's photograph, backdrop removed, used with permission | 29 |
 | /assets/images/screens/city-dark.webp | /, /features/ | City page with coverage ring and road figures. | App screenshot with sample data | 40 |
 | /assets/images/screens/city-light.webp | /, /features/ | City page with coverage ring and road figures. | App screenshot with sample data | 44 |
@@ -124,9 +125,9 @@ All files are RoamTrail's own, all rights reserved. Fonts: Inter and Plus Jakart
 | /assets/images/screens/timeline-day-light.webp | /, /features/, /how-it-works/ | One day with its route, a note and journeys. | App screenshot with sample data | 31 |
 | /assets/images/screens/vehicle-stats-dark.webp | not used |  | App screenshot with sample data | 29 |
 | /assets/images/screens/vehicle-stats-light.webp | not used |  | App screenshot with sample data | 36 |
-| /assets/images/social/roamtrail-home.jpg | /, /404.html, /about/, /beta/, /blog/, /contact/ and 43 more |  | Link preview made from a sample data screenshot | 55 |
-| /assets/video/app-resources.jpg | /blog/install-roamtrail-on-android/, /videos/, /videos/app-resources/ |  | RoamTrail animation with sample data, music-free web version | 72 |
-| /assets/video/app-resources.mp4 | /blog/install-roamtrail-on-android/, /videos/app-resources/ |  | RoamTrail animation with sample data, music-free web version | 762 |
+| /assets/images/social/roamtrail-home.jpg | /, /404.html, /about/, /beta/, /blog/, /contact/ and 42 more |  | Link preview made from a sample data screenshot | 55 |
+| /assets/video/app-resources.jpg | /videos/, /videos/app-resources/ |  | RoamTrail animation with sample data, music-free web version | 72 |
+| /assets/video/app-resources.mp4 | /videos/app-resources/ |  | RoamTrail animation with sample data, music-free web version | 762 |
 | /assets/video/app-resources.srt | /videos/app-resources/ |  | RoamTrail animation with sample data, music-free web version | 1 |
 | /assets/video/app-resources.txt | /videos/app-resources/ |  | RoamTrail animation with sample data, music-free web version | 1 |
 | /assets/video/app-resources.vtt | /videos/app-resources/ |  | RoamTrail animation with sample data, music-free web version | 1 |
@@ -261,7 +262,7 @@ The primary keyword and target question of each page are in docs/KEYWORDS.md.
 | /blog/getting-started-with-roamtrail/ | How to set up RoamTrail \| RoamTrail | Set up RoamTrail in four screens, allow location, tap Start tracking and see your first cleared path. | How to set up RoamTrail | What are the four setup screens? / Why does RoamTrail ask for location all the time? / What happens after setup? / Can I see it in action? / Can I skip the vehicle? / Nothing is recorded. What do I check? / Will I lose my trips when I update? / Can I change my choices later? |
 | /blog/how-city-coverage-works/ | How city coverage works \| RoamTrail | The coverage percentage is the length of a city's roads and railway lines you have travelled. What counts, and why the number can look wrong. | How city coverage works | How do I add a city? / What counts towards coverage? / What is the “walking and explored area” figure? / Why can the number look wrong? / What can I do with it? / Why is my coverage percentage low or high? / A road I travelled is not covered. Why? / An old download has no railway lines. What do I do? / Road data was cleared. Did I lose my coverage? |
 | /blog/how-to-contact-roamtrail/ | How to contact RoamTrail \| RoamTrail | Every way to reach RoamTrail: email, feedback, YouTube, LinkedIn and Instagram, plus where to look for help first. | How to contact RoamTrail | What are all the ways to reach RoamTrail? / What should I include in a problem report? / What should I not send? / Where should I look first? / Where is the documentation? / How fast will I get a reply? / Is there a phone number? / Can I get help on social media? |
-| /blog/install-roamtrail-on-android/ | How to install RoamTrail on Android \| RoamTrail | Download the RoamTrail APK, allow the install, answer the security warning, and fix "App not installed" if it appears. | How to install RoamTrail on Android | How do I install it? / Why does my phone warn me? / How do I update RoamTrail? / What if the install fails? / How can I check that the file arrived whole? / Where do I get the file? / Will I lose my trips when I update? / Does it work on my phone? / Is it free? |
+| /blog/install-roamtrail-on-android/ | How to install RoamTrail on Android \| RoamTrail | Install RoamTrail from Google Play, keep it up to date, and move over safely if you first installed it from a file. | How to install RoamTrail on Android | How do I install it? / How do I update RoamTrail? / What if I installed it from a file? / What if the install fails? / Will I lose my trips when I update? / Does it work on my phone? / Is it free? |
 | /blog/keep-roamtrail-recording/ | Keep recording with the screen locked \| RoamTrail | Allow location all the time and turn off battery limits for RoamTrail, with extra switches for Samsung, Xiaomi, OnePlus, Oppo and Vivo phones. | Keep recording with the screen locked | What does RoamTrail ask for, and why? / How do I allow location all the time later? / How do I stop my phone ending the recording? / Are there extra switches on my phone brand? / What if the recording stopped? / Do I need to keep the app open? / Why does it need location all the time? / Android will not ask for location again. What now? |
 | /blog/roamtrail-fuel-log/ | Fuel log: mileage and cost \| RoamTrail | Log each fill, scan a receipt on your phone, and see fuel consumption and cost per kilometre for each vehicle in RoamTrail. | Fuel log: mileage and cost | How do I add a fill? / How does the receipt scan work? / What does the Fuel tab show? / How are mileage and cost per kilometre worked out? / How does this help? / Does it save my receipt photos? / Why does it say “Needs two fills”? / The camera permission is off. What now? / Can I change or delete a fill? |
 | /blog/roamtrail-key-features/ | RoamTrail key features \| RoamTrail | City coverage, journey types, vehicles, fuel mileage, most used roads and trip replay: what RoamTrail does and how each feature helps. | RoamTrail key features | What is city coverage? / How are journeys sorted? / How do vehicles work? / What does the fuel log do? / Can I add notes? / What are most used roads? / What are trips and replay? / Can I see it in action? / Why is my coverage percentage low or high? / Can I correct a journey that was labelled wrongly? / Does it save my receipt photos? / Does it work for trains? |
@@ -288,7 +289,7 @@ The primary keyword and target question of each page are in docs/KEYWORDS.md.
 | /docs/glossary-and-credits/ | Glossary and credits \| RoamTrail | What the words in RoamTrail mean, and the map data, fonts, icons and services it uses. | Glossary and credits |  |
 | /docs/home-and-privacy-zones/ | Home and privacy zones \| RoamTrail | Hide heat around your home, or stop recording inside places you choose. | Home and privacy zones |  |
 | /docs/home/ | Home \| RoamTrail | What you see on the Home tab: tracking, your cleared map, trips, city coverage and totals. | Home |  |
-| /docs/install-and-update/ | Install and update RoamTrail | Download the RoamTrail APK, allow the install on Android, and update without losing your trips. | Install and update RoamTrail |  |
+| /docs/install-and-update/ | Install and update RoamTrail | Get RoamTrail from Google Play, keep it up to date, and move over from an earlier file install. | Install and update RoamTrail |  |
 | /docs/journeys-and-vehicles/ | Vehicles and journeys \| RoamTrail | How journeys are saved as driving, walking, train, metro or flight, and how to correct them. | Vehicles and journeys |  |
 | /docs/known-limitations/ | Known limitations \| RoamTrail | What RoamTrail cannot do, and where its estimates can be wrong. | Known limitations |  |
 | /docs/map-settings/ | Map styles and map settings \| RoamTrail | Change the map style, orientation and brush width in RoamTrail. | Map styles and map settings |  |
@@ -304,8 +305,7 @@ The primary keyword and target question of each page are in docs/KEYWORDS.md.
 | /docs/timeline-and-trips/ | Timeline \| RoamTrail | Browse your journeys by day, month, year or all time, and filter them by vehicle or way of travel. | Timeline |  |
 | /docs/tracking/ | Tracking settings \| RoamTrail | Start or stop recording, get battery help, check past train rides and set your step length. | Tracking settings |  |
 | /docs/troubleshooting/ | Troubleshooting RoamTrail | Fix recording that stops, missing journeys, map loading, downloads and backup problems. | Troubleshooting RoamTrail |  |
-| /docs/what-changed/ | Release notes \| RoamTrail | What is in each RoamTrail release, from 0.1.1 to 0.1.10, with dates and download links. | Release notes |  |
-| /download/ | Download RoamTrail for Android | Download the free RoamTrail APK for Android: latest version, file size, SHA-256 checksum, requirements and install steps. | Download | Why does my phone warn me? / How do I update? |
+| /docs/what-changed/ | Release notes \| RoamTrail | What is in each RoamTrail release, from 0.1.1 to 0.1.10, with dates. | Release notes |  |
 | /features/ | RoamTrail features | RoamTrail features: a fog map of where you have been, city road coverage, a timeline with replay, a fuel log and backup to your own drive. | Features | Does it recognise train rides? / Does it give directions? |
 | /feedback/ | Feedback \| RoamTrail | Send RoamTrail ideas and problem reports by email. Say what you tried and what happened. We reply within 2 days. | Feedback |  |
 | /how-it-works/ | How RoamTrail works | How RoamTrail works: install it, set it up once, tap Start tracking and travel as usual while your fog map clears behind you. | How it works | Does it record with the screen locked? / Can I fix a wrong journey? |

@@ -3,7 +3,7 @@ import { getCollection, render } from 'astro:content';
 import Base from '../../layouts/Base.astro';
 import Head from '../../components/Head.astro';
 import Next from '../../components/Next.astro';
-import { site } from '../../data/site';
+import { play, site } from '../../data/site';
 
 export async function getStaticPaths() {
   const posts = (await getCollection('blog')).sort((a, b) => a.data.order - b.data.order);
@@ -35,5 +35,5 @@ const shown = post && new Date(post.data.date).toLocaleDateString('en-GB', { day
   ) : (
     <section class="wrap"><ul class="cards three">{posts.map((p) => <li><img class="cover" src={p.data.cover} alt={p.data.coverAlt} width="1200" height="627" loading="lazy" /><h2><a href={`/blog/${p.id}/`}>{p.data.title}</a></h2><p>{p.data.description}</p></li>)}</ul></section>
   )}
-  <Next related={[[post?.data.docs ?? '/docs/', 'Related guide'], ['/download/', 'Download RoamTrail']]} />
+  <Next related={[[post?.data.docs ?? '/docs/', 'Related guide'], [play('explore'), 'Get it on Google Play']]} />
 </Base>

@@ -64,4 +64,4 @@ No. Buses and trams are not recognised by themselves. Choose Passenger, or [corr
 
 ## Next steps
 
-[Download RoamTrail](/download/) and read [Getting started](/docs/getting-started/). Where will you walk first?
+Get RoamTrail on [Google Play](https://play.google.com/store/apps/details?id=com.logesh.roamtrail&utm_source=site_blog&utm_campaign=roamtrail_site) and read [Getting started](/docs/getting-started/). Where will you walk first?

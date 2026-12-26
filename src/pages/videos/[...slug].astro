@@ -4,7 +4,7 @@ import { getCollection, render } from 'astro:content';
 import Base from '../../layouts/Base.astro';
 import Head from '../../components/Head.astro';
 import Next from '../../components/Next.astro';
-import { site } from '../../data/site';
+import { play, site } from '../../data/site';
 
 export async function getStaticPaths() {
   const videos = (await getCollection('videos')).sort((a, b) => a.data.order - b.data.order);
@@ -48,7 +48,7 @@ const abs = (path: string) => new URL(path, site.url).href;
       <h2>Credits</h2>
       <ul>{v.credits.map((c) => <li>{c}</li>)}</ul>
       <p class="fine">Credits for the whole site are on the <a href="/credits/">Credits page</a>.</p>
-      <p class="actions"><a class="btn" href="/download/">Download the app</a> <a class="btn line" href="/videos/">All videos</a></p>
+      <p class="actions"><a class="btn" href={play('videos')}>Get it on Google Play</a> <a class="btn line" href="/videos/">All videos</a></p>
     </article>
   ) : (
     <div class="wrap videolist">
@@ -68,7 +68,7 @@ const abs = (path: string) => new URL(path, site.url).href;
       ))}
     </div>
   )}
-  <Next related={[[v?.docs ?? '/docs/', 'Related guide'], [v?.blog ?? '/download/', v?.blog ? 'Related post' : 'Download RoamTrail']]} />
+  <Next related={[[v?.docs ?? '/docs/', 'Related guide'], [v?.blog ?? play('explore'), v?.blog ? 'Related post' : 'Get it on Google Play']]} />
   <script>
     const player = document.querySelector<HTMLVideoElement>('#player');
     document.querySelectorAll<HTMLButtonElement>('[data-at]').forEach((b) => b.addEventListener('click', () => {

@@ -68,7 +68,7 @@ In **Settings** > **Storage**, choose **Delete my data**. See [How to delete you
 
 ### Where do I ask a privacy question?
 
-Use the contact on the [releases page](https://github.com/Logeshkumar-10/roamtrail-releases#contact).
+Use the email on the [Contact page](/contact/).
 
 ## Next steps
 

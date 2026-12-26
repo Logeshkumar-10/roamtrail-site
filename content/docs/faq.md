@@ -11,7 +11,7 @@ Short answers, with a link where there is more to read.
 
 ## Where do I get the app?
 
-Download the APK from the [releases page](https://github.com/Logeshkumar-10/roamtrail-releases/releases). See [Install and update](/docs/install-and-update/).
+From [Google Play](https://play.google.com/store/apps/details?id=com.logesh.roamtrail&utm_source=site_guides&utm_campaign=roamtrail_site). See [Install and update](/docs/install-and-update/).
 
 ## Is it free?
 
@@ -43,7 +43,7 @@ On your phone, and in your own cloud drive if you turn on backup. See [Privacy](
 
 ## Will I lose my trips when I update?
 
-No, if you install the new APK over the old one without uninstalling.
+No. Update in Google Play and your trips stay. If you first installed RoamTrail from a file, read [how to move to Google Play](/docs/install-and-update/#if-you-installed-roamtrail-from-a-file) before you uninstall anything.
 
 ## Why is my coverage percentage low or high?
 

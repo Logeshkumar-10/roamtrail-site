@@ -2,6 +2,7 @@
 import { getCollection, getEntry, render } from 'astro:content';
 import { marked } from 'marked';
 import Base from '../../layouts/Base.astro';
+import { play } from '../../data/site';
 import Next from '../../components/Next.astro';
 import { lastChanged } from '../../data/updated';
 
@@ -99,7 +100,7 @@ const title = `${name}${name.includes('RoamTrail') ? '' : ' | RoamTrail'}`;
       )}
     </article>
   </div>
-  <Next related={[['/download/', 'Download RoamTrail'], ['/support/', 'Support']]} />
+  <Next related={[[play('explore'), 'Get it on Google Play'], ['/support/', 'Support']]} />
   <script>
     // The guide list stays open on wide screens and folds away on phones.
     const guides = document.querySelector<HTMLDetailsElement>('.guides');

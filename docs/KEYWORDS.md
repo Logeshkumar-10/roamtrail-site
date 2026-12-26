@@ -10,7 +10,6 @@ Guides use the question headings on each page; their keyword is the page title.
 | /how-it-works/ | How does RoamTrail work? | how fog map tracking works |
 | /use-cases/ | What could I use it for? | travel map ideas |
 | /privacy-and-data/ | Where is my location data? | private location tracker |
-| /download/ | How do I get RoamTrail? | RoamTrail APK download |
 | /resources/ | Where can I learn RoamTrail? | RoamTrail guides |
 | /support/ | How do I get help? | RoamTrail support |
 | /blog/ | What can I read about RoamTrail? | RoamTrail blog |
@@ -20,7 +19,7 @@ Guides use the question headings on each page; their keyword is the page title.
 | /blog/roamtrail-map-options/ | How do I change the RoamTrail map style? | RoamTrail map styles |
 | /blog/roamtrail-settings/ | What can I change in RoamTrail Settings? | RoamTrail settings |
 | /blog/roamtrail-key-features/ | What can RoamTrail do? | RoamTrail key features |
-| /blog/install-roamtrail-on-android/ | How do I install RoamTrail on Android? | install RoamTrail APK |
+| /blog/install-roamtrail-on-android/ | How do I install RoamTrail on Android? | install RoamTrail |
 | /blog/keep-roamtrail-recording/ | How do I keep RoamTrail recording with the screen locked? | RoamTrail background recording battery |
 | /blog/how-city-coverage-works/ | How does the RoamTrail coverage percentage work? | city coverage percentage tracker |
 | /blog/save-and-replay-trips/ | How do I save and replay a trip? | save and replay trips map |

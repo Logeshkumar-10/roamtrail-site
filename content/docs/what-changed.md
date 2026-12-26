@@ -1,13 +1,13 @@
 ---
 title: 'Release notes'
-description: 'What is in each RoamTrail release, from 0.1.1 to 0.1.10, with dates and download links.'
+description: 'What is in each RoamTrail release, from 0.1.1 to 0.1.10, with dates.'
 updated: '22 December 2026'
 author: 'Logeshkumar Sivakumar'
 ---
 
 # Release notes
 
-What changed in each RoamTrail release, newest first. APK files and checksums are on the [releases page](https://github.com/Logeshkumar-10/roamtrail-releases/releases). To move to a newer version, see [Install and update](/docs/install-and-update/).
+What changed in each RoamTrail release, newest first. To get the newest version, see [Install and update](/docs/install-and-update/).
 
 <div class="tablewrap" role="region" aria-label="Table" tabindex="0">
 
@@ -28,8 +28,6 @@ What changed in each RoamTrail release, newest first. APK files and checksums ar
 
 ## 0.1.10 (22 December 2026)
 
-File: RoamTrail-0.1.10.apk. [Download and checksum](https://github.com/Logeshkumar-10/roamtrail-releases/releases/tag/v0.1.10).
-
 - Location: with only approximate location allowed, the app says what to change instead of showing that it is recording. If Android no longer asks for location, a button opens the app settings.
 - Journeys: rides are no longer saved as Walking on phones that report speed 0 while moving, and a GPS position jump no longer adds distance or clears fog. Journeys already saved are not changed.
 - Restore: restoring a backup again after changing a trip's times on another phone no longer counts a drive twice.
@@ -41,8 +39,6 @@ File: RoamTrail-0.1.10.apk. [Download and checksum](https://github.com/Logeshkum
 - Not yet checked on a phone.
 
 ## 0.1.9 (21 December 2026)
-
-File: RoamTrail-0.1.9.apk. [Download and checksum](https://github.com/Logeshkumar-10/roamtrail-releases/releases/tag/v0.1.9).
 
 - Trips: a running trip shows as one box, a saved trip's dates and times can be changed, and ending a trip counts the drive you just made.
 - Replay: speed and speed colours no longer jump when the GPS position jumps.
@@ -72,14 +68,10 @@ This version was not published as a download. Its changes are in 0.1.9.
 
 ## 0.1.7 (4 December 2026)
 
-File: RoamTrail-0.1.7.apk. [Download and checksum](https://github.com/Logeshkumar-10/roamtrail-releases/releases/tag/v0.1.7).
-
 - Updated software packages. No new features, and the app works the same as 0.1.6.
 - Install it over your current version. Your trips and settings stay.
 
 ## 0.1.6 (1 December 2026)
-
-File: RoamTrail-0.1.6.apk. [Download and checksum](https://github.com/Logeshkumar-10/roamtrail-releases/releases/tag/v0.1.6).
 
 ### Changed
 
@@ -91,8 +83,6 @@ File: RoamTrail-0.1.6.apk. [Download and checksum](https://github.com/Logeshkuma
 - Only installing and opening this version has been checked on a phone.
 
 ## 0.1.5 (1 December 2026)
-
-File: RoamTrail-0.1.5.apk. [Download and checksum](https://github.com/Logeshkumar-10/roamtrail-releases/releases/tag/v0.1.5).
 
 ### New
 
@@ -134,15 +124,11 @@ File: RoamTrail-0.1.5.apk. [Download and checksum](https://github.com/Logeshkuma
 
 ## 0.1.4 (26 November 2026)
 
-File: RoamTrail-0.1.4.apk. [Download and checksum](https://github.com/Logeshkumar-10/roamtrail-releases/releases/tag/v0.1.4).
-
 - Terms of service added, on the first screen and in Settings, About. Starting the app means you are 18 or older and agree to them.
 - The Privacy Policy now says that, by default, older journeys that are not in a saved trip are reduced.
 - This version was tested on a computer only, not on a phone.
 
 ## 0.1.3 (26 November 2026)
-
-File: RoamTrail-0.1.3.apk. [Download and checksum](https://github.com/Logeshkumar-10/roamtrail-releases/releases/tag/v0.1.3).
 
 - Following your location from a world view zooms in to your street.
 - The half-hidden map logo is gone.
@@ -155,8 +141,6 @@ File: RoamTrail-0.1.3.apk. [Download and checksum](https://github.com/Logeshkuma
 
 ## 0.1.2 (25 November 2026)
 
-File: RoamTrail-0.1.2.apk. [Download and checksum](https://github.com/Logeshkumar-10/roamtrail-releases/releases/tag/v0.1.2).
-
 - No vehicle? Skip that step when you start. Journeys are saved as Passenger.
 - Passenger can be picked as the active choice. It never counts towards fuel mileage or fuel reminders.
 - The full screen replay card shows the RoamTrail logo.
@@ -167,8 +151,6 @@ File: RoamTrail-0.1.2.apk. [Download and checksum](https://github.com/Logeshkuma
 - This version was tested on a computer only, not on a phone.
 
 ## 0.1.1 (24 November 2026)
-
-File: RoamTrail-0.1.1.apk. [Download and checksum](https://github.com/Logeshkumar-10/roamtrail-releases/releases/tag/v0.1.1).
 
 - First public download, with RoamTrail's own app icon and start screen.
 - Fixed the earlier test file closing as soon as it opened, and a Microsoft sign-in problem.

@@ -18,7 +18,6 @@ docs: /docs/
 | Email | Help, problems, privacy questions | [elogu2001@outlook.com](mailto:elogu2001@outlook.com?subject=RoamTrail) |
 | Contact page | The email button, or copy the address | [Contact](/contact/) |
 | Feedback page | Ideas and problem reports, by email | [Feedback](/feedback/) |
-| Releases page | Downloads, and the contact listed there | [Releases](https://github.com/Logeshkumar-10/roamtrail-releases#contact) |
 | YouTube | Videos | [RoamTrail on YouTube](https://www.youtube.com/@roamtrailapp) |
 | LinkedIn | Updates | [RoamTrail on LinkedIn](https://www.linkedin.com/company/roamtrailapp) |
 | Instagram | Short clips and updates | [RoamTrail on Instagram](https://www.instagram.com/roamtrailapp) |

@@ -121,6 +121,6 @@ Train and metro rides are recognised in a tracked city that has railway lines. T
 
 ## Next steps
 
-Read [Getting started](/blog/getting-started-with-roamtrail/) or [download RoamTrail](/download/). Which city will you add first?
+Read [Getting started](/blog/getting-started-with-roamtrail/) or get RoamTrail on [Google Play](https://play.google.com/store/apps/details?id=com.logesh.roamtrail&utm_source=site_blog&utm_campaign=roamtrail_site). Which city will you add first?
 
 Related posts: [How city coverage works](/blog/how-city-coverage-works/), [Correct a journey](/blog/correct-a-journey-in-roamtrail/), [The fuel log](/blog/roamtrail-fuel-log/), [Save a trip and replay it](/blog/save-and-replay-trips/).
