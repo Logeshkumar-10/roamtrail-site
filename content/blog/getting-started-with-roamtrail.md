@@ -2,6 +2,7 @@
 title: 'How to set up RoamTrail'
 description: 'Set up RoamTrail in four screens, allow location, tap Start tracking and see your first cleared path.'
 date: '2026-12-02'
+updated: '2026-12-26'
 order: 4
 tags: ['getting started', 'setup', 'Android']
 cover: /assets/images/blog/getting-started-with-roamtrail-cover.jpg
@@ -20,7 +21,7 @@ You need an Android phone with Android 7.0 or newer and a 64-bit ARM processor, 
 1. **Welcome.** Check the language (English, Tamil or Hindi, following your phone) and tap **Get started**. This confirms you are 18 or older and accepts the terms.
 2. **New or restore.** Choose **I am new to RoamTrail**, or **Restore my backup** to bring your history back from your cloud drive.
 3. **Your vehicle.** Pick a type and a name, or tap **I don't have a vehicle**. Without a vehicle, your journeys are saved as Passenger or other.
-4. **Record your trips.** Tap **Allow location**, then **Allow all the time**, then **Start tracking**. You can tap **Not now** and start later.
+4. **Record your trips.** Tap **Allow location** and choose **Precise** if Android asks, then **Allow all the time**, then **Start tracking**. You can tap **Not now** and start later.
 
 <picture>
   <img src="/assets/images/docs/start-light.webp" alt="Location permission steps and a Start tracking button." width="320">
@@ -77,7 +78,7 @@ Yes. Tap **I don't have a vehicle**. You can add vehicles later in Settings.
 
 ### Nothing is recorded. What do I check?
 
-Check that location is set to **Allow all the time** and that Home says it is recording. Some phone makers stop background apps, so see [Permissions and battery](/docs/permissions-and-battery/).
+Check that location is set to **Allow all the time** with **Use precise location** on, and that Home says it is recording. Some phone makers stop background apps, so see [Permissions and battery](/docs/permissions-and-battery/).
 
 ### Will I lose my trips when I update?
 

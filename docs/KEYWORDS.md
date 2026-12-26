@@ -32,3 +32,4 @@ Guides use the question headings on each page; their keyword is the page title.
 | /blog/how-to-contact-roamtrail/ | How do I contact RoamTrail? | contact RoamTrail |
 | /videos/ | Where can I watch RoamTrail videos? | RoamTrail videos |
 | /videos/<slug>/ | The question in each video title | The video title. 21 pages, one per video |
+| /blog/roamtrail-now-on-google-play/ | Is RoamTrail on Google Play? | RoamTrail on Google Play |

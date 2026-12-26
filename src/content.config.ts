@@ -13,6 +13,7 @@ const blog = defineCollection({
     title: z.string(),
     description: z.string(),
     date: z.string(),
+    updated: z.string().optional(),
     order: z.number(),
     tags: z.array(z.string()),
     cover: z.string(),

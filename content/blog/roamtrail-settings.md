@@ -2,6 +2,7 @@
 title: 'RoamTrail settings explained'
 description: 'Every group in RoamTrail Settings in plain language: vehicles, tracking, cities, privacy zones, display, notifications, backup and your data.'
 date: '2026-12-02'
+updated: '2026-12-26'
 order: 14
 tags: ['settings', 'privacy zones', 'backup']
 cover: /assets/images/blog/roamtrail-settings-cover.jpg
@@ -21,7 +22,7 @@ _The Settings list. Sample data._
 ## What is in the "You" group?
 
 - **Profile:** a name and a date of birth, both optional. Your age is worked out from the date of birth and not stored.
-- **Vehicles:** add, change or archive your vehicles. Each has a type, a name, an icon and colour for the map, and a fuel type. Archived vehicles keep their history.
+- **Vehicles:** add, change or archive your vehicles. Each has a type, a name, an icon and colour for the map, and a fuel type. Archived vehicles keep their history, and archiving the one in use switches you to your primary vehicle.
 
 ## What is in "Map and tracking"?
 

@@ -2,6 +2,7 @@
 title: 'How to install RoamTrail on Android'
 description: 'Install RoamTrail from Google Play, keep it up to date, and move over safely if you first installed it from a file.'
 date: '2026-12-02'
+updated: '2026-12-26'
 order: 3
 tags: ['install', 'Google Play', 'Android']
 cover: /assets/images/blog/install-roamtrail-on-android-cover.jpg
