@@ -1,5 +1,6 @@
 ---
 title: 'RoamTrail settings explained'
+searchTitle: 'RoamTrail settings explained: every option'
 description: 'Every group in RoamTrail Settings in plain language: vehicles, tracking, cities, privacy zones, display, notifications, backup and your data.'
 date: '2026-12-02'
 updated: '2026-12-26'

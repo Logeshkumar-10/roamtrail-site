@@ -1,6 +1,6 @@
 ---
 title: 'Ways to use RoamTrail'
-description: 'Explore your city, check a street, look back on a trip and watch fuel costs.'
+description: 'Explore your city, check a street, look back on a trip and watch your fuel costs.'
 date: '2026-12-01'
 category: 'Overview'
 short: false

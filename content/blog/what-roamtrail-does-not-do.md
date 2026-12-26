@@ -1,5 +1,6 @@
 ---
 title: 'What RoamTrail does not do'
+searchTitle: 'What RoamTrail does not do: limits to know first'
 description: 'RoamTrail has no navigation, no live sharing and no iPhone version, and its figures are estimates. An honest list of limits before you install.'
 date: '2026-12-26'
 order: 16.5

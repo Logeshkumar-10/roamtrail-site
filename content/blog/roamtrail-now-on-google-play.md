@@ -1,6 +1,6 @@
 ---
 title: 'RoamTrail is now on Google Play'
-description: 'RoamTrail, a free Android travel tracker with a fog map and city road coverage, is now on Google Play. What it does, who it suits and how to start.'
+description: 'RoamTrail, a free Android travel tracker with a fog of war map and city road coverage, is now on Google Play. What it does, who it suits and how to start.'
 date: '2026-12-26'
 order: 0
 tags: ['Google Play', 'travel tracker', 'fog map', 'Android']
@@ -9,7 +9,7 @@ coverAlt: 'RoamTrail map with cleared paths through the fog, beside the title Ro
 docs: /docs/getting-started/
 ---
 
-**RoamTrail is now on Google Play. It is a free travel tracker for Android that clears a fog map along the path you travel and shows how much of a city's roads you have covered.** Your history stays on your phone, and backup to your own drive is optional.
+**RoamTrail is now on Google Play. It is a free travel tracker for Android that clears a fog of war map along the path you travel and shows how much of a city's roads you have covered.** Your history stays on your phone, and backup to your own drive is optional.
 
 <p class="actions"><a class="btn" href="https://play.google.com/store/apps/details?id=com.logesh.roamtrail&utm_source=site_blog&utm_campaign=roamtrail_site">Get it on Google Play</a></p>
 
