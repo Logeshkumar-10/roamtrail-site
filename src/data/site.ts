@@ -4,7 +4,7 @@ export const site = {
   url: 'https://roamtrail.in',
   author: 'Logeshkumar Sivakumar',
   email: 'elogu2001@outlook.com',
-  portfolio: 'https://logeshkumar-10.github.io/',
+  portfolio: 'https://logeshkumar.roamtrail.in/',
 };
 
 // The Google Play listing. `source` says which part of the site was tapped: Play Console shows it as "UTM source".
