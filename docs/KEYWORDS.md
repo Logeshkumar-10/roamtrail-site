@@ -37,3 +37,8 @@ Guides use the question headings on each page; their search title and descriptio
 | /videos/ | Where can I watch RoamTrail videos? | RoamTrail videos |
 | /videos/<slug>/ | The question in each video title | The video title. 21 pages, one per video |
 | /blog/roamtrail-now-on-google-play/ | Is RoamTrail on Google Play? | RoamTrail on Google Play |
+| /blog/clear-your-neighbourhood/ | How can I explore every street in my neighbourhood? | explore your neighbourhood challenge |
+| /blog/your-travel-history-is-yours/ | Who keeps my location history? | keep your own location history |
+| /blog/same-commute-five-days/ | What does my commute look like on a map? | commute on a fog map |
+| /blog/a-small-coverage-number-is-fine/ | Why is my city coverage percentage low? | city coverage percentage low |
+| /blog/why-i-built-roamtrail/ | Why was RoamTrail built? | why RoamTrail was built |
