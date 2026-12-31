@@ -7,8 +7,8 @@ All files are RoamTrail's own, all rights reserved, except the Google Play badge
 
 | File | Used on | Alt text | Source | Size (KB) |
 | --- | --- | --- | --- | --- |
-| /assets/icons/favicon-96.png | /, /404.html, /about/, /beta/, /blog/, /blog/a-small-coverage-number-is-fine/ and 90 more |  | RoamTrail logo | 6 |
-| /assets/icons/roamtrail-logo.svg | /, /404.html, /about/, /beta/, /blog/, /blog/a-small-coverage-number-is-fine/ and 90 more |  | RoamTrail logo | 2 |
+| /assets/icons/favicon-96.png | /, /404.html, /about/, /beta/, /blog/, /blog/a-small-coverage-number-is-fine/ and 91 more |  | RoamTrail logo | 6 |
+| /assets/icons/roamtrail-logo.svg | /, /404.html, /about/, /beta/, /blog/, /blog/a-small-coverage-number-is-fine/ and 91 more |  | RoamTrail logo | 2 |
 | /assets/images/blog/a-small-coverage-number-is-fine-cover.jpg | /blog/a-small-coverage-number-is-fine/ | RoamTrail city page with a coverage ring, beside the title Your coverage is 3 percent. That is fine. | Blog cover made from a sample data screenshot | 73 |
 | /assets/images/blog/back-up-and-restore-roamtrail-cover.jpg | /blog/back-up-and-restore-roamtrail/ | RoamTrail backup page with sign in choices, beside the title How to back up and restore. | Blog cover made from a sample data screenshot | 71 |
 | /assets/images/blog/clear-your-neighbourhood-cover.jpg | /blog/clear-your-neighbourhood/ | RoamTrail map with cleared streets through the fog, beside the title Can you clear your neighbourhood in a weekend. | Blog cover made from a sample data screenshot | 92 |
@@ -110,7 +110,7 @@ All files are RoamTrail's own, all rights reserved, except the Google Play badge
 | /assets/images/docs/zone-pick-light.webp | /docs/home-and-privacy-zones/ | Map with a pin for a new zone. | Guide picture with sample data | 48 |
 | /assets/images/docs/zones-dark.webp | /blog/roamtrail-privacy-and-your-data/, /docs/home-and-privacy-zones/ | Home and never record zones. | Guide picture with sample data | 37 |
 | /assets/images/docs/zones-light.webp | /blog/roamtrail-privacy-and-your-data/, /docs/home-and-privacy-zones/ | Home and never record zones. | Guide picture with sample data | 39 |
-| /assets/images/google-play-badge.png | /, /404.html, /about/, /beta/, /blog/, /blog/a-small-coverage-number-is-fine/ and 90 more | Get it on Google Play | Official Google Play badge by Google, cropped to its edge | 12 |
+| /assets/images/google-play-badge.png | /, /404.html, /about/, /beta/, /blog/, /blog/a-small-coverage-number-is-fine/ and 91 more | Get it on Google Play | Official Google Play badge by Google, cropped to its edge | 12 |
 | /assets/images/logeshkumar-sivakumar.webp | /, /about/ | Logeshkumar Sivakumar, creator of RoamTrail. | Owner's photograph, backdrop removed, used with permission | 29 |
 | /assets/images/screens/city-dark.webp | /, /features/ | City page with coverage ring and road figures. | App screenshot with sample data | 40 |
 | /assets/images/screens/city-light.webp | /, /features/ | City page with coverage ring and road figures. | App screenshot with sample data | 44 |
@@ -136,7 +136,7 @@ All files are RoamTrail's own, all rights reserved, except the Google Play badge
 | /assets/images/screens/timeline-day-light.webp | /, /features/, /how-it-works/ | One day with its route, a note and journeys. | App screenshot with sample data | 31 |
 | /assets/images/screens/vehicle-stats-dark.webp | not used |  | App screenshot with sample data | 29 |
 | /assets/images/screens/vehicle-stats-light.webp | not used |  | App screenshot with sample data | 36 |
-| /assets/images/social/roamtrail-home.jpg | /, /404.html, /about/, /beta/, /blog/, /contact/ and 42 more |  | Link preview made from a sample data screenshot | 55 |
+| /assets/images/social/roamtrail-home.jpg | /, /404.html, /about/, /beta/, /blog/, /contact/ and 43 more |  | Link preview made from a sample data screenshot | 55 |
 | /assets/images/thumbs/blog-a-small-coverage-number-is-fine.webp | /blog/, /blog/a-small-coverage-number-is-fine/ | RoamTrail city page with a coverage ring, beside the title Your coverage is 3 percent. That is fine. | Smaller copy of a blog cover or video thumbnail | 15 |
 | /assets/images/thumbs/blog-back-up-and-restore-roamtrail.webp | /blog/, /blog/back-up-and-restore-roamtrail/ | RoamTrail backup page with sign in choices, beside the title How to back up and restore. | Smaller copy of a blog cover or video thumbnail | 16 |
 | /assets/images/thumbs/blog-clear-your-neighbourhood.webp | /blog/, /blog/clear-your-neighbourhood/ | RoamTrail map with cleared streets through the fog, beside the title Can you clear your neighbourhood in a weekend. | Smaller copy of a blog cover or video thumbnail | 22 |
@@ -407,3 +407,4 @@ The primary keyword and target question of each page are in docs/KEYWORDS.md.
 | /videos/support/ | Help and support (0:27 video) \| RoamTrail | Where to get help with RoamTrail: the user guides, the support page and email, in one short video. A 0:27 video with captions and transcript. | Help and support |  |
 | /videos/use-cases/ | Ways to use RoamTrail (0:34 video) | Explore your city, check a street, look back on a trip and watch your fuel costs. A 0:34 video with captions and transcript. | Ways to use RoamTrail |  |
 | /videos/what-is-roamtrail/ | What is RoamTrail? (0:28 video) | A free Android app that clears your map as you travel, and keeps your history on your phone. A 0:28 video with captions and transcript. | What is RoamTrail? |  |
+| /website-privacy/ | Website analytics \| RoamTrail | How the RoamTrail website uses Google Analytics to count visits, only if you allow it, and how to change your choice. This covers the website, not the app. | Website analytics |  |

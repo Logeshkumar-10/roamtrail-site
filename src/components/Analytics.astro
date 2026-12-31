@@ -1,0 +1,50 @@
+---
+// Google Analytics, only for visitors who allow it. Nothing is requested from Google before that.
+import { analyticsId } from '../data/site';
+---
+
+<section class="consent" aria-label="Visit statistics" data-id={analyticsId} hidden>
+  <p>May we use Google Analytics to count visits to this website? It sets cookies. <a href="/website-privacy/">What it collects</a></p>
+  <div>
+    <button type="button" class="btn small quiet" data-choice="no">No thanks</button>
+    <button type="button" class="btn small quiet" data-choice="yes">Allow</button>
+  </div>
+</section>
+<script>
+  const bar = document.querySelector<HTMLElement>('.consent')!;
+  const id = bar.dataset.id!;
+  const KEY = 'analytics';
+
+  const load = () => {
+    const w = window as unknown as { dataLayer: unknown[] };
+    w.dataLayer = w.dataLayer || [];
+    // Google's tag reads the arguments object itself, so this cannot be an arrow function.
+    function gtag(..._: unknown[]) { w.dataLayer.push(arguments); }
+    gtag('consent', 'default', { analytics_storage: 'granted', ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied' });
+    gtag('js', new Date());
+    // This site only: the portfolio on a subdomain has its own Analytics.
+    gtag('config', id, { cookie_domain: 'none' });
+    const tag = document.createElement('script');
+    tag.async = true;
+    tag.src = `https://www.googletagmanager.com/gtag/js?id=${id}`;
+    document.head.append(tag);
+  };
+
+  let choice: string | null = null;
+  try { choice = localStorage.getItem(KEY); } catch {}
+  if (choice === 'yes') load();
+  else if (choice !== 'no') bar.hidden = false;
+
+  bar.querySelectorAll<HTMLButtonElement>('[data-choice]').forEach((b) => b.addEventListener('click', () => {
+    try { localStorage.setItem(KEY, b.dataset.choice!); } catch {}
+    bar.hidden = true;
+    if (b.dataset.choice === 'yes') load();
+  }));
+
+  // On the website analytics page: forget the choice, remove the cookies and ask again.
+  document.querySelector('[data-analytics-reset]')?.addEventListener('click', () => {
+    try { localStorage.removeItem(KEY); } catch {}
+    document.cookie.split('; ').map((c) => c.split('=')[0]).filter((n) => n.startsWith('_ga')).forEach((n) => (document.cookie = `${n}=; path=/; max-age=0`));
+    location.reload();
+  });
+</script>

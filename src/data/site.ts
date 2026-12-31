@@ -7,6 +7,9 @@ export const site = {
   portfolio: 'https://logeshkumar.roamtrail.in/',
 };
 
+// Google Analytics measurement ID. It is public by design: every page that uses it shows it.
+export const analyticsId = 'G-DL2C1YTVF0';
+
 // The Google Play listing. `source` says which part of the site was tapped: Play Console shows it as "UTM source".
 export const play = (source: 'header' | 'home_top' | 'home_end' | 'footer' | 'explore' | 'videos' | 'beta') =>
   `https://play.google.com/store/apps/details?id=com.logesh.roamtrail&utm_source=site_${source}&utm_campaign=roamtrail_site`;
@@ -58,5 +61,5 @@ export const footerGroups = [
   ['Product', [['/overview/', 'Overview'], ['/features/', 'Features'], ['/how-it-works/', 'How it works'], ['/use-cases/', 'Use cases']]],
   ['Resources', [['/docs/', 'Documentation'], ['/docs/faq/', 'Questions and answers'], ['/docs/what-changed/', 'Release notes'], ['/credits/', 'Credits']]],
   ['Support', [['/support/', 'Support'], ['/contact/', 'Contact'], ['/feedback/', 'Feedback'], ['/about/', 'About']]],
-  ['Legal', [['/privacy/', 'Privacy Policy'], ['/terms/', 'Terms of Use'], ['/delete-data/', 'Delete your data']]],
+  ['Legal', [['/privacy/', 'Privacy Policy'], ['/terms/', 'Terms of Use'], ['/delete-data/', 'Delete your data'], ['/website-privacy/', 'Website analytics']]],
 ] as const;
