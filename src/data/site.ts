@@ -21,6 +21,9 @@ export const profiles = [
   ['https://www.linkedin.com/company/roamtrailapp', 'LinkedIn'],
   ['https://www.instagram.com/roamtrailapp', 'Instagram'],
 ] as const;
+// A link to one of them, tagged with the part of the site that was tapped. Structured data keeps the plain address.
+export const social = (href: string, place: 'footer' | 'contact') =>
+  `${href}?utm_source=roamtrail_site&utm_medium=referral&utm_campaign=social_profile&utm_content=${place}`;
 
 // Search titles name the app once, and leave it out when the title would be cut.
 export const branded = (title: string) => (title.includes('RoamTrail') || title.length > 48 ? title : `${title} | RoamTrail`);
