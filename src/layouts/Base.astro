@@ -10,7 +10,7 @@ import interMedium from '@fontsource/inter/files/inter-latin-500-normal.woff2?ur
 import jakartaBold from '@fontsource/plus-jakarta-sans/files/plus-jakarta-sans-latin-700-normal.woff2?url';
 import { has } from '../lib/has';
 import Icon from '../components/Icon.astro';
-import { play, publisher, site, productNav, resourcesNav, footerGroups, profiles } from '../data/site';
+import { creator, play, publisher, site, productNav, resourcesNav, footerGroups, profiles } from '../data/site';
 
 interface Props {
   title: string;
@@ -160,7 +160,7 @@ const groups = [
           </nav>
         </div>
         <div class="foot-end">
-          <p>© 2026 {site.author}. All rights reserved. <a href={site.portfolio}>Creator's portfolio</a></p>
+          <p>© 2026 {site.author}. All rights reserved. <a href={creator('footer')}>Creator's portfolio</a></p>
           <p>Map data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a> (ODbL). Map tiles by <a href="https://openfreemap.org">OpenFreeMap</a> © <a href="https://www.openmaptiles.org/">OpenMapTiles</a>.</p>
         </div>
       </div>
