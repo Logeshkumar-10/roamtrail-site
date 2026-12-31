@@ -2,7 +2,7 @@
 import Base from '../layouts/Base.astro';
 import Head from '../components/Head.astro';
 import Next from '../components/Next.astro';
-import { site } from '../data/site';
+import { creator, site } from '../data/site';
 ---
 
 <Base title="Who makes RoamTrail, the free travel tracker" description="Who makes RoamTrail, the free Android travel tracker, and why it exists: to keep your travel history under your own control." crumbs={[['/about/', 'About']]}>
@@ -23,7 +23,7 @@ import { site } from '../data/site';
       </ul>
       <h2>Get in touch</h2>
       <p>Ideas and problem reports are welcome by email. We reply within 2 days.</p>
-      <p><a class="more" href={site.portfolio}>My portfolio</a></p>
+      <p><a class="more" href={creator('about')}>My portfolio</a></p>
       <p><a class="more" href={`mailto:${site.email}`}>{site.email}</a></p>
     </div>
   </section>
