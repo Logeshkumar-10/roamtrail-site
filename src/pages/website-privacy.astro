@@ -1,0 +1,32 @@
+---
+import Base from '../layouts/Base.astro';
+import Head from '../components/Head.astro';
+import Next from '../components/Next.astro';
+import { site } from '../data/site';
+---
+
+<Base title="Website analytics | RoamTrail" description="How the RoamTrail website uses Google Analytics to count visits, only if you allow it, and how to change your choice. This covers the website, not the app." crumbs={[['/website-privacy/', 'Website analytics']]}>
+  <Head title="Website analytics" byline={false}>
+    <p class="byline">RoamTrail is made by {site.author}. Last updated 31 December 2026</p>
+  </Head>
+  <article class="wrap reading sheet">
+    <p>This page covers this website, roamtrail.in. The app is covered by the <a href="/privacy/">Privacy Policy</a>, and it does not use Google Analytics.</p>
+    <p>This website uses Google Analytics to count visits and to see which pages and links bring people here, only if you choose <strong>Allow</strong>. If you choose <strong>No thanks</strong>, nothing is loaded from Google Analytics. The website works the same either way.</p>
+    <h2>What Google receives if you allow it</h2>
+    <ul>
+      <li>The pages you open and what you do on them, such as scrolling or following a link to another site.</li>
+      <li>The site or link that brought you here.</li>
+      <li>Your browser, device type and approximate location.</li>
+      <li>Your IP address, which is part of every request.</li>
+    </ul>
+    <p>Google explains <a href="https://policies.google.com/technologies/partner-sites">how it uses information from sites that use its services</a>.</p>
+    <h2>Cookies</h2>
+    <p>Google Analytics sets two cookies, with names that start with _ga. They tell visitors and visits apart, and last up to 2 years.</p>
+    <p>This website always tells Google that consent for advertising is denied.</p>
+    <h2>Change your choice</h2>
+    <p>Your choice is kept in this browser. The button below forgets it, removes this website's Google Analytics cookies and asks you again.</p>
+    <p><button type="button" class="btn small quiet" data-analytics-reset>Change my choice</button></p>
+    <p>Questions: use the <a href="/contact/">contact page</a>.</p>
+  </article>
+  <Next related={[['/privacy/', 'Privacy Policy'], ['/privacy-and-data/', 'Privacy and data']]} />
+</Base>

@@ -10,6 +10,7 @@ import interMedium from '@fontsource/inter/files/inter-latin-500-normal.woff2?ur
 import jakartaBold from '@fontsource/plus-jakarta-sans/files/plus-jakarta-sans-latin-700-normal.woff2?url';
 import { has } from '../lib/has';
 import Icon from '../components/Icon.astro';
+import Analytics from '../components/Analytics.astro';
 import { creator, play, publisher, site, productNav, resourcesNav, footerGroups, profiles, social } from '../data/site';
 
 interface Props {
@@ -33,7 +34,7 @@ const resources = [
 ];
 const canonical = new URL(Astro.url.pathname, site.url).href;
 const path = Astro.url.pathname;
-const area = /^\/(docs|resources|blog|videos)\//.test(path) ? 'learn' : /^\/(download|support|contact|feedback)\//.test(path) ? 'act' : /^\/(privacy|terms|delete-data|credits)\//.test(path) ? 'legal' : 'product';
+const area = /^\/(docs|resources|blog|videos)\//.test(path) ? 'learn' : /^\/(download|support|contact|feedback)\//.test(path) ? 'act' : /^\/(privacy|website-privacy|terms|delete-data|credits)\//.test(path) ? 'legal' : 'product';
 const image = new URL(cover ?? '/assets/images/social/roamtrail-home.jpg', site.url).href;
 const trail = crumbs.length ? ([['/', 'Home'], ...crumbs] as [string, string][]) : [];
 const breadcrumbSchema = trail.length > 0 && {
@@ -165,6 +166,7 @@ const groups = [
         </div>
       </div>
     </footer>
+    <Analytics />
     <script is:inline>
       // Before lazy pictures load, point them at the saved choice, so they download once.
       if (document.documentElement.dataset.theme === 'dark')
