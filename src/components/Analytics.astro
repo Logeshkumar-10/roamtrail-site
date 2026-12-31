@@ -4,10 +4,10 @@ import { analyticsId } from '../data/site';
 ---
 
 <section class="consent" aria-label="Visit statistics" data-id={analyticsId} hidden>
-  <p>May we use Google Analytics to count visits to this website? It sets cookies. <a href="/website-privacy/">What it collects</a></p>
+  <p>Allow Google Analytics cookies? <a href="/website-privacy/">Details</a></p>
   <div>
-    <button type="button" class="btn small quiet" data-choice="no">No thanks</button>
     <button type="button" class="btn small quiet" data-choice="yes">Allow</button>
+    <button type="button" class="btn small quiet" data-choice="no">No thanks</button>
   </div>
 </section>
 <script>
