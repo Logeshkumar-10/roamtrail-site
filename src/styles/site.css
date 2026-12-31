@@ -528,7 +528,9 @@ td code { display: inline-block; min-width: 32ch; }
 .sheet > h2:first-child { margin-top: 0; padding-top: 0; border-top: 0; }
 
 /* Asks before Google Analytics loads. Both answers look the same on purpose. */
-.consent { position: fixed; inset: auto 0.75rem 0.75rem; z-index: 25; display: flex; flex-wrap: wrap; align-items: center; gap: 0.75rem 1.25rem; max-width: 44rem; margin-inline: auto; padding: 1rem 1.25rem; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-s); box-shadow: 0 12px 40px -12px rgb(16 26 51 / 0.45); font-size: 0.9375rem; }
+.consent { position: fixed; inset: auto 0.75rem 0.75rem; z-index: 25; display: flex; align-items: center; gap: 0.75rem; width: fit-content; max-width: calc(100% - 1.5rem); margin-inline: auto; padding: 0.3rem 0.3rem 0.3rem 0.85rem; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-s); box-shadow: 0 12px 40px -12px rgb(16 26 51 / 0.45); font-size: 0.8125rem; line-height: 1.35; }
 .consent[hidden] { display: none; }
-.consent p { flex: 1 1 18rem; margin: 0; }
-.consent div { display: flex; gap: 0.5rem; }
+.consent p { margin: 0; }
+.consent div { display: flex; flex: none; gap: 0.3rem; }
+.consent .btn { padding: 0 0.75rem; font-size: 0.8125rem; }
+@media (pointer: fine) { .consent .btn { min-height: 32px; } }
