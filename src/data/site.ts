@@ -11,6 +11,10 @@ export const site = {
 export const play = (source: 'header' | 'home_top' | 'home_end' | 'footer' | 'explore' | 'videos' | 'beta') =>
   `https://play.google.com/store/apps/details?id=com.logesh.roamtrail&utm_source=site_${source}&utm_campaign=roamtrail_site`;
 
+// The creator's site, tagged with the part of this site that was tapped.
+export const creator = (place: 'home_creator' | 'footer') =>
+  `${site.portfolio}?utm_source=roamtrail_site&utm_medium=referral&utm_campaign=creator_profile&utm_content=${place}`;
+
 // RoamTrail's own accounts: shown in the footer and on Contact, and named in the home page's structured data.
 export const profiles = [
   ['https://www.youtube.com/@roamtrailapp', 'YouTube'],
