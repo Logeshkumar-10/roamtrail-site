@@ -3,7 +3,7 @@ import Base from '../layouts/Base.astro';
 import Head from '../components/Head.astro';
 import Next from '../components/Next.astro';
 import Email from '../components/Email.astro';
-import { profiles } from '../data/site';
+import { profiles, social } from '../data/site';
 ---
 
 <Base title="Contact RoamTrail: help and questions" description="Email the maker of RoamTrail about a problem, an idea or a question. See what to include in your message. We reply within 2 days." crumbs={[['/contact/', 'Contact']]}>
@@ -21,7 +21,7 @@ import { profiles } from '../data/site';
     <div class="box" style="grid-column: 1 / -1">
       <h2>Follow RoamTrail</h2>
       <p>Videos and updates. For help with a problem, please email.</p>
-      {profiles.map(([href, text]) => <p><a class="more" href={href} rel="me noopener">{text}</a></p>)}
+      {profiles.map(([href, text]) => <p><a class="more" href={social(href, 'contact')} rel="me noopener">{text}</a></p>)}
     </div>
   </section>
   <Next related={[['/feedback/', 'Send feedback'], ['/support/', 'Support']]} />

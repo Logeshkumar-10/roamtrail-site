@@ -19,9 +19,9 @@ docs: /docs/
 | Email | Help, problems, privacy questions | [elogu2001@outlook.com](mailto:elogu2001@outlook.com?subject=RoamTrail) |
 | Contact page | The email button, or copy the address | [Contact](/contact/) |
 | Feedback page | Ideas and problem reports, by email | [Feedback](/feedback/) |
-| YouTube | Videos | [RoamTrail on YouTube](https://www.youtube.com/@roamtrailapp) |
-| LinkedIn | Updates | [RoamTrail on LinkedIn](https://www.linkedin.com/company/roamtrailapp) |
-| Instagram | Short clips and updates | [RoamTrail on Instagram](https://www.instagram.com/roamtrailapp) |
+| YouTube | Videos | [RoamTrail on YouTube](https://www.youtube.com/@roamtrailapp?utm_source=roamtrail_site&utm_medium=referral&utm_campaign=social_profile&utm_content=blog) |
+| LinkedIn | Updates | [RoamTrail on LinkedIn](https://www.linkedin.com/company/roamtrailapp?utm_source=roamtrail_site&utm_medium=referral&utm_campaign=social_profile&utm_content=blog) |
+| Instagram | Short clips and updates | [RoamTrail on Instagram](https://www.instagram.com/roamtrailapp?utm_source=roamtrail_site&utm_medium=referral&utm_campaign=social_profile&utm_content=blog) |
 
 For help with a problem, please use email, not a social comment.
 
