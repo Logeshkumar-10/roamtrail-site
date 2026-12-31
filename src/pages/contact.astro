@@ -3,6 +3,7 @@ import Base from '../layouts/Base.astro';
 import Head from '../components/Head.astro';
 import Next from '../components/Next.astro';
 import Email from '../components/Email.astro';
+import Icon from '../components/Icon.astro';
 import { profiles, social } from '../data/site';
 ---
 
@@ -21,7 +22,7 @@ import { profiles, social } from '../data/site';
     <div class="box" style="grid-column: 1 / -1">
       <h2>Follow RoamTrail</h2>
       <p>Videos and updates. For help with a problem, please email.</p>
-      {profiles.map(([href, text]) => <p><a class="more" href={social(href, 'contact')} rel="me noopener">{text}</a></p>)}
+      <div class="actions">{profiles.map(([href, text]) => <a class="btn quiet" href={social(href, 'contact')} rel="me noopener"><Icon name={`brand-${text.toLowerCase()}`} />{text}</a>)}</div>
     </div>
   </section>
   <Next related={[['/feedback/', 'Send feedback'], ['/support/', 'Support']]} />
