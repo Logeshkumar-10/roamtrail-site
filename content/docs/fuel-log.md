@@ -1,7 +1,7 @@
 ---
 title: 'Fuel log and receipt scanning'
 description: 'Record fuel fills, scan a receipt on your phone, and see mileage and cost per km.'
-updated: '13 December 2026'
+updated: '2 January 2027'
 author: 'Logeshkumar Sivakumar'
 ---
 
@@ -25,7 +25,8 @@ A fill is one visit to the fuel pump. The fuel log keeps what you bought, what y
 1. Open **Fuel** and tap **Add a fill**.
 2. Choose the vehicle, brand, and fuel type.
 3. Enter litres, amount, odometer reading, date, and time. The odometer reading can't be lower than your previous fill's. No location is saved with a fill.
-4. Tap **Save fill**.
+4. Turn on **Filled to full tank** if you filled the tank to the top.
+5. Tap **Save fill**.
 
 <picture>
   <source media="not all" data-dark srcset="/assets/images/docs/fuel-add-dark.webp">
@@ -64,7 +65,12 @@ It sums up your fills so you can see where the money goes.
 
 Fuel consumption tells you how far a vehicle goes on its fuel, and cost per km tells you what that distance costs you.
 
-You need at least two fills. The distance between two fills counts against the earlier one, so your latest fill is included only after you add the next. Distance comes from your odometer readings. Fills saved without one use GPS instead. The app says which. GPS misses stretches that weren't recorded, so consumption may look better than it is. Only driving in your own vehicle counts.
+You need at least two fills. The figures cover the distance from one fill to the next:
+
+- **The later fill is marked Filled to full tank:** its litres and amount are used, so it counts straight away.
+- **It isn't:** the earlier fill's litres and amount are used, so your latest fill counts after you add the next one.
+
+Distance comes from your odometer readings. Fills saved without one use GPS instead. The app says which. GPS misses stretches that weren't recorded, so consumption may look better than it is. Only driving in your own vehicle counts.
 
 <picture>
   <source media="not all" data-dark srcset="/assets/images/docs/fuel-list-dark.webp">
