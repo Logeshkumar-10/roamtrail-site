@@ -1,0 +1,28 @@
+---
+// The side list of the documentation, with the page being read marked.
+import { getCollection } from 'astro:content';
+import { guideGroups } from '../lib/guides';
+
+const { current } = Astro.props;
+const groups = guideGroups(await getCollection('docs'));
+---
+
+<nav aria-label="Guides">
+  <details class="guides">
+    <summary>All guides</summary>
+    <ul>
+      <li><a href="/docs/" aria-current={current === '/docs/' ? 'page' : undefined}>Documentation home</a></li>
+    </ul>
+    {groups.map((g) => (
+      <details class="group" open={g.items.some((d) => d.href === current)}>
+        <summary>{g.name}</summary>
+        <ul>{g.items.map((d) => <li><a href={d.href} aria-current={d.href === current ? 'page' : undefined}>{d.title}</a></li>)}</ul>
+      </details>
+    ))}
+  </details>
+</nav>
+<script>
+  // The guide list stays open on wide screens and folds away on phones.
+  const guides = document.querySelector<HTMLDetailsElement>('.guides');
+  if (guides && matchMedia('(min-width: 821px)').matches) guides.open = true;
+</script>

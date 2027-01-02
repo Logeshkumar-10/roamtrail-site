@@ -1,6 +1,6 @@
 ---
 import Base from '../layouts/Base.astro';
-import Head from '../components/Head.astro';
+import GuideNav from '../components/GuideNav.astro';
 import Next from '../components/Next.astro';
 import { legal } from '../lib/legal';
 import { site } from '../data/site';
@@ -9,12 +9,16 @@ import { site } from '../data/site';
 const html = (await legal('DELETE-DATA')).replace(/>([^<>\s]+\/[^<>\s]+)<\/a>/g, (_, text) => `>${text.replaceAll('/', '/<wbr>')}</a>`);
 ---
 
-<Base title="How to delete your data | RoamTrail" description="How to delete your RoamTrail data from your phone and from your own OneDrive or Google Drive. RoamTrail has no server." crumbs={[['/delete-data/', 'How to delete your data']]}>
-  <Head title="How to delete your data" byline={false}>
-    <p class="byline">RoamTrail is made by {site.author}.</p>
-  </Head>
-  <article class="wrap reading sheet">
-    <Fragment set:html={html} />
-  </article>
+<Base title="How to delete your data | RoamTrail" description="How to delete your RoamTrail data from your phone and from your own OneDrive or Google Drive. RoamTrail has no server." crumbs={[['/resources/', 'Resources'], ['/docs/', 'Documentation'], ['/delete-data/', 'How to delete your data']]}>
+  <div class="wrap doc">
+    <GuideNav current="/delete-data/" />
+    <article class="reading sheet">
+      <div id="body">
+        <h1>How to delete your data</h1>
+        <p class="byline">RoamTrail is made by {site.author}.</p>
+        <Fragment set:html={html} />
+      </div>
+    </article>
+  </div>
   <Next related={[['/privacy/', 'Privacy Policy'], ['/contact/', 'Contact']]} />
 </Base>
