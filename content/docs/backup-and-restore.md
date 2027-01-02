@@ -1,7 +1,7 @@
 ---
 title: 'Backup and restore'
 description: 'Back up RoamTrail to your own OneDrive or Google Drive, choose when, and restore on a new phone.'
-updated: '21 December 2026'
+updated: '2 January 2027'
 author: 'Logeshkumar Sivakumar'
 ---
 
@@ -78,6 +78,8 @@ Export gives you your own copy of your trips as a file. Delete removes your data
 
 - Export your trips as GPX or GeoJSON in **Settings** > **Storage**.
 - To delete everything, see [How to delete your data](/delete-data/).
+
+If a backup file is deleted from your drive, the app uploads it again at the next backup.
 
 ## If something goes wrong
 

@@ -1,7 +1,7 @@
 ---
 title: 'Release notes'
-description: 'What is in each RoamTrail release, from 0.1.1 to 0.1.10, with dates.'
-updated: '22 December 2026'
+description: 'What is in each RoamTrail release, from 0.1.1 to 0.1.11, with dates.'
+updated: '2 January 2027'
 author: 'Logeshkumar Sivakumar'
 ---
 
@@ -13,6 +13,7 @@ What changed in each RoamTrail release, newest first. To get the newest version,
 
 | Version | Released         | In short                                           |
 | ------- | ---------------- | -------------------------------------------------- |
+| 0.1.11  | 2 January 2027   | Full tank fills, note editing and backup fixes     |
 | 0.1.10  | 22 December 2026 | Location help, walking, restore and boundary fixes |
 | 0.1.9   | 21 December 2026 | Change trip times, choose the account, fixes       |
 | 0.1.8   | 12 December 2026 | Note dates and photos, fuel log and backup fixes   |
@@ -25,6 +26,17 @@ What changed in each RoamTrail release, newest first. To get the newest version,
 | 0.1.1   | 24 November 2026 | First public download                              |
 
 </div>
+
+## 0.1.11 (2 January 2027)
+
+- Fuel log: you can mark a fill **Filled to full tank**, and its litres then give the figures since your last fill. Fills you saved earlier keep their figures.
+- Notes: you can edit a saved note, and **All notes** in a Timeline day lists every note by day.
+- Timeline and trips: the top speed is never shown lower than the average speed, the links above the date are easier to tap, and a journey with a single saved point no longer causes a map error.
+- Fuel: the figure is called **Fuel consumption** for both units.
+- Battery: the map asks for your position a little less often, and tracking is not restarted just because the phone stood still. The saving is not measured.
+- Backup and restore: a restore that stops halfway no longer leaves trips without routes, a network problem is no longer reported as "sign in again", and a backup file deleted from your drive is uploaded again.
+- Update it in Google Play. Your trips and settings stay.
+- Checked in part on a phone.
 
 ## 0.1.10 (22 December 2026)
 
