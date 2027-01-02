@@ -5,21 +5,15 @@ import Base from '../../layouts/Base.astro';
 import { author, branded, play, publisher, site } from '../../data/site';
 import { guides } from '../../data/search';
 import Next from '../../components/Next.astro';
+import GuideNav from '../../components/GuideNav.astro';
+import { guideGroups } from '../../lib/guides';
 import { lastChanged } from '../../data/updated';
 
 export async function getStaticPaths() {
   const docs = await getCollection('docs');
   const index = docs.find((d) => d.id === 'index')!;
-  const [intro, ...parts] = index.body!.split(/^## /m);
-  // The index's own sections become the groups of the side list and of the home page.
-  const groups = parts.map((part) => ({
-    name: part.split('\n')[0].trim().replace(', in app order', ''),
-    items: [...part.matchAll(/^- \[([^\]]+)\]\(([^)]+)\)/gm)].map(([, label, href]) => {
-      const id = href.match(/^\/docs\/([a-z-]+)\/$/)?.[1];
-      const d = docs.find((x) => x.id === id);
-      return { id, href, title: d?.data.title ?? label, about: d?.data.description ?? (href === '/delete-data/' ? 'How to delete your data from your phone and from your own drive.' : undefined) };
-    }),
-  }));
+  const intro = index.body!.split(/^## /m)[0];
+  const groups = guideGroups(docs);
   // Reading order is the order of the guides in those sections.
   const list = groups.flatMap((g) => g.items.flatMap((d) => (d.id ? [{ id: d.id, title: d.title }] : [])));
   const missing = docs.filter((d) => d.id !== 'index' && !list.some((l) => l.id === d.id)).map((d) => d.id);
@@ -59,20 +53,7 @@ const schema = !home && {
 
 <Base title={branded(title)} {description} {crumbs} schema={schema || undefined}>
   <div class="wrap doc">
-    <nav aria-label="Guides">
-      <details class="guides">
-        <summary>All guides</summary>
-        <ul>
-          <li><a href="/docs/" aria-current={home ? 'page' : undefined}>Documentation home</a></li>
-        </ul>
-        {groups.map((g) => (
-          <details class="group" open={g.items.some((d) => d.id === id)}>
-            <summary>{g.name}</summary>
-            <ul>{g.items.map((d) => <li><a href={d.href} aria-current={d.id === id ? 'page' : undefined}>{d.title}</a></li>)}</ul>
-          </details>
-        ))}
-      </details>
-    </nav>
+    <GuideNav current={home ? '/docs/' : `/docs/${id}/`} />
     <article class={home ? 'dochome' : 'reading sheet'}>
       {id === 'faq' && (
         <label class="search">Search the questions<input type="search" id="faq-search" autocomplete="off" /></label>
@@ -114,10 +95,6 @@ const schema = !home && {
   </div>
   <Next related={[[play('explore'), 'Get it on Google Play'], ['/support/', 'Support']]} />
   <script>
-    // The guide list stays open on wide screens and folds away on phones.
-    const guides = document.querySelector<HTMLDetailsElement>('.guides');
-    if (guides && matchMedia('(min-width: 821px)').matches) guides.open = true;
-
     // The contents list sits under the guide's opening paragraph, open on wide screens.
     const toc = document.querySelector<HTMLDetailsElement>('.toc');
     if (toc) {
